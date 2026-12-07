@@ -185,14 +185,61 @@ class AuthFlowTests(unittest.TestCase):
                         "role": "user",
                         "passwordHash": server._hash_password("custom123"),
                     },
+                    {
+                        "username": "existingadmin",
+                        "role": "admin",
+                        "passwordHash": server._hash_password("owner123"),
+                    },
                 ]
             },
         )
 
         migrated = server.ensure_users_store()
         usernames = [user["username"] for user in migrated["users"]]
-        self.assertEqual(usernames, ["custom"])
-        self.assertEqual(migrated["authVersion"], 2)
+        self.assertEqual(usernames, ["custom", "existingadmin"])
+        self.assertEqual(migrated["authVersion"], 3)
+        self.assertEqual(migrated["sharedDataOwner"], "existingadmin")
+        self.assertEqual(
+            server._active_user_paths("custom")["dir"],
+            server._user_dir("existingadmin"),
+        )
+
+    def test_all_users_read_and_write_the_admin_owned_english_data(self):
+        admin_cookie, _ = self.register("contentadmin", "secure123")
+        user_cookie, _ = self.register("contentuser", "secure123")
+
+        admin_data = {
+            "words": [{"en": "apple", "hi": "seb"}],
+            "oldWords": [],
+            "idioms": [],
+            "oldIdioms": [],
+            "missingWords": [],
+        }
+        status, saved, _ = self.request(
+            "/api/english/data",
+            admin_data,
+            admin_cookie,
+        )
+        self.assertEqual(status, 200, saved)
+
+        status, visible_to_user, _ = self.request(
+            "/api/english/data",
+            cookie=user_cookie,
+        )
+        self.assertEqual(visible_to_user["data"]["words"], admin_data["words"])
+
+        user_edit = {**admin_data, "words": [{"en": "book", "hi": "kitab"}]}
+        status, _, _ = self.request("/api/english/data", user_edit, user_cookie)
+        self.assertEqual(status, 200)
+        status, visible_to_admin, _ = self.request(
+            "/api/english/data",
+            cookie=admin_cookie,
+        )
+        self.assertEqual(visible_to_admin["data"]["words"], user_edit["words"])
+        self.assertEqual(
+            server._active_user_paths("contentuser")["dir"],
+            server._user_dir("contentadmin"),
+        )
 
 
 if __name__ == "__main__":

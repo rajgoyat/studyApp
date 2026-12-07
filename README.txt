@@ -9,14 +9,16 @@ Setup & Run:
 3. Open in browser:
    http://127.0.0.1:8000/english/
 
-Per-user data is stored automatically inside:
-English/users/<username>/
+Account profiles are stored in:
+English/users.json
 
 Login & Admin:
 - Sign in or create an account before using the app. There are no preset accounts.
 - The first account registered becomes the admin; later registrations are regular users.
 - Use the User button to log in, register, or log out. Logging out returns to the sign-in screen.
 - Admins can create accounts, change a user's role, reset passwords, and delete other accounts.
+- English study content is shared across all accounts. Any signed-in user can add, edit, move, mark hard, or delete content, and those changes are visible to everyone.
+- Shared content is stored locally in the first admin's `English/users/<username>/` folder; other users' old folders are retained but no longer used as separate active banks.
 - Leaving the role unchanged while resetting a password preserves the current role.
 - A password reset invalidates that account's existing login sessions. An admin cannot delete their own active account.
 - Accounts and study data stay on that computer and are not shared through Git.

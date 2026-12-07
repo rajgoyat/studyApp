@@ -218,20 +218,36 @@ def ensure_users_store():
             ]
             doc["defaultUser"] = None
             doc["authVersion"] = 2
+        if doc.get("authVersion", 0) < 3:
+            first_admin = next(
+                (
+                    user for user in doc["users"]
+                    if isinstance(user, dict) and user.get("role") == "admin"
+                ),
+                None,
+            )
+            doc["sharedDataOwner"] = first_admin.get("username") if first_admin else None
+            doc["authVersion"] = 3
             _atomic_write_json(USERS_FILE, doc)
         for user in doc["users"]:
             if isinstance(user, dict) and user.get("username"):
                 _seed_user_files_from_base(_user_dir(user["username"]))
         return doc
 
-    empty_doc = {"defaultUser": None, "authVersion": 2, "users": []}
+    empty_doc = {
+        "defaultUser": None,
+        "authVersion": 3,
+        "sharedDataOwner": None,
+        "users": [],
+    }
     _atomic_write_json(USERS_FILE, empty_doc)
     return empty_doc
 
 
 def _public_user(user_obj: dict) -> dict:
     uname = user_obj["username"]
-    udir = _user_dir(uname)
+    doc = ensure_users_store()
+    udir = _user_dir(doc.get("sharedDataOwner") or uname)
     vocab_count = 0
     idiom_count = 0
     try:
@@ -299,6 +315,9 @@ def register_local_user(username: str, password: str, display_name: str = "", ro
         }
         users.append(record)
         doc["users"] = users
+        if clean_role == "admin" and not doc.get("sharedDataOwner"):
+            doc["sharedDataOwner"] = uname
+        doc["authVersion"] = 3
         _atomic_write_json(USERS_FILE, doc)
         _seed_user_files_from_base(_user_dir(uname))
         return _public_user(record)
@@ -349,8 +368,9 @@ def admin_delete_user(target_username: str) -> str:
 
 def _active_user_paths(username: str | None):
     if username:
-        safe = _sanitize_username(username)
-        udir = _user_dir(safe)
+        doc = ensure_users_store()
+        storage_username = doc.get("sharedDataOwner") or _sanitize_username(username)
+        udir = _user_dir(storage_username)
         _seed_user_files_from_base(udir)
         return {
             "dir": udir,
