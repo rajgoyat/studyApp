@@ -1,6 +1,10 @@
 English/users.json
 English/.local_session_secret
-English/users/
+English/users/admin
+English/users/bablu1
+English/users/learner
+
+
 Microsoft/
 __pycache__/
 *.py[cod]

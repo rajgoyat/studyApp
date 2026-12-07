@@ -1,0 +1,1105 @@
+{
+  "words": [
+    {
+      "en": "Abandon (V./N.)",
+      "hi": "छोड़ देना, नियंत्रणहीनता 26(9)",
+      "meaning": "To leave or give up completely (V.); A complete lack of restraint (N.)",
+      "sentence": "He decided to abandon the sinking ship.",
+      "syn": "Desert (छोड़ देना), Forsake (त्यागना), Relinquish (परित्याग करना), Leave (छोड़ना), Dereliction (उपेक्षा), Discontinue (बंद करना)",
+      "ant": "Retain (बनाए रखना), Continue (जारी रखना), Keep (रखना), Adopt (अपनाना), Constraint (नियंत्रण), Unrestraint (अनियंत्रण)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Abolish (V.)",
+      "hi": "समाप्त करना 12(5)",
+      "meaning": "To formally put an end to something",
+      "sentence": "The government decided to abolish the outdated tax.",
+      "syn": "Eliminate (हटाना), Cancel (रद्द करना), Eradicate (उन्मूलन करना), Destroy (नष्ट करना)",
+      "ant": "Build (बनाना), Construct (निर्माण करना), Establish (स्थापित करना), Continue (जारी रखना), Create (सृजन करना), Restore (पुनर्स्थापित करना)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Absurd (Adj.)",
+      "hi": "बेतुका 15(8)",
+      "meaning": "Wildly unreasonable or illogical",
+      "sentence": "It is absurd to believe such a baseless rumor.",
+      "syn": "Ridiculous (हास्यास्पद), Irrational (अतर्कसंगत), Silly (मूर्ख), Foolish (मूर्ख), Senseless (निरर्थक), Unreasonable (अतार्किक)",
+      "ant": "Sensible (समझदार), Reasonable (उचित), Realistic (वास्तविक), Rational (तर्कसंगत)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Abundance (N.)",
+      "hi": "प्रचुरता 8(7)",
+      "meaning": "A very large quantity of something",
+      "sentence": "The garden produced an abundance of fresh vegetables.",
+      "syn": "Plethora (अधिकता), Plenty (भरपूर)",
+      "ant": "Scarcity (अभाव), Dearth (कमी), Scantiness (अपर्याप्तता), Meagreness (अल्पता), Shortage (तंगी), Handful (मुट्ठी भर)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Abundant (Adj.)",
+      "hi": "प्रचुर 23(10)",
+      "meaning": "Existing or available in large quantities",
+      "sentence": "Rainfall is abundant in this region during monsoon.",
+      "syn": "Plentiful (प्रचुर), Ample (काफी), Copious (अधिक), Plenty (प्रचुर)",
+      "ant": "Meagre (अल्प), Insufficient (अपर्याप्त), Deficient (अपर्याप्त), Sparse (छिटपुट), Scarce (कम), Scant (अपर्याप्त)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Adamant (Adj.)",
+      "hi": "अटल 6(9)",
+      "meaning": "Refusing to be persuaded or to change one's mind; firm and unyielding",
+      "sentence": "She was adamant about not selling her ancestral home.",
+      "syn": "Stubborn (जिद्दी)",
+      "ant": "Yielding (झुकनेवाला), Flexible (लचीला), Lenient (नरम), Unsure (अनिश्चित)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Admonish (V.)",
+      "hi": "डांटना, चेतावनी देना 9(7)",
+      "meaning": "To warn or scold someone firmly",
+      "sentence": "The teacher had to admonish the students for talking in class.",
+      "syn": "Chide (फटकारना), Reprimand (डांटना), Warn (चेतावनी देना), Counsel (सलाह देना), Censure (निंदा करना)",
+      "ant": "Praise (प्रशंसा करना), Applaud (तालियाँ बजाना), Compliment (तारीफ करना)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Adversity (N.)",
+      "hi": "विपत्ति 10(4)",
+      "meaning": "A difficult or unpleasant situation",
+      "sentence": "True friends stand by you in times of adversity.",
+      "syn": "Misfortune (दुर्भाग्य), Hardship (कठिनाई), Misery (दुख)",
+      "ant": "Prosperity (समृद्धि)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Affluent (Adj.)",
+      "hi": "धनी 11(7)",
+      "meaning": "Having a great deal of money; wealthy",
+      "sentence": "They live in an affluent neighborhood.",
+      "syn": "Prosperous (समृद्ध), Wealthy (धनवान)",
+      "ant": "Poor (गरीब), Destitute (अत्यंत गरीब), Deprived (वंचित), Impoverished (दरिद्र)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Alleviate (V.)",
+      "hi": "कम करना, राहत देना 9(12)",
+      "meaning": "To reduce or ease pain, suffering, or difficulty",
+      "sentence": "This medicine will help alleviate your headache.",
+      "syn": "Mitigate (कम करना), Relieve (राहत देना), Diminish (घटाना), Reduce (घटाना), Mollify (शांत करना), Ameliorate (सुधारना), Lighten (हल्का करना), Soothe (सांत्वना देना), Lessen (कम करना)",
+      "ant": "Aggravate (बढ़ाना), Intensify (तीव्र करना), Escalate (तीव्र करना)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Ameliorate (V.)",
+      "hi": "सुधारना 7(8)",
+      "meaning": "To make something bad or unsatisfactory better",
+      "sentence": "New policies were introduced to ameliorate working conditions.",
+      "syn": "Improve (बेहतर करना)",
+      "ant": "Worsen (बदतर बनाना), Exacerbate (और बिगाड़ना), Deteriorate (और खराब होना), Aggravate (बिगाड़ना)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Amiable (Adj.)",
+      "hi": "मिलनसार 9(14)",
+      "meaning": "Having or displaying a friendly and pleasant manner",
+      "sentence": "Our new neighbor is very amiable and welcoming.",
+      "syn": "Friendly (मित्रवत), Good-Natured (अच्छे स्वभाव वाला), Pleasant (सुखद), Harmonious (सामंजस्यपूर्ण), Cordial (हार्दिक)",
+      "ant": "Hostile (शत्रुतापूर्ण), Unfriendly (अमित्रवत), Disagreeable (अप्रिय)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Apparent (Adj.)",
+      "hi": "स्पष्ट 9(7)",
+      "meaning": "Clearly visible or seeming to be true but not necessarily so",
+      "sentence": "Her unhappiness was apparent to everyone in the room.",
+      "syn": "Obvious (प्रत्यक्ष), Manifest (स्पष्ट), Seeming (जाहिर), Evident (सुस्पष्ट), Presumed (अनुमानित)",
+      "ant": "Ambiguous (अस्पष्ट), Hidden (छिपा हुआ), Vague (अनिश्चित)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Arrogant (Adj.)",
+      "hi": "अभिमानी 11(5)",
+      "meaning": "Showing too much pride",
+      "sentence": "His arrogant attitude made him unpopular with colleagues.",
+      "syn": "Haughty (घमंडी)",
+      "ant": "Modest (विनम्र), Humble (विनम्र)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Attract (V.)",
+      "hi": "आकर्षित करना 11(3)",
+      "meaning": "To draw someone by appealing qualities",
+      "sentence": "Bright flowers attract bees and butterflies.",
+      "syn": "Fascinate (मोहित करना), Entice (लुभाना), Engage (आकर्षित करना)",
+      "ant": "Repel (पीछे हटाना), Deter (रोकना), Repulse (विकर्षित करना)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Audacity (N.)",
+      "hi": "दुस्साहस 9(5)",
+      "meaning": "Bold behavior that can seem rude",
+      "sentence": "He had the audacity to question the judge's decision.",
+      "syn": "Nerve (हिम्मत), Boldness (साहस)",
+      "ant": "Cowardice (कायरता), Timidity (डरपोकपन), Modesty (विनम्रता), Gentility (शिष्टता), Politeness (शालीनता)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Authentic (Adj.)",
+      "hi": "विश्वसनीय, असली 9(8)",
+      "meaning": "Genuine; real; true in origin; not fake or copied",
+      "sentence": "This restaurant serves authentic Italian food.",
+      "syn": "Genuine (वास्तविक)",
+      "ant": "False (असत्य), Fake (नकली), Spurious (नकली), Falsified (जाली)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Awkward (Adj.)",
+      "hi": "बेढंगा 10(4)",
+      "meaning": "Clumsy or ungraceful; or causing difficulty",
+      "sentence": "There was an awkward silence after his comment.",
+      "syn": "Clumsy (अनाड़ी), Unskilful (अकुशल)",
+      "ant": "Convenient (सुविधाजनक), Graceful (गरिमापूर्ण), Clever (चतुर)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Baffle (V.)",
+      "hi": "भ्रमित करना 20(2)",
+      "meaning": "To confuse or puzzle someone; to hinder or prevent from achieving a goal",
+      "sentence": "The complex puzzle completely baffled me.",
+      "syn": "Puzzle (उलझाना), Perplex (उलझन में डालना), Confuse (भ्रमित करना)",
+      "ant": "Enlighten (स्पष्ट करना), Facilitate (सुगम बनाना)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Barren (Adj.)",
+      "hi": "बंजर, बांझ 20(7)",
+      "meaning": "Unable to produce vegetation; not productive; unable to have offspring",
+      "sentence": "Nothing could grow on the dry, barren land.",
+      "syn": "Unproductive (अनुत्पादक), Infertile (बंजर), Desolate (उजाड़ हुआ), Unfruitful (निष्फल)",
+      "ant": "Fertile (उपजाऊ)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Benevolent (Adj.)",
+      "hi": "परोपकारी, दयालु 18(14)",
+      "meaning": "Kind and wishing good for others",
+      "sentence": "A benevolent donor funded the entire school.",
+      "syn": "Kind (दयालु), Generous (उदार), Gracious (कृपालु), Compassionate (करुणामय), Kind-Hearted (नेकदिल)",
+      "ant": "Malevolent (दुर्भावनापूर्ण), Merciless (निर्दयी), Stingy (कंजूस), Cruel (क्रूर), Unkind (दयाहीन), Selfish (स्वार्थी), Miserly (कंजूस), Malignant (घातक), Malicious (द्वेषपूर्ण)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Bleak (Adj.)",
+      "hi": "उदास, निराशाजनक 10(8)",
+      "meaning": "Cold, empty, or without hope",
+      "sentence": "The economic outlook for next year looks bleak.",
+      "syn": "Depressing (निराशाजनक), Grim (भयानक), Gloomy (उदास)",
+      "ant": "Bright (प्रफुल्लित), Cheerful (आनन्दित), Cordial (सौहार्दपूर्ण), Verdant (हरा-भरा), Lush (घना)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Blunt (Adj.)",
+      "hi": "कम धार वाला, मुँहफट 10(5)",
+      "meaning": "Not sharp; rude and very direct in speech",
+      "sentence": "This knife is too blunt to cut the bread.",
+      "syn": "Dull (कम तेज़), Insensitive (असंवेदनशील), Snippy (रूखा)",
+      "ant": "Sharp (तेज़), Polite (विनम्र), Pointed (नुकीला), Edgy (नुकीला)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Boisterous (Adj.)",
+      "hi": "शोरगुल वाला, उपद्रवी 16(8)",
+      "meaning": "Very noisy, energetic, and hard to control",
+      "sentence": "The boisterous crowd cheered loudly at the stadium.",
+      "syn": "Noisy (शोरगुल वाला), Clamorous (कोलाहलपूर्ण), Rowdy (उपद्रवी), Cheerful (प्रसन्न)",
+      "ant": "Calm (शांत), Peaceful (शांतिपूर्ण), Placid (स्थिर), Quiet (चुप), Restrained (संयमित), Silent (मौन), Solemn (गंभीर), Phlegmatic (अप्रभावित)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Brave (Adj.)",
+      "hi": "साहसी 15(4)",
+      "meaning": "Showing courage or ready to face danger",
+      "sentence": "The brave firefighter rescued the child from the burning house.",
+      "syn": "Daring (साहसी), Fearless (निडर), Courageous (बहादुर)",
+      "ant": "Cowardly (कायर), Timid (डरपोक), Fearful (डरपोक)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Cacophony (N.)",
+      "hi": "कोलाहल, कर्कश ध्वनि 10(4)",
+      "meaning": "A harsh, jarring, or discordant mixture of sounds",
+      "sentence": "A cacophony of car horns filled the busy street.",
+      "syn": "Noise (शोर), Discord (कलह)",
+      "ant": "Harmony (सुरों का मेल), Symphony (मधुर संगीत)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Callous (Adj.)",
+      "hi": "कठोर, संवेदनाहीन 13(5)",
+      "meaning": "Showing no sympathy or cruel disregard for others",
+      "sentence": "His callous remarks hurt everyone's feelings.",
+      "syn": "Brutal (निर्दयी), Insensitive (संवेदनहीन), Cruel (क्रूर), Unfeeling (असंवेदनशील)",
+      "ant": "Sensitive (संवेदनशील), Sympathetic (सहानुभूतिपूर्ण), Merciful (दयालु), Tender (कोमल), Caring (देखभाल करने वाला), Concerned (ध्यान देने वाला), Kind (दयालु), Considerate (विचारशील)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Calm (Adj./N.)",
+      "hi": "शांत, स्थिरता 12(4)",
+      "meaning": "Peaceful and not excited (Adj.); A state of peace (N.)",
+      "sentence": "Try to stay calm during an emergency.",
+      "syn": "Peaceful (शांतिपूर्ण), Relaxed (तनाव मुक्त), Quiet (शांत), Placid (शांत, स्थिर), Unruffled (अविचलित)",
+      "ant": "Excited (उत्तेजित), Turbulent (अशांत), Upset (व्याकुल), Frenzy (उन्माद), Agitation (उत्तेजना), Stormy (तूफानी)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Candid (Adj.)",
+      "hi": "निष्कपट, स्पष्ट 25(10)",
+      "meaning": "Truthful and straightforward",
+      "sentence": "She gave a candid interview about her struggles.",
+      "syn": "Frank (साफवादी), Honest (ईमानदार), Forthright (निष्कपट), Blunt (स्पष्टवादी), Direct (सीधा), Outspoken (मुखर), Straightforward (सीधा)",
+      "ant": "Devious (कपटी), Cunning (चालाक), Artful (धूर्त), Deceitful (धोखेबाज), Tactful (व्यवहारकुशल), Dishonest (बेईमान), Evasive (टालमटोल करने वाला), Biased (पक्षपाती), Guarded (सतर्क), Diplomatic (कूटनीतिक)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Clandestine (Adj.)",
+      "hi": "गुप्त 8(11)",
+      "meaning": "Kept secret or done secretively",
+      "sentence": "They held a clandestine meeting late at night.",
+      "syn": "Secret (गोपनीय), Covert (छिपा हुआ)",
+      "ant": "Open (खुला), Overt (प्रत्यक्ष), Known (ज्ञात), Honest (निष्कपट), Public (सार्वजनिक), Conspicuous (स्पष्ट), Legal (कानूनी)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Coarse (Adj.)",
+      "hi": "खुरदुरा, असभ्य 9(9)",
+      "meaning": "Rough or loose in texture or grain; Vulgar or crude in speech or manner",
+      "sentence": "The jacket was made of coarse wool.",
+      "syn": "Rough (रूखा), Crude (भद्दा), Scratchy (खरोंचदार)",
+      "ant": "Smooth (चिकना), Gentle (कोमल), Refined (परिष्कृत), Buttery (मक्खन जैसा), Soft (मुलायम), Delicate (नाजुक), Fine (बारीक), Chaste (शालीन)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Colossal (Adj.)",
+      "hi": "विशाल 13(8)",
+      "meaning": "Extremely large or great",
+      "sentence": "A colossal statue stood at the entrance of the harbor.",
+      "syn": "Enormous (विराट), Gigantic (विशालकाय), Immense (अपार), Huge (बहुत बड़ा), Massive (विशाल)",
+      "ant": "Small (छोटा), Tiny (बहुत छोटा), Teeny (बहुत ही छोटा), Minimal (न्यूनतम), Petite (नन्हा), Negligible (महत्वहीन), Short (नाटा)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Conceal (V.)",
+      "hi": "छिपाना 9(8)",
+      "meaning": "To keep something hidden from sight",
+      "sentence": "He tried to conceal his disappointment with a smile.",
+      "syn": "Hide (छुपाना), Disguise (भेष बदलना)",
+      "ant": "Reveal (दिखाना), Unwrap (खोलना), Illuminate (उजागर करना)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Concise (Adj.)",
+      "hi": "संक्षिप्त 9(6)",
+      "meaning": "Giving information clearly in few words",
+      "sentence": "Keep your resume clear and concise.",
+      "syn": "Brief (संक्षिप्त), Capsule (निचोड़)",
+      "ant": "Lengthy (लंबा), Wordy (अधिक शब्दों वाला), Elaborate (विस्तृत), Unabridged (असंक्षिप्त)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Condemn (V.)",
+      "hi": "निंदा करना, दंड देना 9(6)",
+      "meaning": "To express complete disapproval; to sentence to punishment",
+      "sentence": "World leaders united to condemn the attack.",
+      "syn": "Criticize (आलोचना करना), Punish (सजा देना), Denounce (दोषी ठहराना), Censure (फटकार लगाना), Blame (दोष लगाना)",
+      "ant": "Praise (प्रशंसा करना), Applaud (सराहना करना), Approve (स्वीकृति देना)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Diligent (Adj.)",
+      "hi": "परिश्रमी 20(10)",
+      "meaning": "Having or showing care and conscientiousness in work",
+      "sentence": "She is a diligent student who always completes her tasks on time.",
+      "syn": "Industrious (परिश्रमी), Hardworking (मेहनती), Assiduous (परिश्रमी), Untiring (न थकने वाला), Careful (सावधान), Conscientious (कर्तव्यनिष्ठ), Meticulous (बारीकी से काम करने वाला)",
+      "ant": "Lazy (आलसी), Idle (निष्क्रिय), Inactive (सुस्त), Careless (लापरवाह)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Disdain (N./V.)",
+      "hi": "तिरस्कार, तुच्छ समझना 4(11)",
+      "meaning": "Contempt or strong dislike (N.); To consider unworthy of respect (V.)",
+      "sentence": "He looked at the cheap watch with disdain.",
+      "syn": "Contempt (अवमानना), Scorn (तिरस्कार), Hate (घृणा), Disregard (अवहेलना)",
+      "ant": "Admiration (प्रशंसा), Respect (सम्मान), Favour (अनुकूलता), Approval (सहमति), Praise (प्रशंसा)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Dismal (Adj.)",
+      "hi": "निराशाजनक, अत्यंत खराब 9(9)",
+      "meaning": "Very depressing or gloomy; extremely poor in quality",
+      "sentence": "The team put up a dismal performance in the finals.",
+      "syn": "Gloomy (उदास), Dejected (निराश), Dreary (नीरस), Bleak (निराशाजनक)",
+      "ant": "Cheerful (प्रसन्न), Lively (जीवंत), Luminous (उज्ज्वल), Bright (उज्ज्वल), Pleasant (सुखद), Cordial (गर्मजोशी वाला), Cheery (हर्षित), Animated (सजीव), Positive (सकारात्मक)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Dubious (Adj.)",
+      "hi": "संदिग्ध 10(11)",
+      "meaning": "Hesitating or doubting",
+      "sentence": "I am dubious about his promise to finish on time.",
+      "syn": "Doubtful (संदेहपूर्ण), Fishy (संदेहजनक), Uncertain (अनिश्चित), Unclear (अस्पष्ट)",
+      "ant": "Likely (संभवत), Certain (निश्चित), Indisputable (अविवादित), Incontestable (निस्संदेह), Trustworthy (विश्वसनीय)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Eager (Adj.)",
+      "hi": "उत्सुक 13(1)",
+      "meaning": "Very interested and excited to do or get something",
+      "sentence": "The children were eager to open their gifts.",
+      "syn": "Keen (तत्पर), Avid (उत्सुक), Enthusiastic (उत्साहित)",
+      "ant": "Disinterested (अनिच्छुक), Indifferent (उदासीन), Apathetic (भावहीन)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Eccentric (Adj.)",
+      "hi": "विचित्र, सनकी 11(11)",
+      "meaning": "Unconventional and slightly strange",
+      "sentence": "The old artist was known for his eccentric habits.",
+      "syn": "Queer (अजीब), Peculiar (अलग प्रकार का), Bizarre (विचित्र), Idiosyncratic (विशिष्ट स्वभाव वाला), Unconventional (अपरंपरागत), Abnormal (असामान्य), Strange (अजीबोगरीब)",
+      "ant": "Customary (पारंपरिक), Normal (सामान्य), Conventional (परंपरागत)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Eloquent (Adj.)",
+      "hi": "वाक्पटु 8(6)",
+      "meaning": "Fluent or persuasive in speaking or writing",
+      "sentence": "She delivered an eloquent speech at the graduation ceremony.",
+      "syn": "Fluent (धाराप्रवाह), Articulate (स्पष्ट बोलने वाला), Expressive (भावपूर्ण)",
+      "ant": "Inarticulate (अस्पष्ट), Inexpressive (भावहीन), Ineffective (अप्रभावी)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Ephemeral (Adj.)",
+      "hi": "अल्पकालिक 8(10)",
+      "meaning": "Lasting for a very short time",
+      "sentence": "Fashion trends are usually ephemeral.",
+      "syn": "Transient (क्षणिक), Fleeting (पल भर का), Short-lived (अल्पकालिक), Transitory (अस्थायी), Brief (संक्षिप्त)",
+      "ant": "Eternal (अनन्त), Permanent (स्थायी), Enduring (टिकाऊ), Long-Lasting (दीर्घकालिक)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Erudite (Adj.)",
+      "hi": "विद्वान 14(9)",
+      "meaning": "Having great knowledge or learning",
+      "sentence": "The professor gave an erudite lecture on ancient history.",
+      "syn": "Scholarly (विद्वतापूर्ण), Learned (ज्ञानी), Knowledgeable (जानकार), Educated (शिक्षित)",
+      "ant": "Unscholarly (अविद्वान), Ignorant (अज्ञानी), Uninformed (बेखबर)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Exaggerate (V.)",
+      "hi": "बढ़ा-चढ़ाकर कहना 11(3)",
+      "meaning": "To present something as more than it really is",
+      "sentence": "He tends to exaggerate his achievements.",
+      "syn": "Magnify (बड़ा करना), Amplify (बढ़ाना), Overstate (बढ़ा-चढ़ाकर कहना)",
+      "ant": "Unembellish (सरलता से कहना), Understate (कम करके कहना)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Extravagant (Adj.)",
+      "hi": "फ़िज़ूलखर्च 7(9)",
+      "meaning": "Spending too much money or using resources without control",
+      "sentence": "He threw an extravagant party for his birthday.",
+      "syn": "Expensive (महंगा), Excessive (अत्यधिक)",
+      "ant": "Economical (किफायती), Thrifty (कमखर्च), Frugal (कम खर्च वाला), Restrained (नियंत्रित), Miserly (कंजूस), Reasonable (तर्कसंगत), Meagre (अल्प)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Fastidious (Adj.)",
+      "hi": "सूक्ष्मदर्शी 11(3)",
+      "meaning": "Very attentive to accuracy and detail",
+      "sentence": "She is fastidious about keeping her desk organized.",
+      "syn": "Careful (सावधान), Meticulous (अत्यंत सावधान), Particular (चुनिंदा)",
+      "ant": "Lax (ढीला), Lackadaisical (लापरवाह), Sloppy (अव्यवस्थित), Easy-going (बेपरवाह), Indifferent (उदासीन), Careless (लापरवाह)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Feeble (Adj.)",
+      "hi": "कमज़ोर 16(11)",
+      "meaning": "Lacking physical strength due to age or illness",
+      "sentence": "His voice sounded feeble after the long illness.",
+      "syn": "Weak (दुर्बल), Wimpy (निर्बल), Decrepit (जर्जर)",
+      "ant": "Strong (मजबूत), Effective (प्रभावी), Sturdy (सुदृढ़), Powerful (शक्तिशाली), Robust (तंदुरुस्त), Competent (सक्षम), Durable (टिकाऊ)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Fragile (Adj.)",
+      "hi": "नाजुक 12(4)",
+      "meaning": "Easily broken or damaged",
+      "sentence": "Handle the fragile glass vase with care.",
+      "syn": "Brittle (भुरभुरा), Delicate (कोमल), Frail (कमजोर), Flimsy (कमजोर)",
+      "ant": "Tough (कठोर), Strong (मजबूत), Robust (मजबूत), Healthy (स्वस्थ), Sturdy (मजबूत), Durable (टिकाऊ)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Frugal (Adj.)",
+      "hi": "मितव्ययी 13(5)",
+      "meaning": "Economical with money or food",
+      "sentence": "By living a frugal lifestyle, she saved enough to buy a house.",
+      "syn": "Economical (अल्पव्ययी), Thrifty (किफायती)",
+      "ant": "Wasteful (बर्बाद करने वाला), Spendthrift (फिजूलखर्च व्यक्ति), Profligate (अपव्ययी), Prodigal (फिजूलखर्च), Extravagant (फिजूलखर्च)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Futile (Adj.)",
+      "hi": "व्यर्थ 11(5)",
+      "meaning": "Incapable of producing result",
+      "sentence": "All their efforts to save the old building proved futile.",
+      "syn": "Unsuccessful (असफल), Useless (बेकार), Fruitless (निष्फल), Pointless (निरर्थक)",
+      "ant": "Effective (कारगर), Fruitful (फलदायक), Productive (उत्पादक), Worthy (योग्य), Useful (उपयोगी), Valuable (मूल्यवान)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Garrulous (Adj.)",
+      "hi": "बातूनी 9(7)",
+      "meaning": "Excessively talkative, especially on trivial matters",
+      "sentence": "The garrulous cab driver talked nonstop throughout the ride.",
+      "syn": "Talkative (बातूनी), Voluble (वाचाल), Loquacious (बातूनी)",
+      "ant": "Taciturn (मौन), Quiet (शांत), Reserved (कम बोलने वाला), Reticent (अल्पभाषी)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Generous (Adj.)",
+      "hi": "उदार 13(17)",
+      "meaning": "Showing readiness to give, especially money",
+      "sentence": "It was very generous of him to pay for everyone's meal.",
+      "syn": "Kind (दयालु), Lavish (फिजूलखर्च), Benevolent (परोपकारी), Magnanimous (उदारमना), Bountiful (भरपूर)",
+      "ant": "Stingy (कंजूस), Miserly (कंजूस), Selfish (स्वार्थी), Mean (कंजूस), Greedy (लालची), Uncharitable (कृपाहीन), Frugal (मितव्ययी), Niggardly (कंजूस)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Genuine (Adj.)",
+      "hi": "असली 13(6)",
+      "meaning": "Truly what something is said to be; authentic",
+      "sentence": "This bag is made of genuine leather.",
+      "syn": "Original (मूल), Authentic (प्रामाणिक), Real (वास्तविक), True (सच), Sincere (ईमानदार)",
+      "ant": "Fake (नकली), Spurious (जाली), False (असत्य), Dubious (संदिग्ध), Fictitious (काल्पनिक)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Gloomy (Adj.)",
+      "hi": "उदास 13(4)",
+      "meaning": "Dark or poorly lit, appearing depressing or frightening",
+      "sentence": "The rain made the afternoon dark and gloomy.",
+      "syn": "Murky (गहरा), Dull (धुंधला), Unhappy (उदास), Cloudy (बादल छाये), Dismal (निराशाजनक), Depressed (निराश)",
+      "ant": "Bright (उज्ज्वल), Radiant (चमकदार), Buoyant (प्रसन्न), Cheerful (खुश), Lively (ऊर्जावान)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Harmony (N.)",
+      "hi": "सामंजस्य 13(7)",
+      "meaning": "Agreement or concord; pleasant arrangement of parts",
+      "sentence": "The neighbors lived together in peace and harmony.",
+      "syn": "Consensus (सहमति), Peace (शांति), Unity (एकता), Accord (समझौता)",
+      "ant": "Strife (संघर्ष), Conflict (विवाद), Hatred (घृणा), Discord (कलह), Incoherence (असंगति)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Hostile (Adj.)",
+      "hi": "शत्रुतापूर्ण 19(5)",
+      "meaning": "Showing opposition or dislike; unfriendly",
+      "sentence": "The speaker faced a hostile audience.",
+      "syn": "Belligerent (झगड़ालू), Warlike (लड़ाकू), Adverse (विरोधी), Aggressive (आक्रामक)",
+      "ant": "Amiable (सौम्य), Friendly (मित्रवत), Sympathetic (सहानुभूतिपूर्ण), Hospitable (मेहमाननवाज), Gentle (कोमल), Favourable (अनुकूल), Amicable (सौहार्दपूर्ण)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Humble (Adj.)",
+      "hi": "विनम्र 12(2)",
+      "meaning": "Having a modest view of one's importance",
+      "sentence": "He remained humble despite his massive wealth.",
+      "syn": "Meek (सहनशील), Modest (शालीन), Unassuming (सादा)",
+      "ant": "Arrogant (अभिमानी), Assertive (आत्मविश्वासी), Pompous (दिखावटी), Proud (गर्वित)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Industrious (Adj.)",
+      "hi": "परिश्रमी 9(5)",
+      "meaning": "Showing steady effort and hard work",
+      "sentence": "The industrious ants gathered food all summer.",
+      "syn": "Diligent (मेहनती)",
+      "ant": "Lethargic (सुस्त), Indolent (आलसी), Lazy (आलसी)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Insipid (Adj.)",
+      "hi": "फीका 9(11)",
+      "meaning": "Lacking taste, flavour, or interest",
+      "sentence": "The soup was watery and insipid.",
+      "syn": "Bland (बेस्वाद), Tasteless (फीका), Plain (सादा), Flat (फीका), Dull (नीरस), Prosaic (सामान्य)",
+      "ant": "Tasty (स्वादिष्ट), Appetizing (भूख बढ़ाने वाला), Delicious (स्वादिष्ट), Piquant (तीखा), Interesting (रोचक), Flavourful (स्वादयुक्त), Zesty (चटपटा), Lively (जीवंत)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Insolent (Adj.)",
+      "hi": "बदतमीज 11(3)",
+      "meaning": "Showing a rude and arrogant lack of respect",
+      "sentence": "The student was punished for his insolent behavior.",
+      "syn": "Disrespectful (असम्मानजनक), Bold (साहसी), Rude (अशिष्ट), Insulting (अपमानजनक)",
+      "ant": "Humble (विनम्र), Submissive (आज्ञाकारी), Mannerly (शिष्ट), Courteous (विनम्र), Affable (मिलनसार)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Jovial (Adj.)",
+      "hi": "प्रसन्नचित्त 9(6)",
+      "meaning": "Cheerful and friendly",
+      "sentence": "He was in a jovial mood at the party.",
+      "syn": "Joyous (खुश), Mirthful (हँसमुख), Merry (खुशमिजाज)",
+      "ant": "Gloomy (उदास), Sorrowful (दुखी), Morose (उदास), Petulant (चिड़चिड़ा), Cheerless (उदास)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Judicious (Adj.)",
+      "hi": "विवेकपूर्ण 13(4)",
+      "meaning": "Having, showing, or done with good judgment or sense",
+      "sentence": "Making judicious use of resources is key to success.",
+      "syn": "Wise (बुद्धिमान), Cautious (सतर्क), Prudent (चतुर), Sensible (समझदार), Thoughtful (विचारशील), Reasonable (तर्कसंगत)",
+      "ant": "Rash (उतावला), Unwise (मूर्ख), Indiscreet (अविवेकी)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Laconic (Adj.)",
+      "hi": "संक्षिप्त 7(7)",
+      "meaning": "Using very few words",
+      "sentence": "His laconic reply showed he didn't want to talk.",
+      "syn": "Concise (संक्षिप्त), Crisp (सटीक), Brief (संक्षिप्त)",
+      "ant": "Verbose (शब्दाडंबरपूर्ण), Wordy (शब्दों से भरा), Loquacious (बातूनी), Voluble (बातूनी), Longwinded (लंबा)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Lament (V./N.)",
+      "hi": "विलाप; रोना-पीटना 9(5)",
+      "meaning": "To mourn a person's loss or death (V.); An expression of grief or sorrow (N.)",
+      "sentence": "The whole nation gathered to lament the loss of their leader.",
+      "syn": "Mourn (शोक मनाना), Wail (विलाप करना)",
+      "ant": "Rejoice (खुश होना), Celebrate (जश्न मनाना), Applaud (तालियां बजाना), Applause (तालियाँ), Exultation (उल्लास), Delight (आनंद)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Lucid (Adj.)",
+      "hi": "स्पष्ट 16(4)",
+      "meaning": "Expressed clearly; easy to understand. Also, bright or luminous",
+      "sentence": "The author explained the complex theory in a lucid style.",
+      "syn": "Clear (स्पष्ट), Explicit (साफ़-साफ़)",
+      "ant": "Vague (अस्पष्ट), Dark (अंधेरा), Ambiguous (अस्पष्ट), Confusing (भ्रामक), Obscure (अस्पष्ट)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Malice (N.)",
+      "hi": "द्वेष 10(6)",
+      "meaning": "The intention or desire to do evil; ill will",
+      "sentence": "She acted out of pure malice when she spread the rumor.",
+      "syn": "Bitterness (कड़वाहट), Ill Will (दुर्भावना), Grudge (मनमुटाव), Hatred (घृणा)",
+      "ant": "Goodwill (सद्भावना), Kindness (दयालुता), Sympathy (सहानुभूति), Cordiality (आत्मीयता)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Meagre (Adj.)",
+      "hi": "अपर्याप्त 12(4)",
+      "meaning": "Lacking in quantity or quality",
+      "sentence": "He struggled to support his family on a meagre salary.",
+      "syn": "Inadequate (अपर्याप्त), Scanty (कम), Insufficient (अपर्याप्त), Scarce (दुर्लभ)",
+      "ant": "Plentiful (प्रचुर), Sufficient (पर्याप्त), Adequate (पर्याप्त), Abundant (प्रचुर)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Melancholy (Adj./N.)",
+      "hi": "उदासी 11(3)",
+      "meaning": "Feeling thoughtful sadness (Adj.); Deep sadness or gloom (N.)",
+      "sentence": "A sense of melancholy filled the empty house.",
+      "syn": "Sorrowful (दुखी), Sad (दुखी), Gloomy (उदास), Sadness (निराशा), Despondency (निराशा)",
+      "ant": "Cheerful (प्रसन्न), Pleasant (सुखद), Ecstasy (परमानंद), Cheery (खुशमिजाज)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Meticulous (Adj.)",
+      "hi": "सावधान 13(12)",
+      "meaning": "Showing great attention to detail; very careful and precise",
+      "sentence": "He keeps meticulous records of every transaction.",
+      "syn": "Careful (सावधान), Precise (सटीक), Methodical (नियमित), Perfect (पूर्ण), Perfectionist (पूर्णतावादी), Scrupulous (नैतिकतापूर्ण), Conscientious (अंतरात्मा के अनुसार), Mindful (ध्यानशील), Thorough (गहन)",
+      "ant": "Careless (लापरवाह), Chaotic (अराजक), Sloppy (असावधान), Negligent (असावधान), Regardless (बेपरवाह), Slovenly (गंदा), Haphazard (अव्यवस्थित)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Mitigate (V.)",
+      "hi": "कम करना 15(9)",
+      "meaning": "To make less severe, serious, or painful",
+      "sentence": "Planting trees helps mitigate the effects of pollution.",
+      "syn": "Allay (शांत करना), Lessen (कम करना), Reduce (घटाना), Alleviate (हल्का करना), Relieve (राहत देना), Diminish (घटाना)",
+      "ant": "Aggravate (बिगाड़ना), Intensify (तीव्र करना), Increase (बढ़ाना), Exacerbate (खराब करना), Worsen (बिगड़ जाना)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Modest (Adj.)",
+      "hi": "विनम्र 9(8)",
+      "meaning": "Unassuming in estimation of one's abilities",
+      "sentence": "Despite his great achievements, he remains very modest.",
+      "syn": "Humble (नम्र), Shy (शर्मीला), Demure (संकोची)",
+      "ant": "Vain (अहंकारी), Conceited (घमंडी), Arrogant (अकड़बाज), Immodest (अशिष्ट), Luxurious (भव्य)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Monotonous (Adj.)",
+      "hi": "नीरस, एकसमान 9(7)",
+      "meaning": "Dull and boring due to lack of variety",
+      "sentence": "Working on the assembly line can become very monotonous.",
+      "syn": "Dull (नीरस), Boring (उबाऊ), Dreary (नीरस), Tiresome (थकाऊ), Tedious (उबाऊ), Repetitive (दोहराव वाला)",
+      "ant": "Interesting (दिलचस्प), Engrossing (रोचक), Varied (विविध), Exciting (रोमांचक)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Morose (Adj.)",
+      "hi": "उदास 11(7)",
+      "meaning": "Very sad, quiet, and unwilling to talk to others",
+      "sentence": "He became morose after failing the exam.",
+      "syn": "Gloomy (उदास), Sullen (बदमिजाज), Mournful (शोकपूर्ण), Ill-Tempered (बदमिजाज)",
+      "ant": "Cheerful (खुश), Jovial (हंसमुख), Uplifted (उत्साहित)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Mundane (Adj.)",
+      "hi": "साधारण, नीरस 11(5)",
+      "meaning": "Lacking interest or excitement; dull",
+      "sentence": "She wanted to escape her mundane daily routine.",
+      "syn": "Ordinary (साधारण), Everyday (रोजमर्रा का), Commonplace (सामान्य), Banal (नीरस), Worldly (सांसारिक), Common (सामान्य), Tedious (उबाऊ)",
+      "ant": "Extraordinary (असाधारण), Exceptional (विशेष), Unique (अनोखा), Exciting (रोमांचक)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Naive (Adj.)",
+      "hi": "अनुभवहीन 10(4)",
+      "meaning": "Showing a lack of experience, wisdom, or judgment",
+      "sentence": "It was naive of him to trust a complete stranger.",
+      "syn": "Ingenious (निष्कपट), Gullible (सीधा), Simple (सरल)",
+      "ant": "Artful (चालाक), Experienced (अनुभवी), Sophisticated (परिष्कृत), Cynical (निंदक), Wise (बुद्धिमान)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Obscure (Adj.)",
+      "hi": "अस्पष्ट 7(11)",
+      "meaning": "Unclear or not well known",
+      "sentence": "The meaning of the ancient inscription remains obscure.",
+      "syn": "Confusing (भ्रामक), Unknown (अज्ञात)",
+      "ant": "Clear (स्पष्ट), Prominent (प्रमुख), Distinct (सुस्पष्ट), Famous (प्रसिद्ध)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Obstinate (Adj.)",
+      "hi": "जिद्दी 13(7)",
+      "meaning": "Refusing stubbornly to change one's opinion or action",
+      "sentence": "He is too obstinate to admit his mistake.",
+      "syn": "Stubborn (जिद्दी), Adamant (अडिग), Tenacious (हठी), Headstrong (अपनी ज़िद पर चलने वाला)",
+      "ant": "Flexible (लचीला), Docile (विनम्र), Obedient (आज्ञाकारी), Pliable (लचीला), Amenable (सहमत)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Opaque (Adj.)",
+      "hi": "अपारदर्शी 8(6)",
+      "meaning": "Not able to be seen through or unclear",
+      "sentence": "The bathroom window is made of opaque glass.",
+      "syn": "Arcane (गूढ़)",
+      "ant": "Transparent (पारदर्शी), Clear (स्पष्ट), Pellucid (स्वच्छ), Intelligible (समझ में आने योग्य), Obvious (स्पष्ट)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Peculiar (Adj.)",
+      "hi": "विचित्र 12(2)",
+      "meaning": "Strange or unusual in nature",
+      "sentence": "There was a peculiar smell coming from the kitchen.",
+      "syn": "Strange (अजीब), Unusual (असामान्य), Abnormal (असामान्य)",
+      "ant": "Usual (सामान्य), Normal (सामान्य), Ordinary (साधारण), Familiar (जाना-पहचाना), Common (सामान्य)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Perilous (Adj.)",
+      "hi": "खतरनाक 13(4)",
+      "meaning": "Full of danger or risk",
+      "sentence": "They embarked on a perilous journey across the mountains.",
+      "syn": "Hazardous (खतरनाक), Dangerous (खतरनाक), Risky (जोखिम भरा)",
+      "ant": "Safe (सुरक्षित)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Pernicious (Adj.)",
+      "hi": "हानिकारक 10(6)",
+      "meaning": "Causing serious harm, often gradually",
+      "sentence": "Smoking has a pernicious effect on your lungs.",
+      "syn": "Injurious (हानिकारक), Dangerous (खतरनाक), Malicious (दुर्भावनापूर्ण), Spiteful (द्वेषपूर्ण), Harmful (नुकसानदेह), Destructive (विनाशकारी)",
+      "ant": "Beneficial (लाभकारी), Innocuous (अहानिकर), Kind (दयालु)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Persuade (V.)",
+      "hi": "राजी करना 13(3)",
+      "meaning": "To make someone do something by reasoning",
+      "sentence": "I tried to persuade him to join us on the trip.",
+      "syn": "Coax (फुसलाना), Convince (समझाना), Impress (प्रभावित करना)",
+      "ant": "Dissuade (मना करना), Deter (हतोत्साहित करना), Discourage (हतोत्साहित करना)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Prudent (Adj.)",
+      "hi": "विवेकी 15(2)",
+      "meaning": "Showing careful judgment and planning for the future",
+      "sentence": "It is always prudent to save money for emergencies.",
+      "syn": "Cautious (सावधान), Wise (बुद्धिमान), Frugal (अल्पव्ययी), Judicious (विवेकपूर्ण), Careful (सावधान)",
+      "ant": "Unwise (अविवेकी), Careless (लापरवाह), Indiscreet (असावधान), Stupid (मूर्ख), Thoughtless (विचारहीन), Wasteful (अपव्ययी)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Rectify (V.)",
+      "hi": "सुधारना 11(4)",
+      "meaning": "To put something right",
+      "sentence": "We must rectify this error immediately.",
+      "syn": "Correct (सही करना), Amend (संशोधन करना)",
+      "ant": "Worsen (बदतर करना), Falsify (झूठा बनाना), Corrupt (भ्रष्ट करना)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Reluctant (Adj.)",
+      "hi": "अनिच्छुक 11(7)",
+      "meaning": "Not willing or eager; hesitant to act",
+      "sentence": "She was reluctant to leave her hometown.",
+      "syn": "Hesitant (हिचकिचाता हुआ), Unwilling (अनिच्छुक), Averse (विरुद्ध), Disinclined (अनिच्छुक)",
+      "ant": "Eager (उत्सुक), Willing (इच्छुक), Inclined (इच्छुक), Enthusiastic (उत्साही)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Serene (Adj.)",
+      "hi": "शांत 8(6)",
+      "meaning": "Calm, peaceful, and untroubled; tranquil",
+      "sentence": "She had a serene expression on her face.",
+      "syn": "Calm (शांत), Peaceful (शांतिपूर्ण)",
+      "ant": "Turbulent (अशांत), Ruffled (उत्तेजित), Stressed (तनावपूर्ण), Chaotic (अराजक), Agitated (व्याकुल)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Sporadic (Adj.)",
+      "hi": "छिटपुट 7(12)",
+      "meaning": "Occurring at irregular intervals or only in a few places",
+      "sentence": "There were sporadic showers throughout the afternoon.",
+      "syn": "Scattered (बिखरे हुए), Occasional (कभी-कभार), Infrequent (दुर्लभ), Intermittent (अंतरायिक)",
+      "ant": "Systematic (व्यवस्थित), Regular (नियमित), Frequent (बार-बार), Constant (स्थिर), Persistent (दृढ़)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Spurious (Adj.)",
+      "hi": "जाली 11(10)",
+      "meaning": "False or not what it claims to be",
+      "sentence": "The police seized a large batch of spurious medicines.",
+      "syn": "Fake (नकली), Fraudulent (धोखाधड़ी), Feigned (बनावटी)",
+      "ant": "Authentic (वास्तविक), Genuine (असली)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Taciturn (Adj.)",
+      "hi": "अल्पभाषी 10(8)",
+      "meaning": "Reserved in speech; saying very little",
+      "sentence": "He is a taciturn man who rarely speaks in meetings.",
+      "syn": "Silent (मौन), Reticent (संकोची), Reserved (संकोची), Uncommunicative (असंवादी), Unresponsive (प्रतिक्रियाहीन)",
+      "ant": "Talkative (बातूनी), Loquacious (अत्यधिक बोलने वाला), Garrulous (बातूनी)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Tedious (Adj.)",
+      "hi": "उबाऊ 11(5)",
+      "meaning": "Too long, slow, or dull; tiresome or monotonous",
+      "sentence": "Checking all the data manually is a tedious job.",
+      "syn": "Dull (नीरस), Tiresome (थकाऊ), Dreary (निराशाजनक), Boring (उबाऊ)",
+      "ant": "Interesting (रोचक), Exciting (रोमांचक), Delightful (आनंददायक)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Timid (Adj.)",
+      "hi": "डरपोक 14(15)",
+      "meaning": "Showing a lack of courage or confidence; easily frightened",
+      "sentence": "The timid puppy hid under the bed during the storm.",
+      "syn": "Cowardly (कायर), Shy (शर्मीला), Fearful (भयभीत), Nervous (घबराया हुआ), Humble (विनम्र), Meek (विनम्र)",
+      "ant": "Brave (साहसी), Bold (साहसिक), Courageous (वीर), Daring (साहसी), Audacious (बेधड़क), Venturesome (साहसिक), Confident (आत्मविश्वासी)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Tranquil (Adj.)",
+      "hi": "शांत 11(5)",
+      "meaning": "Free from disturbance; calm",
+      "sentence": "The lake looked tranquil in the early morning light.",
+      "syn": "Peaceful (शांतिपूर्ण), Calm (शांत), Sober (शांत)",
+      "ant": "Stormy (तूफानी), Disturbed (परेशान), Violent (हिंसक), Unquiet (अशांत), Excited (उत्साहित), Noisy (शोरगुल वाला)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Transient (Adj.)",
+      "hi": "क्षणिक 12(7)",
+      "meaning": "Lasting a short time",
+      "sentence": "Fame and fortune are often transient.",
+      "syn": "Transitory (अस्थायी), Fleeting (क्षणिक), Temporary (अस्थायी)",
+      "ant": "Permanent (स्थायी), Lasting (स्थायी), Eternal (अनन्त), Perpetual (निरंतर)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Transparent (Adj.)",
+      "hi": "पारदर्शी 10(7)",
+      "meaning": "Easy to see through; clear or open",
+      "sentence": "The glass walls make the office look bright and transparent.",
+      "syn": "Lucid (स्पष्ट), Clear (साफ)",
+      "ant": "Opaque (अपारदर्शी)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Triumph (N.)",
+      "hi": "विजय 9(5)",
+      "meaning": "A great victory or success",
+      "sentence": "Winning the championship was a moment of great triumph.",
+      "syn": "Victory (विजय)",
+      "ant": "Defeat (हार), Failure (असफलता), Sorrow (दुख)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Trivial (Adj.)",
+      "hi": "तुच्छ, छोटा 13(12)",
+      "meaning": "Of little value or importance",
+      "sentence": "Don't waste your time arguing over trivial matters.",
+      "syn": "Small (छोटा), Minor (छोटा), Insignificant (महत्वहीन), Superficial (सतही), Unimportant (महत्वहीन)",
+      "ant": "Significant (महत्वपूर्ण), Essential (अनिवार्य), Important (महत्वपूर्ण), Serious (गंभीर), Profound (गहन)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Turbulent (Adj.)",
+      "hi": "अशांत 11(4)",
+      "meaning": "Characterized by disorder, conflict, or lack of control",
+      "sentence": "The plane flew through a turbulent storm.",
+      "syn": "Violent (हिंसक), Agitated (उत्तेजित), Disordered (अव्यवस्थित), Stormy (तूफानी)",
+      "ant": "Placid (शांत), Calm (शांत), Peaceful (शांतिपूर्ण), Settled (स्थिर), Tranquil (शांत)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Vigilant (Adj.)",
+      "hi": "सावधान 12(8)",
+      "meaning": "Keeping careful watch for possible danger",
+      "sentence": "Passengers are advised to remain vigilant at crowded stations.",
+      "syn": "Watchful (चौकस), Cautious (सजग), Alert (सतर्क), Aware (जागरूक)",
+      "ant": "Careless (लापरवाह), Negligent (बेपरवाह), Rash (अविवेकी), Inattentive (असावधान), Distracted (ध्यान भटका हुआ)",
+      "cats": [
+        "C1_top-100"
+      ]
+    },
+    {
+      "en": "Zenith (N.)",
+      "hi": "शीर्ष बिंदु 7(8)",
+      "meaning": "The highest point reached; point directly overhead",
+      "sentence": "At the zenith of his career, he won several international awards.",
+      "syn": "Summit (शिखर), Pinnacle (चरम), Apex (शीर्ष)",
+      "ant": "Nadir (निम्नतम बिंदु), Bottom (तल), Base (आधार), Depth (गहराई)",
+      "cats": [
+        "C1_top-100"
+      ]
+    }
+  ],
+  "oldWords": []
+}
