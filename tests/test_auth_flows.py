@@ -1,3 +1,4 @@
+import copy
 import json
 import tempfile
 import threading
@@ -201,15 +202,19 @@ class AuthFlowTests(unittest.TestCase):
         self.assertEqual(migrated["sharedDataOwner"], "existingadmin")
         self.assertEqual(
             server._active_user_paths("custom")["dir"],
+            server._user_dir("custom"),
+        )
+        self.assertEqual(
+            server._active_user_paths("existingadmin")["dir"],
             server._user_dir("existingadmin"),
         )
 
-    def test_all_users_read_and_write_the_admin_owned_english_data(self):
+    def test_user_edits_are_personal_and_latest_admin_changes_are_inherited(self):
         admin_cookie, _ = self.register("contentadmin", "secure123")
         user_cookie, _ = self.register("contentuser", "secure123")
 
         admin_data = {
-            "words": [{"en": "apple", "hi": "seb"}],
+            "words": [{"en": "apple", "hi": "seb", "sentence": "Initial admin sentence"}],
             "oldWords": [],
             "idioms": [],
             "oldIdioms": [],
@@ -222,23 +227,163 @@ class AuthFlowTests(unittest.TestCase):
         )
         self.assertEqual(status, 200, saved)
 
+        server._atomic_write_json(
+            server._user_dir("contentuser") / "vocab.json",
+            {"words": [{"en": "legacy", "hi": "purana"}], "oldWords": []},
+        )
         status, visible_to_user, _ = self.request(
             "/api/english/data",
             cookie=user_cookie,
         )
-        self.assertEqual(visible_to_user["data"]["words"], admin_data["words"])
+        self.assertIn(admin_data["words"][0], visible_to_user["data"]["words"])
+        self.assertIn({"en": "legacy", "hi": "purana"}, visible_to_user["data"]["words"])
 
-        user_edit = {**admin_data, "words": [{"en": "book", "hi": "kitab"}]}
-        status, _, _ = self.request("/api/english/data", user_edit, user_cookie)
-        self.assertEqual(status, 200)
+        user_data = copy.deepcopy(visible_to_user["data"])
+        personal_apple = next(item for item in user_data["words"] if item["en"] == "apple")
+        user_data["words"] = [
+            item for item in user_data["words"] if item["en"] != "apple"
+        ]
+        personal_apple["hi"] = "user translation"
+        personal_apple["cats"] = ["Hard"]
+        user_data["oldWords"].append(personal_apple)
+        user_data["words"].append({"en": "book", "hi": "kitab"})
+        status, saved_user, _ = self.request("/api/english/data", user_data, user_cookie)
+        self.assertEqual(status, 200, saved_user)
+        self.assertEqual(saved_user["data"]["oldWords"], [personal_apple])
+        self.assertIn({"en": "book", "hi": "kitab"}, saved_user["data"]["words"])
+
         status, visible_to_admin, _ = self.request(
             "/api/english/data",
             cookie=admin_cookie,
         )
-        self.assertEqual(visible_to_admin["data"]["words"], user_edit["words"])
+        self.assertEqual(visible_to_admin["data"]["words"], admin_data["words"])
+        self.assertEqual(visible_to_admin["data"]["oldWords"], [])
+        self.assertNotIn({"en": "book", "hi": "kitab"}, visible_to_admin["data"]["words"])
+        self.assertNotIn({"en": "legacy", "hi": "purana"}, visible_to_admin["data"]["words"])
+
+        updated_admin_data = {
+            **admin_data,
+            "words": [
+                {"en": "apple", "hi": "admin translation", "sentence": "Updated by admin"},
+                {"en": "orange", "hi": "santara"},
+            ],
+        }
+        status, _, _ = self.request("/api/english/data", updated_admin_data, admin_cookie)
+        self.assertEqual(status, 200)
+
+        stale_user_data = copy.deepcopy(saved_user["data"])
+        next(item for item in stale_user_data["words"] if item["en"] == "book")["hi"] = (
+            "user's book translation"
+        )
+        status, merged_user, _ = self.request("/api/english/data", stale_user_data, user_cookie)
+        self.assertEqual(status, 200, merged_user)
+        merged_data = merged_user["data"]
+        apple = next(item for item in merged_data["oldWords"] if item["en"] == "apple")
+        self.assertEqual(apple["hi"], "user translation")
+        self.assertEqual(apple["cats"], ["Hard"])
+        self.assertEqual(apple["sentence"], "Updated by admin")
+        self.assertIn({"en": "orange", "hi": "santara"}, merged_data["words"])
+        self.assertIn({"en": "book", "hi": "user's book translation"}, merged_data["words"])
+
+        merged_data["words"] = [item for item in merged_data["words"] if item["en"] != "orange"]
+        status, _, _ = self.request("/api/english/data", merged_data, user_cookie)
+        self.assertEqual(status, 200)
+        status, user_after_delete, _ = self.request("/api/english/data", cookie=user_cookie)
+        self.assertEqual(status, 200)
+        self.assertNotIn({"en": "orange", "hi": "santara"}, user_after_delete["data"]["words"])
+        status, admin_after_delete, _ = self.request("/api/english/data", cookie=admin_cookie)
+        self.assertEqual(status, 200)
+        self.assertIn({"en": "orange", "hi": "santara"}, admin_after_delete["data"]["words"])
+
+        admin_without_apple = {
+            **updated_admin_data,
+            "words": [{"en": "orange", "hi": "santara"}],
+        }
+        status, _, _ = self.request("/api/english/data", admin_without_apple, admin_cookie)
+        self.assertEqual(status, 200)
+        status, user_after_admin_delete, _ = self.request("/api/english/data", cookie=user_cookie)
+        self.assertEqual(status, 200)
+        personal_apple = next(
+            item for item in user_after_admin_delete["data"]["oldWords"]
+            if item["en"] == "apple"
+        )
+        self.assertEqual(personal_apple["hi"], "user translation")
+
+        admin_question = {
+            "id": "admin-question",
+            "category": "Admin",
+            "question": "Admin question?",
+            "options": ["A", "B"],
+            "answer": 0,
+            "explanation": "Initial explanation",
+            "pool": "new",
+        }
+        status, _, _ = self.request(
+            "/api/english/error-sentences",
+            {"errorQuestions": [admin_question], "moreQuestions": []},
+            admin_cookie,
+        )
+        self.assertEqual(status, 200)
+        status, user_questions, _ = self.request(
+            "/api/english/error-sentences",
+            cookie=user_cookie,
+        )
+        personal_question = dict(user_questions["errorQuestions"][0])
+        personal_question["pool"] = "old"
+        local_question = {
+            "id": "user-question",
+            "category": "Personal",
+            "question": "User question?",
+            "options": ["C", "D"],
+            "answer": 1,
+            "explanation": "",
+            "pool": "new",
+        }
+        status, saved_questions, _ = self.request(
+            "/api/english/error-sentences",
+            {"errorQuestions": [personal_question, local_question], "moreQuestions": []},
+            user_cookie,
+        )
+        self.assertEqual(status, 200, saved_questions)
+        status, admin_questions, _ = self.request(
+            "/api/english/error-sentences",
+            cookie=admin_cookie,
+        )
+        self.assertEqual(status, 200)
+        self.assertEqual(admin_questions["errorQuestions"], [admin_question])
+
+        updated_admin_question = {**admin_question, "explanation": "Updated by admin"}
+        new_admin_question = {
+            "id": "admin-question-2",
+            "category": "Admin",
+            "question": "Another admin question?",
+            "options": ["E", "F"],
+            "answer": 0,
+            "explanation": "",
+            "pool": "new",
+        }
+        status, _, _ = self.request(
+            "/api/english/error-sentences",
+            {"errorQuestions": [updated_admin_question, new_admin_question], "moreQuestions": []},
+            admin_cookie,
+        )
+        self.assertEqual(status, 200)
+        status, merged_questions, _ = self.request(
+            "/api/english/error-sentences",
+            cookie=user_cookie,
+        )
+        self.assertEqual(status, 200)
+        local_admin_question = next(
+            item for item in merged_questions["errorQuestions"]
+            if item["id"] == "admin-question"
+        )
+        self.assertEqual(local_admin_question["pool"], "old")
+        self.assertEqual(local_admin_question["explanation"], "Updated by admin")
+        self.assertIn(new_admin_question, merged_questions["errorQuestions"])
+        self.assertIn(local_question, merged_questions["errorQuestions"])
         self.assertEqual(
             server._active_user_paths("contentuser")["dir"],
-            server._user_dir("contentadmin"),
+            server._user_dir("contentuser"),
         )
 
 

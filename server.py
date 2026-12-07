@@ -5,6 +5,7 @@ Open: http://127.0.0.1:8000
 """
 
 from datetime import datetime, timezone
+import copy
 import hashlib
 import hmac
 import importlib.util
@@ -366,28 +367,62 @@ def admin_delete_user(target_username: str) -> str:
         return uname
 
 
-def _active_user_paths(username: str | None):
-    if username:
-        doc = ensure_users_store()
-        storage_username = doc.get("sharedDataOwner") or _sanitize_username(username)
-        udir = _user_dir(storage_username)
-        _seed_user_files_from_base(udir)
-        return {
-            "dir": udir,
-            "vocab": udir / "vocab.json",
-            "idioms": udir / "idioms.json",
-            "missing": udir / "missing.json",
-            "error_sentences": udir / "error_sentences.json",
-            "deleted": udir / "deleted_items.json",
-        }
+def _english_paths(directory: Path):
     return {
-        "dir": ENGLISH_DIR,
-        "vocab": ENGLISH_DIR / "vocab.json",
-        "idioms": ENGLISH_DIR / "idioms.json",
-        "missing": ENGLISH_DIR / "missing.json",
-        "error_sentences": ENGLISH_DIR / "error_sentences.json",
-        "deleted": ENGLISH_DIR / "deleted_items.json",
+        "dir": directory,
+        "vocab": directory / "vocab.json",
+        "idioms": directory / "idioms.json",
+        "missing": directory / "missing.json",
+        "error_sentences": directory / "error_sentences.json",
+        "deleted": directory / "deleted_items.json",
     }
+
+
+def _user_role(username: str | None) -> str | None:
+    if not username:
+        return None
+    clean_username = _sanitize_username(username)
+    doc = ensure_users_store()
+    user = next(
+        (
+            item for item in doc.get("users", [])
+            if isinstance(item, dict) and item.get("username") == clean_username
+        ),
+        None,
+    )
+    return user.get("role", "user") if user else "user"
+
+
+def _shared_english_paths():
+    doc = ensure_users_store()
+    owner = doc.get("sharedDataOwner")
+    if not owner:
+        owner = next(
+            (
+                user.get("username") for user in doc.get("users", [])
+                if isinstance(user, dict) and user.get("role") == "admin"
+            ),
+            None,
+        )
+    if owner:
+        user_dir = _user_dir(owner)
+        _seed_user_files_from_base(user_dir)
+        return _english_paths(user_dir)
+    return _english_paths(ENGLISH_DIR)
+
+
+def _personal_english_paths(username: str):
+    user_dir = _user_dir(username)
+    user_dir.mkdir(parents=True, exist_ok=True)
+    return _english_paths(user_dir)
+
+
+def _active_user_paths(username: str | None):
+    if not username:
+        return _english_paths(ENGLISH_DIR)
+    if _user_role(username) == "admin":
+        return _shared_english_paths()
+    return _personal_english_paths(username)
 
 
 def _english_array(payload, key):
@@ -426,6 +461,222 @@ def _validate_english_data(data):
     return data
 
 
+_MISSING = object()
+
+
+def _copy_merge_value(value):
+    return _MISSING if value is _MISSING else copy.deepcopy(value)
+
+
+def _record_identity(item):
+    for field in ("identity", "id", "en", "idiom", "phrase", "word", "question"):
+        value = item.get(field)
+        if value is not None and str(value).strip():
+            return f"{field}:{str(value).strip().casefold()}"
+    return "json:" + json.dumps(item, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+
+
+def _indexed_records(items):
+    indexed = {}
+    occurrences = {}
+    for item in items:
+        identity = _record_identity(item)
+        occurrence = occurrences.get(identity, 0)
+        occurrences[identity] = occurrence + 1
+        indexed[f"{identity}#{occurrence}"] = item
+    return indexed
+
+
+def _three_way_merge(base, local, latest):
+    if local == base:
+        return _copy_merge_value(latest)
+    if latest == base:
+        return _copy_merge_value(local)
+
+    if base is _MISSING:
+        if local is _MISSING:
+            return _copy_merge_value(latest)
+        if latest is _MISSING:
+            return _copy_merge_value(local)
+        return _copy_merge_value(local)
+
+    if local is _MISSING:
+        return _MISSING
+    if latest is _MISSING:
+        return _MISSING if local == base else _copy_merge_value(local)
+
+    if isinstance(base, dict) and isinstance(local, dict) and isinstance(latest, dict):
+        merged = {}
+        keys = set(base) | set(local) | set(latest)
+        for key in keys:
+            value = _three_way_merge(
+                base.get(key, _MISSING),
+                local.get(key, _MISSING),
+                latest.get(key, _MISSING),
+            )
+            if value is not _MISSING:
+                merged[key] = value
+        return merged
+
+    if all(isinstance(value, list) for value in (base, local, latest)):
+        if all(isinstance(item, dict) for values in (base, local, latest) for item in values):
+            base_items = _indexed_records(base)
+            local_items = _indexed_records(local)
+            latest_items = _indexed_records(latest)
+            order = list(latest_items)
+            order.extend(key for key in local_items if key not in latest_items)
+            order.extend(key for key in base_items if key not in local_items and key not in latest_items)
+            merged = []
+            for key in order:
+                value = _three_way_merge(
+                    base_items.get(key, _MISSING),
+                    local_items.get(key, _MISSING),
+                    latest_items.get(key, _MISSING),
+                )
+                if value is not _MISSING:
+                    merged.append(value)
+            return merged
+
+    return _copy_merge_value(local)
+
+
+def _pooled_records(data, pools):
+    records = []
+    occurrences = {}
+    for pool in pools:
+        for item in data.get(pool, []):
+            identity = _record_identity(item)
+            occurrence = occurrences.get(identity, 0)
+            occurrences[identity] = occurrence + 1
+            records.append({
+                "identity": f"{identity}#{occurrence}",
+                "pool": pool,
+                "item": copy.deepcopy(item),
+            })
+    return records
+
+
+def _merge_pooled_items(base, local, latest, pools):
+    merged = _three_way_merge(
+        _pooled_records(base, pools),
+        _pooled_records(local, pools),
+        _pooled_records(latest, pools),
+    )
+    result = {pool: [] for pool in pools}
+    for record in merged:
+        result[record["pool"]].append(record["item"])
+    return result
+
+
+def _merge_string_items(base, local, latest):
+    def keyed(items):
+        return {item.casefold(): item for item in items}
+
+    merged = _three_way_merge(keyed(base), keyed(local), keyed(latest))
+    return sorted(merged.values(), key=str.casefold)
+
+
+def _merge_english_data(base, local, latest):
+    merged = {}
+    for pools in (("words", "oldWords"), ("idioms", "oldIdioms")):
+        merged.update(_merge_pooled_items(base, local, latest, pools))
+    merged["missingWords"] = _merge_string_items(
+        base["missingWords"],
+        local["missingWords"],
+        latest["missingWords"],
+    )
+    return _validate_english_data(merged)
+
+
+def _overlay_legacy_pooled_items(shared, legacy, pools):
+    shared_records = _pooled_records(shared, pools)
+    legacy_records = _pooled_records(legacy, pools)
+    by_identity = {record["identity"]: record for record in shared_records}
+    for record in legacy_records:
+        by_identity[record["identity"]] = record
+    result = {pool: [] for pool in pools}
+    for record in by_identity.values():
+        result[record["pool"]].append(record["item"])
+    return result
+
+
+def _overlay_legacy_english_data(shared, legacy):
+    merged = {}
+    for pools in (("words", "oldWords"), ("idioms", "oldIdioms")):
+        merged.update(_overlay_legacy_pooled_items(shared, legacy, pools))
+    missing = {item.casefold(): item for item in shared["missingWords"]}
+    for item in legacy["missingWords"]:
+        missing[item.casefold()] = item
+    merged["missingWords"] = sorted(missing.values(), key=str.casefold)
+    return _validate_english_data(merged)
+
+
+def _read_english_data(paths):
+    words, old_words = _read_english_pool_file(paths["vocab"], "words", "oldWords")
+    idioms, old_idioms = _read_english_pool_file(paths["idioms"], "idioms", "oldIdioms")
+    missing_words, _ = _read_english_pool_file(paths["missing"], "missingWords")
+    return _validate_english_data({
+        "words": words,
+        "oldWords": old_words,
+        "idioms": idioms,
+        "oldIdioms": old_idioms,
+        "missingWords": missing_words,
+    })
+
+
+def _read_legacy_english_data(username):
+    paths = _personal_english_paths(username)
+    defaults = {
+        "words": [], "oldWords": [], "idioms": [], "oldIdioms": [], "missingWords": [],
+    }
+    for filename, key, old_key in (
+        ("vocab", "words", "oldWords"),
+        ("idioms", "idioms", "oldIdioms"),
+        ("missing", "missingWords", None),
+    ):
+        path = paths[filename]
+        if path.exists():
+            values, old_values = _read_english_pool_file(path, key, old_key)
+            defaults[key] = values
+            if old_key:
+                defaults[old_key] = old_values
+    return _validate_english_data(defaults)
+
+
+def _personal_bank_state(username, bank, shared):
+    paths = _personal_english_paths(username)
+    state_path = paths["dir"] / f"personal_english_{bank}.json"
+    if state_path.exists():
+        state = _read_json_object(state_path)
+        if state.get("schemaVersion") != 1:
+            raise ValueError(f"{state_path.name} has an unsupported schema version")
+        base = state.get("base")
+        data = state.get("data")
+        if not isinstance(base, dict) or not isinstance(data, dict):
+            raise ValueError(f"{state_path.name} must contain base and data objects")
+        if bank == "data":
+            _validate_english_data(base)
+            _validate_english_data(data)
+        else:
+            _validate_english_question_banks(base)
+            _validate_english_question_banks(data)
+        return state_path, {"schemaVersion": 1, "base": base, "data": data}
+
+    if bank == "data":
+        legacy = _read_legacy_english_data(username)
+        data = _overlay_legacy_english_data(shared, legacy)
+    else:
+        legacy_path = paths["error_sentences"]
+        legacy = _read_json_object(legacy_path) if legacy_path.exists() else {
+            "errorQuestions": [], "moreQuestions": [],
+        }
+        data = _overlay_legacy_question_banks(shared, legacy)
+
+    state = {"schemaVersion": 1, "base": copy.deepcopy(shared), "data": data}
+    _atomic_write_json(state_path, state)
+    return state_path, state
+
+
 def _default_english_documents(paths):
     return {
         paths["vocab"]: {"words": [], "oldWords": []},
@@ -436,6 +687,10 @@ def _default_english_documents(paths):
 
 def ensure_english_data_files(username: str | None = None):
     paths = _active_user_paths(username)
+    _ensure_english_data_files_at(paths)
+
+
+def _ensure_english_data_files_at(paths):
     paths["dir"].mkdir(parents=True, exist_ok=True)
     for path, document in _default_english_documents(paths).items():
         if not path.exists():
@@ -477,10 +732,9 @@ def _validate_english_error_question(item, label="question"):
     return item
 
 
-def load_english_question_banks(username: str | None = None):
-    ensure_english_error_sentences_file(username)
-    paths = _active_user_paths(username)
-    document = _read_json_object(paths["error_sentences"])
+def _validate_english_question_banks(document):
+    if not isinstance(document, dict):
+        raise ValueError("English MCQ data must be a JSON object")
     error_questions = document.get("errorQuestions", [])
     more_questions = document.get("moreQuestions", [])
     if not isinstance(error_questions, list):
@@ -497,27 +751,82 @@ def load_english_question_banks(username: str | None = None):
     }
 
 
+def _read_english_question_banks(paths):
+    ensure_english_error_sentences_file_for_paths(paths)
+    document = _read_json_object(paths["error_sentences"])
+    return _validate_english_question_banks(document)
+
+
+def ensure_english_error_sentences_file_for_paths(paths):
+    paths["dir"].mkdir(parents=True, exist_ok=True)
+    if not paths["error_sentences"].exists():
+        _atomic_write_json(paths["error_sentences"], {"errorQuestions": [], "moreQuestions": []})
+
+
+def _legacy_overlay_list(shared, legacy):
+    merged = _indexed_records(shared)
+    merged.update(_indexed_records(legacy))
+    return list(merged.values())
+
+
+def _overlay_legacy_question_banks(shared, legacy):
+    shared = _validate_english_question_banks(shared)
+    legacy = _validate_english_question_banks(legacy)
+    return {
+        "errorQuestions": _legacy_overlay_list(shared["errorQuestions"], legacy["errorQuestions"]),
+        "moreQuestions": _legacy_overlay_list(shared["moreQuestions"], legacy["moreQuestions"]),
+    }
+
+
+def _global_english_paths(username):
+    if username:
+        return _shared_english_paths()
+    return _english_paths(ENGLISH_DIR)
+
+
+def load_english_question_banks(username: str | None = None):
+    with _ENGLISH_DATA_LOCK:
+        shared_paths = _global_english_paths(username)
+        shared = _read_english_question_banks(shared_paths)
+        if username and _user_role(username) != "admin":
+            state_path, state = _personal_bank_state(username, "questions", shared)
+            merged = _validate_english_question_banks(
+                _three_way_merge(state["base"], state["data"], shared)
+            )
+            state = {"schemaVersion": 1, "base": copy.deepcopy(shared), "data": merged}
+            _atomic_write_json(state_path, state)
+            return merged
+        return shared
+
+
 def persist_english_question_banks(payload, username: str | None = None):
     if not isinstance(payload, dict):
         raise ValueError("English MCQ payload must be a JSON object")
     with _ENGLISH_DATA_LOCK:
-        existing = load_english_question_banks(username)
-        error_questions = payload.get("errorQuestions", existing["errorQuestions"])
-        more_questions = payload.get("moreQuestions", existing["moreQuestions"])
-        if not isinstance(error_questions, list):
-            raise ValueError('English MCQ payload "errorQuestions" must be an array')
-        if not isinstance(more_questions, list):
-            raise ValueError('English MCQ payload "moreQuestions" must be an array')
-        for index, item in enumerate(error_questions, start=1):
-            _validate_english_error_question(item, f"question {index}")
-        for index, item in enumerate(more_questions, start=1):
-            _validate_english_error_question(item, f"More question {index}")
-        document = {
-            "errorQuestions": error_questions,
-            "moreQuestions": more_questions,
-        }
-        paths = _active_user_paths(username)
-        _atomic_write_json(paths["error_sentences"], document)
+        shared_paths = _global_english_paths(username)
+        shared = _read_english_question_banks(shared_paths)
+        is_personal = bool(username and _user_role(username) != "admin")
+        if is_personal:
+            state_path, state = _personal_bank_state(username, "questions", shared)
+            effective = _validate_english_question_banks(
+                _three_way_merge(state["base"], state["data"], shared)
+            )
+            client_data = _validate_english_question_banks({
+                "errorQuestions": payload.get("errorQuestions", effective["errorQuestions"]),
+                "moreQuestions": payload.get("moreQuestions", effective["moreQuestions"]),
+            })
+            document = _validate_english_question_banks(
+                _three_way_merge(state["data"], client_data, effective)
+            )
+            state = {"schemaVersion": 1, "base": copy.deepcopy(shared), "data": document}
+            _atomic_write_json(state_path, state)
+            return document
+
+        document = _validate_english_question_banks({
+            "errorQuestions": payload.get("errorQuestions", shared["errorQuestions"]),
+            "moreQuestions": payload.get("moreQuestions", shared["moreQuestions"]),
+        })
+        _atomic_write_json(shared_paths["error_sentences"], document)
         return document
 
 
@@ -543,19 +852,17 @@ def append_english_deleted(payload, username: str | None = None):
 
 
 def load_english_data(username: str | None = None):
-    ensure_english_data_files(username)
-    paths = _active_user_paths(username)
-    words, old_words = _read_english_pool_file(paths["vocab"], "words", "oldWords")
-    idioms, old_idioms = _read_english_pool_file(paths["idioms"], "idioms", "oldIdioms")
-    missing_words, _ = _read_english_pool_file(paths["missing"], "missingWords")
-    data = {
-        "words": words,
-        "oldWords": old_words,
-        "idioms": idioms,
-        "oldIdioms": old_idioms,
-        "missingWords": missing_words,
-    }
-    return _validate_english_data(data)
+    with _ENGLISH_DATA_LOCK:
+        shared_paths = _global_english_paths(username)
+        _ensure_english_data_files_at(shared_paths)
+        shared = _read_english_data(shared_paths)
+        if username and _user_role(username) != "admin":
+            state_path, state = _personal_bank_state(username, "data", shared)
+            data = _merge_english_data(state["base"], state["data"], shared)
+            state = {"schemaVersion": 1, "base": copy.deepcopy(shared), "data": data}
+            _atomic_write_json(state_path, state)
+            return data
+        return shared
 
 
 def persist_english_data(payload, username: str | None = None):
@@ -570,12 +877,21 @@ def persist_english_data(payload, username: str | None = None):
     }
     _validate_english_data(data)
     with _ENGLISH_DATA_LOCK:
-        ensure_english_data_files(username)
-        paths = _active_user_paths(username)
-        _atomic_write_json(paths["vocab"], {"words": data["words"], "oldWords": data["oldWords"]})
-        _atomic_write_json(paths["idioms"], {"idioms": data["idioms"], "oldIdioms": data["oldIdioms"]})
-        _atomic_write_json(paths["missing"], {"missingWords": data["missingWords"]})
-    return data
+        shared_paths = _global_english_paths(username)
+        _ensure_english_data_files_at(shared_paths)
+        shared = _read_english_data(shared_paths)
+        if username and _user_role(username) != "admin":
+            state_path, state = _personal_bank_state(username, "data", shared)
+            effective = _merge_english_data(state["base"], state["data"], shared)
+            data = _merge_english_data(state["data"], data, effective)
+            state = {"schemaVersion": 1, "base": copy.deepcopy(shared), "data": data}
+            _atomic_write_json(state_path, state)
+            return data
+
+        _atomic_write_json(shared_paths["vocab"], {"words": data["words"], "oldWords": data["oldWords"]})
+        _atomic_write_json(shared_paths["idioms"], {"idioms": data["idioms"], "oldIdioms": data["oldIdioms"]})
+        _atomic_write_json(shared_paths["missing"], {"missingWords": data["missingWords"]})
+        return data
 
 
 class UnifiedHandler(SimpleHTTPRequestHandler):
@@ -968,7 +1284,6 @@ class UnifiedHandler(SimpleHTTPRequestHandler):
                         {"ok": False, "error": "Login required."},
                     )
                     return
-
             if path == "/api/auth/login":
                 user = authenticate_user(payload.get("username", ""), payload.get("password", ""))
                 if not user:

@@ -17,8 +17,10 @@ Login & Admin:
 - The first account registered becomes the admin; later registrations are regular users.
 - Use the User button to log in, register, or log out. Logging out returns to the sign-in screen.
 - Admins can create accounts, change a user's role, reset passwords, and delete other accounts.
-- English study content is shared across all accounts. Any signed-in user can add, edit, move, mark hard, or delete content, and those changes are visible to everyone.
-- Shared content is stored locally in the first admin's `English/users/<username>/` folder; other users' old folders are retained but no longer used as separate active banks.
+- Admin English content is the shared base; users inherit admin additions and updates unless a personal override conflicts.
+- Regular users can add, edit, move, mark hard, and delete items in their own personal account without changing the admin's bank or another user's data.
+- Personal edits take priority for that account when the same item conflicts; unrelated admin field changes and new admin items continue to appear. Personal deletions hide the item only for that account.
+- Shared content is stored locally in the first admin's `English/users/<username>/` folder. Each regular user's personal changes are stored separately in that user's folder.
 - Leaving the role unchanged while resetting a password preserves the current role.
 - A password reset invalidates that account's existing login sessions. An admin cannot delete their own active account.
 - Accounts and study data stay on that computer and are not shared through Git.

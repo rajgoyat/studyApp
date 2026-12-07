@@ -1,9 +1,9 @@
 English/users.json
 English/.local_session_secret
-English/users/admin
-English/users/bablu1
-English/users/learner
-
+# English/users/admin
+# English/users/bablu1
+# English/users/learner
+English/users/goyat
 
 Microsoft/
 __pycache__/
