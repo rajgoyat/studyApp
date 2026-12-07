@@ -149,6 +149,9 @@ class AuthFlowTests(unittest.TestCase):
 
         admin_cookie, first_user = self.register("newadmin", "secure123")
         self.assertEqual(first_user["user"]["role"], "admin")
+        status, me, _ = self.request("/api/auth/me")
+        self.assertEqual(me["accounts"][0]["username"], "newadmin")
+        self.assertEqual(me["accounts"][0]["role"], "admin")
         status, data, _ = self.request("/api/english/data", cookie=admin_cookie)
         self.assertEqual(status, 200)
         self.assertTrue(data["ok"])

@@ -3835,7 +3835,7 @@ body.mcq-focus-mode .result-more-menu .action-menu-item{
 </style>
 </head>
 
-<body>
+<body class="auth-locked">
 
 <div class="board">
 
@@ -5667,7 +5667,7 @@ function tick(){
 
   // The normal study timer uses the frontend value selected by the user.
   // While Auto Play is active it is paused so it can never trigger the normal test flow.
-  if(autoPlayActive) return;
+  if(autoPlayActive || !currentRoundWords.length) return;
 
   timeLeft--;
 
@@ -9867,6 +9867,10 @@ wordHiEl.addEventListener("click", () => { __clearHiTimer(); __setHiOpacity("1",
   justify-content:center;
 }
 .local-auth-overlay.active{display:flex;}
+body.auth-locked > *:not(#localAuthOverlay){
+  visibility:hidden !important;
+  pointer-events:none !important;
+}
 .local-auth-card{
   width:min(540px,100%);
   max-height:calc(100vh - 40px);
@@ -10066,6 +10070,7 @@ wordHiEl.addEventListener("click", () => { __clearHiTimer(); __setHiOpacity("1",
       if(!currentSessionUser) return;
       overlay.classList.remove("active");
       overlay.setAttribute("aria-hidden", "true");
+      document.body.classList.remove("auth-locked");
     }
 
     function renderUserButton(user, accounts = []){
@@ -10180,7 +10185,7 @@ wordHiEl.addEventListener("click", () => { __clearHiTimer(); __setHiOpacity("1",
           authSub.textContent = "There is no admin yet. Create an account to set up admin access.";
           tabRegister.textContent = "Create admin account";
         }else{
-          authSub.textContent = "Sign in to continue. New signups are regular users.";
+          authSub.textContent = "Use your account username, not your display name. New signups are regular users.";
           tabRegister.textContent = "New User";
         }
         if(reloadApp && currentSessionUser && typeof initializeEnglishApp === "function"){
@@ -10190,6 +10195,7 @@ wordHiEl.addEventListener("click", () => { __clearHiTimer(); __setHiOpacity("1",
         if(currentSessionUser){
           if(reloadApp) closeOverlay();
         }else{
+          document.body.classList.add("auth-locked");
           overlay.classList.add("active");
           overlay.setAttribute("aria-hidden", "false");
           showPane("login");

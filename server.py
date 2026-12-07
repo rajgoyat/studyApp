@@ -733,18 +733,15 @@ class UnifiedHandler(SimpleHTTPRequestHandler):
                     "ok": True,
                     "authenticated": bool(user),
                     "user": user,
-                    "accounts": (
-                        [
-                            {
-                                "username": u["username"],
-                                "displayName": u.get("displayName") or u["username"],
-                                "role": u.get("role", "user"),
-                            }
-                            for u in users
-                            if isinstance(u, dict)
-                        ]
-                        if user else []
-                    ),
+                    "accounts": [
+                        {
+                            "username": u["username"],
+                            "displayName": u.get("displayName") or u["username"],
+                            "role": u.get("role", "user"),
+                        }
+                        for u in users
+                        if isinstance(u, dict)
+                    ],
                     "adminSetupRequired": not any(
                         isinstance(u, dict) and u.get("role") == "admin"
                         for u in users
