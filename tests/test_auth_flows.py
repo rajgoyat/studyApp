@@ -24,10 +24,10 @@ class AuthFlowTests(unittest.TestCase):
         for item in self.patches:
             item.start()
 
-        self.httpd = server.ThreadingHTTPServer(("127.0.0.1", 0), server.UnifiedHandler)
+        self.httpd = server.ThreadingHTTPServer(("0.0.0.0", 0), server.UnifiedHandler)
         self.thread = threading.Thread(target=self.httpd.serve_forever, daemon=True)
         self.thread.start()
-        self.base_url = f"http://127.0.0.1:{self.httpd.server_port}"
+        self.base_url = f"http://0.0.0.0:{self.httpd.server_port}"
 
     def tearDown(self):
         self.httpd.shutdown()

@@ -1,10 +1,11 @@
 """Unified server for English, GK, Math and Reasoning apps with Local User & Admin support.
 
 Run from this folder with: python server.py
-Open: http://127.0.0.1:8000
+Open: http://0.0.0.0:8000
 """
 
 from datetime import datetime, timezone
+import argparse
 import copy
 import hashlib
 import hmac
@@ -1542,9 +1543,19 @@ def subject_module(subject):
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description="Run the Study App Hub server.")
+    parser.add_argument(
+        "--bind",
+        default="0.0.0.0",
+        help="Address to listen on (use 0.0.0.0 to allow access from your local network).",
+    )
+    args = parser.parse_args()
+
     ensure_users_store()
-    server = ThreadingHTTPServer(("127.0.0.1", 8000), UnifiedHandler)
-    print("Study App Hub is running at http://127.0.0.1:8000")
+    server = ThreadingHTTPServer((args.bind, 8000), UnifiedHandler)
+    print("Study App Hub is running at http://0.0.0.0:8000")
+    if args.bind == "0.0.0.0":
+        print("Listening on all network interfaces; open http://<computer-LAN-IP>:8000 on your phone.")
     print("Create the first account in the app; it will be the admin account.")
     print("Apps: /english/ /gk/ /math/ /reasoning/")
     try:

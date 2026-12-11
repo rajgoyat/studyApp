@@ -7,7 +7,13 @@ Setup & Run:
 2. Run in terminal / Command Prompt:
    python server.py
 3. Open in browser:
-   http://127.0.0.1:8000/english/
+   http://0.0.0.0:8000/english/
+
+To use the app from a phone on the same Wi-Fi:
+1. Start the server with: `python server.py --bind 0.0.0.0`
+2. Find this computer's IPv4 address with `ipconfig`.
+3. On the phone, open `http://<computer-IPv4-address>:8000/english/`.
+   If Windows Firewall prompts you, allow Python on your private network.
 
 Account profiles are stored in:
 English/users.json

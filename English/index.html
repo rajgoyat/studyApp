@@ -4829,7 +4829,7 @@ async function loadServerData(){
   }catch(e){
     console.error("English server load failed:", e);
     setServerStatus(
-      "Server unavailable. Run python server.py and open http://127.0.0.1:8000/english/.",
+      "Server unavailable. Run python server.py and open http://0.0.0.0:8000/english/.",
       "error"
     );
     return false;
@@ -10094,7 +10094,7 @@ body.auth-locked > *:not(#localAuthOverlay){
 
     async function apiCall(url, options = {}){
       if(window.location.protocol === "file:"){
-        throw new Error("App file:// se khula hai. Terminal mein 'python server.py' chalakar http://127.0.0.1:8000/english/ kholein.");
+        throw new Error("App file:// se khula hai. Terminal mein 'python server.py' chalakar http://0.0.0.0:8000/english/ kholein.");
       }
       let res;
       try{
