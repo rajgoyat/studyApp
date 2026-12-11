@@ -58,6 +58,17 @@
       ]
     },
     {
+      "en": "Abdication (Noun)",
+      "hi": "त्याग / पदत्याग",
+      "meaning": "Giving up a duty, throne or responsibility",
+      "sentence": "The abdication of the king surprised the nation.",
+      "syn": "Resignation (इस्तीफ़ा), Renunciation (त्याग), Surrender (समर्पण)",
+      "ant": "Assumption (ग्रहण), Retention (बनाए रखना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Abduct (V.)",
       "hi": "अपहरण करना [#R-1 (2)]",
       "meaning": "To take someone away illegally by force",
@@ -280,6 +291,17 @@
       ]
     },
     {
+      "en": "Abstraction (Noun)",
+      "hi": "अमूर्तता",
+      "meaning": "A general idea not tied to a concrete thing",
+      "sentence": "Freedom is an abstraction, not a physical object.",
+      "syn": "Concept (अवधारणा), Idea (विचार), Notion (धारणा)",
+      "ant": "Concreteness (मूर्तता), Reality (यथार्थ)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Abstruse (Adj.)",
       "hi": "गूढ़ / समझने में कठिन",
       "meaning": "Difficult to understand; obscure",
@@ -361,6 +383,17 @@
       ]
     },
     {
+      "en": "Accentuated (Verb)",
+      "hi": "उभारना / ज़ोर देना",
+      "meaning": "Made more noticeable or prominent",
+      "sentence": "The dark dress accentuated her fair complexion.",
+      "syn": "Emphasise (ज़ोर देना), Highlight (उभारना), Stress (बल देना)",
+      "ant": "Downplay (कम आँकना), Minimise (घटाना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Accept (V.)",
       "hi": "स्वीकार करना [#R-10]",
       "meaning": "To agree to receive or take",
@@ -394,6 +427,17 @@
       ]
     },
     {
+      "en": "Accidentally (Adv.)",
+      "hi": "संयोगवश",
+      "meaning": "By chance, not intended",
+      "sentence": "She accidentally broke the vase.",
+      "syn": "Unintentionally (अनजाने में), Inadvertently (भूलवश), By chance (संयोग से)",
+      "ant": "Deliberately (जानबूझकर), Intentionally (इरादतन)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Accolade (N.)",
       "hi": "सम्मान [#R-4 (4)]",
       "meaning": "An honor or award",
@@ -402,6 +446,17 @@
       "ant": "Blame (दोष), Criticism (आलोचना)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Accommodate (Verb)",
+      "hi": "समायोजित करना / ठहराना",
+      "meaning": "To provide space or adapt to needs",
+      "sentence": "The hotel can accommodate 200 guests.",
+      "syn": "Adapt (ढालना), House (ठहराना), Oblige (उपकृत करना)",
+      "ant": "Refuse (इनकार करना), Exclude (बाहर रखना)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -427,14 +482,26 @@
       ]
     },
     {
-      "en": "Accountable (Adj.)",
-      "hi": "जवाबदेह [#R-2 (2)]",
-      "meaning": "Required to justify actions or decisions",
-      "sentence": "",
-      "syn": "Answerable (उत्तरदायी)",
-      "ant": "Irresponsible (गैर जिम्मेदार), Exempt (मुक्त, रहित)",
+      "en": "Accountability (Noun)",
+      "hi": "जवाबदेही",
+      "meaning": "Being responsible for one's actions",
+      "sentence": "Officials must be held to accountability.",
+      "syn": "Responsibility (ज़िम्मेदारी), Liability (उत्तरदायित्व), Answerability (जवाबदेही)",
+      "ant": "Irresponsibility (गैर-ज़िम्मेदारी), Unaccountability (अनुत्तरदायित्व)",
       "cats": [
-        "C2_Any-&-Syn"
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Accountable (Adj.)",
+      "hi": "जवाबदेह",
+      "meaning": "Answerable for one's actions",
+      "sentence": "Leaders must be accountable to the public.",
+      "syn": "Responsible (ज़िम्मेदार), Liable (उत्तरदायी), Answerable (जवाबदेह)",
+      "ant": "Unaccountable (अनुत्तरदायी), Irresponsible (गैर-ज़िम्मेदार)",
+      "cats": [
+        "C2_Any-&-Syn",
+        "Cloze_Test_26"
       ]
     },
     {
@@ -446,6 +513,17 @@
       "ant": "Disperse (बितराना), Scatter (बिखेरना), Squander (बर्बाद करना)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Accumulated (Verb)",
+      "hi": "संचित किया",
+      "meaning": "Gathered together over time",
+      "sentence": "Dust had accumulated on the shelves.",
+      "syn": "Amassed (जमा किया), Collected (एकत्र किया), Gathered (बटोरा)",
+      "ant": "Dispersed (बिखेरा), Spent (खर्च किया)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -593,13 +671,14 @@
     },
     {
       "en": "Acute (Adj.)",
-      "hi": "तीव्र [#R-5 (2)]",
-      "meaning": "Severe or intense in effect",
-      "sentence": "",
-      "syn": "Sharp (तेज), Severe (गंभीर)",
-      "ant": "Stupidity (मूर्खता), Blunt (कम धार वाला), Dull (मंद)",
+      "hi": "तीव्र / गंभीर",
+      "meaning": "Very serious or severe",
+      "sentence": "The country faces an acute water shortage.",
+      "syn": "Severe (गंभीर), Intense (प्रबल), Critical (संकटपूर्ण)",
+      "ant": "Mild (हल्का), Chronic (दीर्घकालिक)",
       "cats": [
-        "C2_Any-&-Syn"
+        "C2_Any-&-Syn",
+        "Cloze_Test_26"
       ]
     },
     {
@@ -638,13 +717,14 @@
     },
     {
       "en": "Adequate (Adj.)",
-      "hi": "पर्याप्त [#R-7 (1)]",
-      "meaning": "Enough or satisfactory",
-      "sentence": "",
-      "syn": "Sufficient (पर्याप्त), Enough (काफी)",
-      "ant": "Wanting (अपर्याप्त)",
+      "hi": "पर्याप्त",
+      "meaning": "Enough for a purpose",
+      "sentence": "Make adequate arrangements for guests.",
+      "syn": "Sufficient (काफ़ी), Enough (पर्याप्त), Satisfactory (संतोषजनक)",
+      "ant": "Inadequate (अपर्याप्त), Insufficient (नाकाफ़ी)",
       "cats": [
-        "C2_Any-&-Syn"
+        "C2_Any-&-Syn",
+        "Cloze_Test_26"
       ]
     },
     {
@@ -656,6 +736,28 @@
       "ant": "Flout (अवहेलना करना), Disobey (अवज्ञा करना)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Adhere to (Phrasal V.)",
+      "hi": "का पालन करना",
+      "meaning": "To stick to a rule or belief",
+      "sentence": "All citizens must adhere to the law.",
+      "syn": "Follow (पालन करना), Obey (मानना), Stick to (चिपके रहना)",
+      "ant": "Violate (उल्लंघन करना), Deviate (भटकना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Adjudication (Noun)",
+      "hi": "न्यायिक निर्णय",
+      "meaning": "A formal judgment on a dispute",
+      "sentence": "The matter is pending for adjudication in court.",
+      "syn": "Judgment (फ़ैसला), Ruling (निर्णय), Verdict (निर्णय)",
+      "ant": "Indecision (अनिर्णय)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -805,6 +907,28 @@
       ]
     },
     {
+      "en": "Adventurism (Noun)",
+      "hi": "दुस्साहसवाद",
+      "meaning": "Reckless involvement in risky actions",
+      "sentence": "Military adventurism cost the nation dearly.",
+      "syn": "Recklessness (लापरवाही), Rashness (उतावलापन), Daring (दुस्साहस)",
+      "ant": "Caution (सावधानी), Prudence (विवेक)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Adversarial (Adj.)",
+      "hi": "विरोधी / प्रतिद्वंद्वी",
+      "meaning": "Involving opposition or conflict",
+      "sentence": "The two parties have an adversarial relationship.",
+      "syn": "Hostile (शत्रुतापूर्ण), Antagonistic (विरोधी), Opposing (प्रतिकूल)",
+      "ant": "Friendly (मित्रवत), Cooperative (सहयोगी)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Adversary (N.)",
       "hi": "विरोधी [#R-5 (1)]",
       "meaning": "An opponent in a contest or dispute",
@@ -869,6 +993,17 @@
       "ant": "Surly (चिड़चिड़ा), Hostile (शत्रुतापूर्ण), Reserved (संकोची)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Affective (Adj.)",
+      "hi": "भावात्मक",
+      "meaning": "Relating to moods and emotions",
+      "sentence": "The film had a deep affective impact.",
+      "syn": "Emotional (भावनात्मक), Sentimental (भावुक), Passionate (जोशीला)",
+      "ant": "Rational (तर्कसंगत), Unemotional (भावहीन)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -939,6 +1074,17 @@
       ]
     },
     {
+      "en": "After all (Phrase)",
+      "hi": "आख़िरकार / आख़िर",
+      "meaning": "Despite everything; in the end",
+      "sentence": "He is a child after all.",
+      "syn": "Ultimately (अंततः), Eventually (आख़िरकार), Anyway (फिर भी)",
+      "ant": "Initially (शुरू में)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Aggrandize (V.)",
       "hi": "शक्ति बढ़ाना [#R-1 (1)]",
       "meaning": "To increase the power, status, or wealth",
@@ -969,6 +1115,17 @@
       "ant": "Alleviate (शांत करना), Soothe (सांत्वना देना), Conciliate (मेल-मिलाप करना)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Aggression (Noun)",
+      "hi": "आक्रामकता",
+      "meaning": "Hostile or violent behaviour",
+      "sentence": "The country condemned the act of aggression.",
+      "syn": "Hostility (शत्रुता), Belligerence (युद्धप्रियता), Violence (हिंसा)",
+      "ant": "Peace (शांति), Passivity (निष्क्रियता)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -1182,6 +1339,17 @@
       ]
     },
     {
+      "en": "Alphabetized (Verb)",
+      "hi": "वर्णानुक्रम में लगाया",
+      "meaning": "Arranged in alphabetical order",
+      "sentence": "The files were alphabetized by surname.",
+      "syn": "Sorted (क्रम में लगाया), Ordered (व्यवस्थित किया), Arranged (सजाया)",
+      "ant": "Jumbled (उलझाया), Shuffled (मिलाया)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Alter (V.)",
       "hi": "बदलना [#R-3]",
       "meaning": "To change in form, nature, or character",
@@ -1204,6 +1372,28 @@
       ]
     },
     {
+      "en": "Alternatively (Adv.)",
+      "hi": "वैकल्पिक रूप से",
+      "meaning": "As another option",
+      "sentence": "You can go by train; alternatively, take a bus.",
+      "syn": "Otherwise (अन्यथा), Instead (इसके बदले), Or (या)",
+      "ant": "Additionally (इसके अलावा)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Although (Conj.)",
+      "hi": "यद्यपि",
+      "meaning": "In spite of the fact that",
+      "sentence": "Although he was tired, he kept working.",
+      "syn": "Though (यद्यपि), Even though (भले ही), While (जबकि)",
+      "ant": "Because (क्योंकि), Since (चूँकि)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Altruism (N.)",
       "hi": "परोपकार / निस्वार्थता",
       "meaning": "Disinterested and selfless concern for the well-being of others",
@@ -1223,6 +1413,17 @@
       "ant": "Selfish (स्वार्थी), Egoistic (स्वार्थी)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Amalgamated (Verb)",
+      "hi": "विलय करना / मिलाना",
+      "meaning": "Combined or merged into one",
+      "sentence": "The two banks were amalgamated into a single entity.",
+      "syn": "Merge (विलय करना), Blend (मिलाना), Unite (जोड़ना)",
+      "ant": "Separate (अलग करना), Divide (बाँटना)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -1339,6 +1540,17 @@
       ]
     },
     {
+      "en": "Amnesia (Noun)",
+      "hi": "स्मृति-लोप",
+      "meaning": "Partial or total loss of memory",
+      "sentence": "He suffered amnesia after the accident.",
+      "syn": "Memory loss (स्मृति-हानि), Forgetfulness (भूलने की आदत)",
+      "ant": "Memory (स्मृति), Recall (स्मरण)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Amorphous (Adj.)",
       "hi": "आकारहीन [#R-1 (2)]",
       "meaning": "Without a clearly defined shape or form",
@@ -1359,6 +1571,17 @@
       "cats": [
         "C2_Any-&-Syn",
         "2026_cgl"
+      ]
+    },
+    {
+      "en": "Amplifier (Noun)",
+      "hi": "प्रवर्धक",
+      "meaning": "A device or thing that increases strength or volume",
+      "sentence": "Social media can be an amplifier of rumours.",
+      "syn": "Booster (बढ़ाने वाला), Intensifier (तीव्रक), Magnifier (आवर्धक)",
+      "ant": "Dampener (मंद करने वाला), Suppressor (दमनकर्ता)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -1385,13 +1608,14 @@
     },
     {
       "en": "Anachronistic (Adj.)",
-      "hi": "पुराने जमाने का [#R-1 (2)]",
-      "meaning": "Belonging to a different time; old-fashioned or out of date",
-      "sentence": "",
-      "syn": "Outdated (अप्रचलित)",
-      "ant": "Contemporary (समकालीन)",
+      "hi": "कालविरुद्ध",
+      "meaning": "Belonging to a wrong or outdated time period",
+      "sentence": "A mobile phone in a medieval film is anachronistic.",
+      "syn": "Outdated (पुराना), Obsolete (अप्रचलित), Archaic (प्राचीन)",
+      "ant": "Contemporary (समकालीन), Modern (आधुनिक)",
       "cats": [
-        "C2_Any-&-Syn"
+        "C2_Any-&-Syn",
+        "Cloze_Test_26"
       ]
     },
     {
@@ -1436,6 +1660,17 @@
       "ant": "Descendant (वंशज)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Anchoring (Noun/Verb)",
+      "hi": "आधार / लंगर डालना",
+      "meaning": "Fixing firmly as a base",
+      "sentence": "The anchoring of values begins at home.",
+      "syn": "Securing (सुरक्षित करना), Fixing (स्थिर करना), Grounding (आधार देना)",
+      "ant": "Loosening (ढीला करना), Unsettling (अस्थिर करना)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -1513,6 +1748,17 @@
       "ant": "Customary (परंपरागत), Regular (नियमित), Conforming (अनुरूप)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Anonymity (Noun)",
+      "hi": "गुमनामी",
+      "meaning": "The condition of being unknown by name",
+      "sentence": "The donor requested anonymity.",
+      "syn": "Namelessness (अनामता), Obscurity (गुमनामी), Secrecy (गोपनीयता)",
+      "ant": "Fame (प्रसिद्धि), Identity (पहचान)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -1613,6 +1859,17 @@
       "ant": "Consoling (सांत्वना देने वाला), Appealing (मनभावन)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Apparatus (Noun)",
+      "hi": "उपकरण / तंत्र",
+      "meaning": "Equipment or a system for a particular purpose",
+      "sentence": "The lab apparatus was checked before the experiment.",
+      "syn": "Equipment (उपकरण), Machinery (तंत्र), Device (यंत्र)",
+      "ant": "Disorder (अव्यवस्था)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -1750,13 +2007,14 @@
     },
     {
       "en": "Arbitrary (Adj.)",
-      "hi": "मनमाना [#R-1 (3)]",
-      "meaning": "Based on personal choice rather than reason or rule",
-      "sentence": "",
-      "syn": "Random (अनियमित)",
-      "ant": "Lawful (कानूनी), Regular (नियमित)",
+      "hi": "मनमाना",
+      "meaning": "Based on random choice, not reason",
+      "sentence": "The decision seemed arbitrary and unfair.",
+      "syn": "Random (यादृच्छिक), Capricious (सनकी), Whimsical (मनमौजी)",
+      "ant": "Reasoned (तर्कसंगत), Systematic (व्यवस्थित)",
       "cats": [
-        "C2_Any-&-Syn"
+        "C2_Any-&-Syn",
+        "Cloze_Test_26"
       ]
     },
     {
@@ -1779,6 +2037,28 @@
       "ant": "Neologism (नया शब्द), Coinage (नया गढ़ा शब्द), Modernism (आधुनिकता)",
       "cats": [
         "2026_cgl"
+      ]
+    },
+    {
+      "en": "Architecture (Noun)",
+      "hi": "वास्तुकला / संरचना",
+      "meaning": "The design or structure of buildings or systems",
+      "sentence": "The architecture of the fort attracts many tourists.",
+      "syn": "Design (रचना), Structure (संरचना), Construction (निर्माण)",
+      "ant": "Chaos (अव्यवस्था)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Archival (Adj.)",
+      "hi": "अभिलेखीय",
+      "meaning": "Relating to stored historical records",
+      "sentence": "The museum holds archival photographs of the freedom struggle.",
+      "syn": "Recorded (दर्ज), Historical (ऐतिहासिक), Documentary (प्रलेखीय)",
+      "ant": "Current (वर्तमान), Unrecorded (अलिखित)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -1883,13 +2163,25 @@
     },
     {
       "en": "Articulate (Adj.)",
-      "hi": "स्पष्ट [#R-3 (2)]",
-      "meaning": "Expressing oneself readily, clearly, and effectively",
-      "sentence": "",
-      "syn": "Modest (विनम्र), Humble (विनम्र)",
-      "ant": "",
+      "hi": "वाक्पटु",
+      "meaning": "Able to express ideas clearly",
+      "sentence": "She is an articulate speaker.",
+      "syn": "Eloquent (वाक्पटु), Fluent (धाराप्रवाह), Expressive (अभिव्यंजक)",
+      "ant": "Inarticulate (अस्पष्ट), Tongue-tied (हकलाने वाला)",
       "cats": [
-        "C2_Any-&-Syn"
+        "C2_Any-&-Syn",
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Artifact (Noun)",
+      "hi": "कलाकृति / पुरावशेष",
+      "meaning": "An object made by humans, of historical interest",
+      "sentence": "The museum displays artifacts from the Indus Valley.",
+      "syn": "Relic (अवशेष), Antique (प्राचीन वस्तु), Remnant (बचा हुआ अंश)",
+      "ant": "Modern product (आधुनिक वस्तु)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -1916,13 +2208,14 @@
     },
     {
       "en": "Ascetic (Adj./N.)",
-      "hi": "तपस्वी / संयमी",
-      "meaning": "Practicing severe self-discipline and abstaining from indulgence",
-      "sentence": "He lived an ascetic life in a small mountain cabin.",
-      "syn": "Austere (कठोर), Abstinent (संयमी), Spartan (सादा)",
-      "ant": "Hedonistic (भोगवादी), Self-indulgent (विलासी), Luxurious (वैभवपूर्ण)",
+      "hi": "संन्यासी / तपस्वी",
+      "meaning": "Strictly self-disciplined; avoiding pleasure",
+      "sentence": "He lived an ascetic life in the mountains.",
+      "syn": "Austere (कठोर), Abstemious (संयमी), Self-denying (आत्म-संयमी)",
+      "ant": "Hedonistic (भोगवादी), Luxurious (विलासी)",
       "cats": [
-        "2026_cgl"
+        "2026_cgl",
+        "Cloze_Test_26"
       ]
     },
     {
@@ -1934,6 +2227,17 @@
       "ant": "",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Aspire to (Phrasal V.)",
+      "hi": "की आकांक्षा करना",
+      "meaning": "To strongly desire to achieve",
+      "sentence": "She aspires to become an IAS officer.",
+      "syn": "Aim for (लक्ष्य रखना), Yearn for (लालायित होना), Desire (चाहना)",
+      "ant": "Abandon (त्यागना), Give up (छोड़ देना)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -2014,6 +2318,17 @@
       ]
     },
     {
+      "en": "Assimilated (Verb)",
+      "hi": "आत्मसात किया",
+      "meaning": "Absorbed and integrated fully",
+      "sentence": "The immigrants assimilated into local culture.",
+      "syn": "Absorbed (समाहित), Integrated (एकीकृत), Digested (पचाया)",
+      "ant": "Rejected (ठुकराया), Excluded (बहिष्कृत)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Assist (V.)",
       "hi": "सहायता करना [#R-4 (2)]",
       "meaning": "To help someone, typically by doing a share of the work",
@@ -2058,6 +2373,17 @@
       ]
     },
     {
+      "en": "At first hand (Idiom)",
+      "hi": "प्रत्यक्ष रूप से",
+      "meaning": "Directly, from the original source",
+      "sentence": "I learnt the news at first hand.",
+      "syn": "Directly (सीधे), Personally (व्यक्तिगत रूप से), Firsthand (प्रत्यक्ष)",
+      "ant": "Second-hand (अप्रत्यक्ष), Indirectly (परोक्ष रूप से)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "At loggerheads (Idiom)",
       "hi": "तीखे मतभेद या संघर्ष में",
       "meaning": "In strong disagreement or conflict",
@@ -2077,6 +2403,17 @@
       "ant": "Independent (स्वतंत्र), Autonomous (स्वावलंबी)",
       "cats": [
         "2026_cgl"
+      ]
+    },
+    {
+      "en": "At the cost of (Phrase)",
+      "hi": "की कीमत पर",
+      "meaning": "With the loss or sacrifice of something",
+      "sentence": "He succeeded at the cost of his health.",
+      "syn": "At the expense of (की क़ीमत पर), Sacrificing (त्याग कर)",
+      "ant": "At the benefit of (के लाभ पर)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -2194,13 +2531,14 @@
     },
     {
       "en": "Autonomy (N.)",
-      "hi": "स्वराज्य [#R-9 (1)]",
-      "meaning": "The right or condition of self-government",
-      "sentence": "",
-      "syn": "Independence (स्वतंत्रता)",
-      "ant": "Dependence (निर्भरता)",
+      "hi": "स्वायत्तता",
+      "meaning": "Freedom to govern oneself",
+      "sentence": "The university enjoys academic autonomy.",
+      "syn": "Independence (स्वतंत्रता), Self-rule (स्वशासन), Sovereignty (संप्रभुता)",
+      "ant": "Dependence (निर्भरता), Subjugation (अधीनता)",
       "cats": [
-        "C2_Any-&-Syn"
+        "C2_Any-&-Syn",
+        "Cloze_Test_26"
       ]
     },
     {
@@ -2435,6 +2773,17 @@
       "ant": "Ugly (कुरूप), Blemished (विकृत), Hideous (भयानक)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Because (Conj.)",
+      "hi": "क्योंकि",
+      "meaning": "For the reason that",
+      "sentence": "He failed because he did not study.",
+      "syn": "Since (चूँकि), As (जैसा कि), For (क्योंकि)",
+      "ant": "Although (यद्यपि), Despite (बावजूद)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -2863,6 +3212,17 @@
       ]
     },
     {
+      "en": "Break down (Phrasal V.)",
+      "hi": "टूटना / विश्लेषण करना",
+      "meaning": "To fail or analyse in parts",
+      "sentence": "The car broke down on the highway.",
+      "syn": "Collapse (ढहना), Fail (विफल होना), Analyse (विश्लेषण करना)",
+      "ant": "Repair (मरम्मत करना), Function (काम करना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Break new ground (Idiom)",
       "hi": "नया कीर्तिमान या नवाचार करना",
       "meaning": "To innovate or pioneer something previously undone",
@@ -2927,6 +3287,39 @@
       "ant": "Bleak (धुंधला), Dusky (कम रोशनी वाला), Dull (बेरौनक), Dark (अंधेरा)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Bring forward (Phrasal V.)",
+      "hi": "आगे लाना / पहले करना",
+      "meaning": "To propose or move to an earlier time",
+      "sentence": "The meeting was brought forward to Monday.",
+      "syn": "Advance (आगे बढ़ाना), Propose (प्रस्तावित करना), Present (प्रस्तुत करना)",
+      "ant": "Postpone (टालना), Delay (विलंब करना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Bring over (Phrasal V.)",
+      "hi": "साथ लाना / राज़ी करना",
+      "meaning": "To fetch or convince someone",
+      "sentence": "He brought over his friends for dinner.",
+      "syn": "Fetch (लाना), Convince (मनाना), Carry (ले जाना)",
+      "ant": "Send away (भेज देना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Bring up (Phrasal V.)",
+      "hi": "पालना / प्रस्ताव रखना",
+      "meaning": "To raise a child or mention a topic",
+      "sentence": "She brought up three children alone.",
+      "syn": "Raise (पालना), Mention (उल्लेख करना), Rear (पोषण करना)",
+      "ant": "Neglect (उपेक्षा करना), Ignore (अनदेखा करना)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -3018,6 +3411,28 @@
       ]
     },
     {
+      "en": "Build a balance (Phrase)",
+      "hi": "संतुलन बनाना (गलत प्रयोग)",
+      "meaning": "Not a standard idiom in English",
+      "sentence": "\"Build a balance\" is not the correct collocation.",
+      "syn": "Mistake (गलती)",
+      "ant": "Strike a balance (संतुलन बनाना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Build up (Phrasal V.)",
+      "hi": "बढ़ाना / जमा होना",
+      "meaning": "To increase gradually",
+      "sentence": "Build up your stamina slowly.",
+      "syn": "Accumulate (जमा करना), Strengthen (मज़बूत करना), Develop (विकसित करना)",
+      "ant": "Reduce (घटाना), Weaken (कमज़ोर करना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Buoyant (Adj.)",
       "hi": "तैरता हुआ, खुशमिजाज [#R-4 (3)]",
       "meaning": "Able to float or rise; Cheerful, positive, and lively in mood",
@@ -3051,6 +3466,17 @@
       ]
     },
     {
+      "en": "By comparison (Phrase)",
+      "hi": "तुलना में",
+      "meaning": "When compared with something else",
+      "sentence": "By comparison, last year was easier.",
+      "syn": "In contrast (इसके विपरीत), Relatively (अपेक्षाकृत), Comparatively (तुलनात्मक रूप से)",
+      "ant": "Absolutely (पूर्णतः)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "By leaps and bounds (Idiom)",
       "hi": "तेज़ी से / दिन दूनी रात चौगुनी",
       "meaning": "Rapidly and noticeably",
@@ -3059,6 +3485,17 @@
       "ant": "Gradually (धीरे-धीरे), Stagnantly (स्थिर रूप से)",
       "cats": [
         "2026_cgl"
+      ]
+    },
+    {
+      "en": "Bypassing (Verb)",
+      "hi": "बगल से निकलना",
+      "meaning": "Going around or avoiding",
+      "sentence": "Bypassing the rules can lead to penalty.",
+      "syn": "Circumventing (टालना), Avoiding (बचना), Skirting (किनारे से निकलना)",
+      "ant": "Following (पालन करना), Confronting (सामना करना)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -3096,6 +3533,17 @@
       ]
     },
     {
+      "en": "Call into question (Idiom)",
+      "hi": "संदेह खड़ा करना",
+      "meaning": "To raise doubts about something",
+      "sentence": "The report calls into question his honesty.",
+      "syn": "Doubt (संदेह करना), Challenge (चुनौती देना), Dispute (विवाद करना)",
+      "ant": "Confirm (पुष्टि करना), Endorse (समर्थन करना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Call it a day (Idiom)",
       "hi": "आज का काम समाप्त करना",
       "meaning": "To stop working for the day or end an activity",
@@ -3104,6 +3552,17 @@
       "ant": "Kick off (शुरू करना), Resume (फिर शुरू करना)",
       "cats": [
         "2026_cgl"
+      ]
+    },
+    {
+      "en": "Call off (Phrasal V.)",
+      "hi": "रद्द करना",
+      "meaning": "To cancel",
+      "sentence": "The match was called off due to rain.",
+      "syn": "Cancel (रद्द करना), Abandon (छोड़ना), Scrap (निरस्त करना)",
+      "ant": "Continue (जारी रखना), Schedule (निर्धारित करना)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -3173,6 +3632,17 @@
       "ant": "Deceit (छल)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Canonized (Verb)",
+      "hi": "मान्यता देना / संत घोषित करना",
+      "meaning": "Declared as a saint or accepted as authoritative",
+      "sentence": "The poet's works were canonized in the national curriculum.",
+      "syn": "Sanctify (पवित्र घोषित करना), Authorise (अधिकृत करना), Enshrine (प्रतिष्ठित करना)",
+      "ant": "Condemn (निंदा करना), Reject (अस्वीकार करना)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -3250,6 +3720,28 @@
       "ant": "Spiritual (आध्यात्मिक)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Carry forward (Phrasal V.)",
+      "hi": "आगे बढ़ाना",
+      "meaning": "To transfer to a later period or continue",
+      "sentence": "Please carry forward the balance to next year.",
+      "syn": "Continue (जारी रखना), Transfer (स्थानांतरित करना), Advance (आगे बढ़ाना)",
+      "ant": "Stop (रोकना), Discontinue (बंद करना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Carry out (Phrasal V.)",
+      "hi": "पूरा करना / अंजाम देना",
+      "meaning": "To perform or complete a task",
+      "sentence": "The police carried out a raid.",
+      "syn": "Execute (निष्पादित करना), Perform (करना), Accomplish (संपन्न करना)",
+      "ant": "Abandon (छोड़ना), Neglect (उपेक्षा करना)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -3341,6 +3833,17 @@
       ]
     },
     {
+      "en": "Celebration (Noun)",
+      "hi": "उत्सव / जश्न",
+      "meaning": "A festive occasion marking an event",
+      "sentence": "The town held a grand celebration on Diwali.",
+      "syn": "Festivity (उत्सव), Party (जश्न), Jubilation (उल्लास)",
+      "ant": "Mourning (शोक), Sorrow (दुख)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Celerity (N.)",
       "hi": "शीघ्रता [#R-3 (4)]",
       "meaning": "Swiftness of movement",
@@ -3371,6 +3874,17 @@
       "ant": "Praise (प्रशंसा), Applause (तालियां), Approve (मंजूरी देना)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Ceremonial (Adj.)",
+      "hi": "औपचारिक / समारोह संबंधी",
+      "meaning": "Relating to a formal ritual or ceremony",
+      "sentence": "The president wore ceremonial robes at the event.",
+      "syn": "Formal (औपचारिक), Ritual (अनुष्ठानिक), Official (आधिकारिक)",
+      "ant": "Informal (अनौपचारिक), Casual (सहज)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -3594,6 +4108,17 @@
       ]
     },
     {
+      "en": "Circulation (Noun)",
+      "hi": "संचार / प्रचलन",
+      "meaning": "Movement around a system; distribution",
+      "sentence": "Blood circulation keeps us healthy.",
+      "syn": "Flow (प्रवाह), Distribution (वितरण), Spread (प्रसार)",
+      "ant": "Stagnation (ठहराव), Blockage (रुकावट)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Circumspect (Adj.)",
       "hi": "सावधान [#R-1 (3)]",
       "meaning": "Wary and unwilling to take risks",
@@ -3736,6 +4261,17 @@
       "ant": "Unconvincing (अविश्वसनीय), Ineffective (अप्रभावी)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Coherence (Noun)",
+      "hi": "सुसंगति",
+      "meaning": "Logical, consistent connection",
+      "sentence": "The essay lacks coherence.",
+      "syn": "Consistency (संगति), Unity (एकता), Clarity (स्पष्टता)",
+      "ant": "Incoherence (असंगति), Confusion (भ्रम)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -3982,6 +4518,17 @@
       ]
     },
     {
+      "en": "Compliance (Noun)",
+      "hi": "अनुपालन",
+      "meaning": "Obeying a rule or request",
+      "sentence": "Compliance with traffic laws saves lives.",
+      "syn": "Obedience (आज्ञापालन), Conformity (अनुरूपता), Adherence (पालन)",
+      "ant": "Defiance (अवज्ञा), Non-compliance (अननुपालन)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Compliant (Adj.)",
       "hi": "आज्ञाकारी [#R-2 (3)]",
       "meaning": "Inclined to agree with others or obey rules",
@@ -3994,13 +4541,25 @@
     },
     {
       "en": "Complicated (Adj.)",
-      "hi": "जटिल [#R-3]",
-      "meaning": "Difficult to understand or deal with",
-      "sentence": "",
-      "syn": "Complex (पेचीदा)",
-      "ant": "Simple (सरल)",
+      "hi": "जटिल",
+      "meaning": "Consisting of many interconnected parts",
+      "sentence": "The rules are too complicated.",
+      "syn": "Complex (जटिल), Intricate (उलझा हुआ), Convoluted (पेचीदा)",
+      "ant": "Simple (सरल), Easy (आसान)",
       "cats": [
-        "C2_Any-&-Syn"
+        "C2_Any-&-Syn",
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Complicity (Noun)",
+      "hi": "मिलीभगत",
+      "meaning": "Involvement in wrongdoing with others",
+      "sentence": "The officer was accused of complicity in the scam.",
+      "syn": "Collusion (साँठ-गाँठ), Involvement (संलिप्तता), Connivance (मिलीभगत)",
+      "ant": "Innocence (निर्दोषता), Opposition (विरोध)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -4027,25 +4586,27 @@
     },
     {
       "en": "Comprehensive (Adj.)",
-      "hi": "विस्तृत [#R-3 (3)]",
-      "meaning": "Including all or nearly all elements of something",
-      "sentence": "",
-      "syn": "Complete (पूर्ण)",
-      "ant": "Restricted (सीमित), Superficial (ऊपरी), Incomplete (अधूरा), Shallow (सतही)",
+      "hi": "व्यापक",
+      "meaning": "Complete and including everything",
+      "sentence": "The report gives a comprehensive analysis.",
+      "syn": "Thorough (पूर्ण), Extensive (विस्तृत), All-inclusive (सर्वसमावेशी)",
+      "ant": "Partial (आंशिक), Limited (सीमित)",
       "cats": [
-        "C2_Any-&-Syn"
+        "C2_Any-&-Syn",
+        "Cloze_Test_26"
       ]
     },
     {
       "en": "Conceal (V.)",
-      "hi": "छिपाना [#R-9 (8)]",
-      "meaning": "To keep something hidden from sight",
-      "sentence": "He tried to conceal his disappointment with a smile.",
-      "syn": "Hide (छिपाना), Disguise (भेष बदलना)",
-      "ant": "Reveal (दिखाना), Unwrap (खोलना), Illuminate (उजागर करना)",
+      "hi": "छिपाना",
+      "meaning": "To hide from view",
+      "sentence": "He tried to conceal his anger.",
+      "syn": "Hide (छिपाना), Mask (ढकना), Cloak (ओट देना)",
+      "ant": "Reveal (उजागर करना), Disclose (प्रकट करना)",
       "cats": [
         "C1_top-100",
-        "C2_Any-&-Syn"
+        "C2_Any-&-Syn",
+        "Cloze_Test_26"
       ]
     },
     {
@@ -4294,6 +4855,17 @@
       ]
     },
     {
+      "en": "Consequently (Adv.)",
+      "hi": "परिणामस्वरूप",
+      "meaning": "As a result",
+      "sentence": "He missed the bus; consequently, he was late.",
+      "syn": "Therefore (इसलिए), Hence (अतः), Thus (इस प्रकार)",
+      "ant": "Nevertheless (फिर भी), However (हालाँकि)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Conserve (V.)",
       "hi": "संरक्षित करना [#R-1 (2)]",
       "meaning": "To protect from harm or waste",
@@ -4415,6 +4987,28 @@
       ]
     },
     {
+      "en": "Consume (Verb)",
+      "hi": "उपभोग करना",
+      "meaning": "To eat, drink or use up",
+      "sentence": "The factory consumes a lot of electricity.",
+      "syn": "Use up (खर्च करना), Devour (निगलना), Eat (खाना)",
+      "ant": "Produce (उत्पादन करना), Save (बचाना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Containment (Noun)",
+      "hi": "नियंत्रण / रोकथाम",
+      "meaning": "Keeping something harmful under control",
+      "sentence": "Containment of the disease was a priority.",
+      "syn": "Control (नियंत्रण), Restraint (संयम), Limitation (सीमा)",
+      "ant": "Spread (प्रसार), Release (मुक्ति)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Contaminate (V.)",
       "hi": "दूषित करना [#R-7 (3)]",
       "meaning": "To make impure by adding pollutants",
@@ -4456,6 +5050,28 @@
       "ant": "Agreeable (सहमत)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Contextualized (Verb)",
+      "hi": "संदर्भ में रखना",
+      "meaning": "Placed in a context to be better understood",
+      "sentence": "The teacher contextualized the poem within its era.",
+      "syn": "Frame (ढालना), Situate (स्थापित करना), Clarify (स्पष्ट करना)",
+      "ant": "Decontextualise (संदर्भ से अलग करना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Continually (Adv.)",
+      "hi": "लगातार",
+      "meaning": "Repeatedly over a period of time",
+      "sentence": "He continually asks for help.",
+      "syn": "Constantly (निरंतर), Regularly (नियमित रूप से), Perpetually (सतत)",
+      "ant": "Rarely (कभी-कभार), Occasionally (कभी-कभी)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -4533,6 +5149,28 @@
       "ant": "Uncommon (असामान्य), Unusual (असाधारण)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Conversely (Adv.)",
+      "hi": "इसके विपरीत",
+      "meaning": "In the opposite way",
+      "sentence": "Some like hot weather; conversely, others hate it.",
+      "syn": "Contrarily (विपरीत रूप से), On the contrary (उलटे), Oppositely (विपरीततः)",
+      "ant": "Similarly (इसी तरह), Likewise (उसी प्रकार)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Convert (Verb)",
+      "hi": "बदलना / परिवर्तित करना",
+      "meaning": "To change from one form to another",
+      "sentence": "Solar panels convert sunlight into electricity.",
+      "syn": "Transform (रूपांतरित करना), Change (बदलना), Adapt (ढालना)",
+      "ant": "Preserve (बनाए रखना), Retain (बरकरार रखना)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -4711,6 +5349,17 @@
       "ant": "Artless (सीधा-सादा)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Create a balance (Phrase)",
+      "hi": "संतुलन बनाना (गलत प्रयोग)",
+      "meaning": "Not the standard idiom; \"strike a balance\" is correct",
+      "sentence": "\"Create a balance\" sounds unnatural in formal English.",
+      "syn": "Mistake (गलती)",
+      "ant": "Strike a balance (संतुलन बनाना)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -4901,6 +5550,17 @@
       ]
     },
     {
+      "en": "Culminate (Verb)",
+      "hi": "चरम पर पहुँचना",
+      "meaning": "To reach the highest point or end",
+      "sentence": "The festival culminates in a grand procession.",
+      "syn": "Climax (चरम पर पहुँचना), Peak (शिखर पर पहुँचना), Conclude (समाप्त होना)",
+      "ant": "Begin (आरंभ होना), Start (शुरू होना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Culmination (N.)",
       "hi": "चरम बिंदु, अंतिम चरण [#R-3 (1)]",
       "meaning": "The highest or climactic point of something",
@@ -4920,6 +5580,17 @@
       "ant": "Innocent (निर्दोष), Blameless (बेकसूर)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Cultivate (Verb)",
+      "hi": "विकसित करना / खेती करना",
+      "meaning": "To prepare land or nurture a quality",
+      "sentence": "Cultivate good habits early.",
+      "syn": "Nurture (पोषण करना), Develop (विकसित करना), Foster (बढ़ावा देना)",
+      "ant": "Neglect (उपेक्षा करना), Destroy (नष्ट करना)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -4953,6 +5624,17 @@
       "ant": "Largesse (उदारता)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Curation (Noun)",
+      "hi": "चयन और संयोजन",
+      "meaning": "Selecting and organising content",
+      "sentence": "Museum curation requires deep knowledge.",
+      "syn": "Selection (चयन), Organisation (संगठन), Compilation (संकलन)",
+      "ant": "Neglect (उपेक्षा), Disorder (अव्यवस्था)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -5341,6 +6023,17 @@
       ]
     },
     {
+      "en": "Declined (Verb)",
+      "hi": "घटा / अस्वीकार किया",
+      "meaning": "Became smaller or refused politely",
+      "sentence": "Sales declined last quarter.",
+      "syn": "Decreased (घटा), Dropped (गिरा), Refused (इनकार किया)",
+      "ant": "Increased (बढ़ा), Accepted (स्वीकार किया)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Decry (V.)",
       "hi": "आलोचना करना [#R-1 (1)]",
       "meaning": "To openly criticize or condemn",
@@ -5404,6 +6097,28 @@
       "ant": "Expedite (शीघ्र करना), Prepone (पहले करना), Hasten (जल्दी करना)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Deference (Noun)",
+      "hi": "सम्मान / आदर",
+      "meaning": "Respectful submission to another's wishes",
+      "sentence": "He spoke with deference to his elders.",
+      "syn": "Respect (सम्मान), Regard (आदर), Courtesy (शिष्टता)",
+      "ant": "Disrespect (अनादर), Defiance (अवज्ञा)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Defers (Verb)",
+      "hi": "टालता है / मान लेता है",
+      "meaning": "Postpones or yields to another's opinion",
+      "sentence": "She defers to her mentor's judgment.",
+      "syn": "Postpones (टालता है), Delays (देर करता है), Yields (झुकता है)",
+      "ant": "Hastens (जल्दी करता है), Insists (आग्रह करता है)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -5528,6 +6243,17 @@
       ]
     },
     {
+      "en": "Delayed (Verb)",
+      "hi": "विलंबित किया",
+      "meaning": "Made late",
+      "sentence": "The flight was delayed by fog.",
+      "syn": "Postponed (टाला), Deferred (स्थगित किया), Detained (रोका)",
+      "ant": "Hastened (तेज़ किया), Advanced (आगे बढ़ाया)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Delegate (N./V.)",
       "hi": "प्रतिनिधि; सौंपना [#R-3 (1)]",
       "meaning": "A person chosen to represent others (N.); To assign authority or task (V.)",
@@ -5536,6 +6262,17 @@
       "ant": "Retain (बनाये रखना)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Delegation (Noun)",
+      "hi": "प्रतिनिधिमंडल / सौंपना",
+      "meaning": "Assigning duty; a group of representatives",
+      "sentence": "Delegation of work saves time.",
+      "syn": "Assignment (सौंपना), Deputation (प्रतिनिधिमंडल), Entrustment (न्यास)",
+      "ant": "Retention (अपने पास रखना), Hoarding (एकाधिकार)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -5792,6 +6529,17 @@
       ]
     },
     {
+      "en": "Depth (Noun)",
+      "hi": "गहराई",
+      "meaning": "Distance downward; intensity or profundity",
+      "sentence": "The depth of the lake is 40 metres.",
+      "syn": "Profundity (गंभीरता), Deepness (गहनता), Intensity (तीव्रता)",
+      "ant": "Shallowness (उथलापन), Height (ऊँचाई)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Derision (N.)",
       "hi": "उपहास [#R-3 (3)]",
       "meaning": "Contemptuous ridicule or mockery",
@@ -5811,6 +6559,28 @@
       "ant": "Respectful (सम्मानजनक)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Derivation (Noun)",
+      "hi": "व्युत्पत्ति / स्रोत",
+      "meaning": "The origin or source of something",
+      "sentence": "The derivation of this word is Latin.",
+      "syn": "Origin (मूल), Source (स्रोत), Etymology (शब्द-व्युत्पत्ति)",
+      "ant": "Result (परिणाम), Outcome (नतीजा)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Derive (Verb)",
+      "hi": "प्राप्त करना",
+      "meaning": "To obtain from a source",
+      "sentence": "Many English words derive from Latin.",
+      "syn": "Obtain (प्राप्त करना), Extract (निकालना), Gain (हासिल करना)",
+      "ant": "Give (देना), Lose (खोना)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -5921,6 +6691,28 @@
       "ant": "Hopeful (आशापूर्ण), Elated (प्रफुल्लित)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Destabilize (Verb)",
+      "hi": "अस्थिर करना",
+      "meaning": "To make a system or country unstable",
+      "sentence": "Rising prices can destabilize the economy.",
+      "syn": "Unsettle (अस्थिर करना), Undermine (कमज़ोर करना), Disrupt (बाधित करना)",
+      "ant": "Stabilise (स्थिर करना), Strengthen (मज़बूत करना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Destination (Noun)",
+      "hi": "गंतव्य",
+      "meaning": "The place to which one is going",
+      "sentence": "Goa is a popular tourist destination.",
+      "syn": "Goal (लक्ष्य), Target (लक्ष्य), Terminus (अंतिम स्थान)",
+      "ant": "Origin (उद्गम), Source (स्रोत)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -6069,6 +6861,17 @@
       ]
     },
     {
+      "en": "Differentiate (Verb)",
+      "hi": "अंतर करना",
+      "meaning": "To recognise or show a difference",
+      "sentence": "It is hard to differentiate twins.",
+      "syn": "Distinguish (पहचानना), Discriminate (भेद करना), Contrast (तुलना करना)",
+      "ant": "Equate (बराबर मानना), Merge (मिलाना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Diffidence (N.)",
       "hi": "संकोच [#R-3 (4)]",
       "meaning": "The modesty or shyness from lack of self-confidence",
@@ -6147,6 +6950,17 @@
       ]
     },
     {
+      "en": "Diluted (Verb/Adj.)",
+      "hi": "पतला किया हुआ / कमज़ोर",
+      "meaning": "Made weaker or less concentrated",
+      "sentence": "The juice was diluted with water.",
+      "syn": "Weaken (कमज़ोर करना), Thin (पतला करना), Water down (पतला करना)",
+      "ant": "Concentrate (गाढ़ा करना), Strengthen (मज़बूत करना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Diminish (V.)",
       "hi": "घटाना [#R-6 (4)]",
       "meaning": "To make or become less",
@@ -6155,6 +6969,17 @@
       "ant": "Increase (बढ़ाना), Grow (बढ़ना)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Diminishes (Verb)",
+      "hi": "घटाता है",
+      "meaning": "Makes or becomes less",
+      "sentence": "Pollution diminishes the quality of life.",
+      "syn": "Reduces (कम करता है), Lessens (घटाता है), Decreases (घटता है)",
+      "ant": "Increases (बढ़ाता है), Enhances (बढ़ाता है)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -6170,13 +6995,36 @@
     },
     {
       "en": "Discard (V.)",
-      "hi": "त्यागना [#R-2 (2)]",
-      "meaning": "To get rid of something unwanted",
-      "sentence": "Please discard any expired medicines safely.",
-      "syn": "Abandon (त्याग देना)",
-      "ant": "Adopt (अपनाना), Accept (स्वीकार करना)",
+      "hi": "त्यागना / फेंकना",
+      "meaning": "To get rid of something useless",
+      "sentence": "Discard old files regularly.",
+      "syn": "Throw away (फेंकना), Reject (अस्वीकार करना), Dump (फेंक देना)",
+      "ant": "Keep (रखना), Retain (बनाए रखना)",
       "cats": [
-        "C2_Any-&-Syn"
+        "C2_Any-&-Syn",
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Discern (Verb)",
+      "hi": "पहचानना / भाँपना",
+      "meaning": "To perceive or recognise clearly",
+      "sentence": "It is hard to discern truth from rumour.",
+      "syn": "Perceive (भाँपना), Detect (पता लगाना), Distinguish (पहचानना)",
+      "ant": "Overlook (अनदेखा करना), Ignore (नज़रअंदाज़ करना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Disclaims (Verb)",
+      "hi": "अस्वीकार करता है",
+      "meaning": "Denies responsibility or claim",
+      "sentence": "The company disclaims liability for any loss.",
+      "syn": "Denies (इनकार करता है), Disowns (नकारता है), Repudiates (अस्वीकार करता है)",
+      "ant": "Claims (दावा करता है), Accepts (स्वीकार करता है)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -6302,6 +7150,17 @@
       ]
     },
     {
+      "en": "Disguised (Verb)",
+      "hi": "वेश बदला / छिपाया",
+      "meaning": "Hid by changing appearance",
+      "sentence": "The thief disguised himself as a monk.",
+      "syn": "Camouflaged (छिपाया), Masked (नक़ाब पहनाया), Concealed (छिपाया)",
+      "ant": "Revealed (प्रकट किया), Exposed (उजागर किया)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Disgust (N.)",
       "hi": "घृणा [#R-2]",
       "meaning": "Strong dislike or revulsion",
@@ -6369,6 +7228,28 @@
       ]
     },
     {
+      "en": "Dismantled (Verb)",
+      "hi": "तोड़ा / नष्ट किया",
+      "meaning": "Taken apart or abolished",
+      "sentence": "The old system was dismantled.",
+      "syn": "Demolished (ध्वस्त), Disassembled (खोला हुआ), Abolished (समाप्त किया)",
+      "ant": "Assembled (जोड़ा), Built (बनाया)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Dismiss (Verb)",
+      "hi": "खारिज करना",
+      "meaning": "To reject or send away",
+      "sentence": "The judge dismissed the case.",
+      "syn": "Reject (अस्वीकार करना), Discharge (बर्खास्त करना), Disregard (अनदेखा करना)",
+      "ant": "Accept (स्वीकार करना), Retain (बनाए रखना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Disparate (Adj.)",
       "hi": "भिन्न [#R-4 (1)]",
       "meaning": "Essentially different in kind; not allowing comparison",
@@ -6402,6 +7283,17 @@
       ]
     },
     {
+      "en": "Disperses (Verb)",
+      "hi": "तितर-बितर करता है",
+      "meaning": "Scatters in different directions",
+      "sentence": "The crowd disperses after the show.",
+      "syn": "Scatters (बिखेरता है), Dissipates (बिखेरता है), Spreads (फैलाता है)",
+      "ant": "Gathers (इकट्ठा करता है), Assembles (जमा करता है)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Display (V.)",
       "hi": "प्रदर्शित करना [#R-1 (1)]",
       "meaning": "To show something clearly so that it can be seen",
@@ -6410,6 +7302,17 @@
       "ant": "Hide (छिपाना)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Disproportionately (Adv.)",
+      "hi": "असमान अनुपात में",
+      "meaning": "In a way out of proportion",
+      "sentence": "Poor families are disproportionately affected by inflation.",
+      "syn": "Unequally (असमान रूप से), Unevenly (असमतल ढंग से), Excessively (अत्यधिक)",
+      "ant": "Proportionately (अनुपातिक रूप से), Equally (बराबर)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -6458,13 +7361,36 @@
     },
     {
       "en": "Dissolve (V.)",
-      "hi": "विलीन होना [#R-2]",
-      "meaning": "To gradually disappear or fade away",
-      "sentence": "Stir the mixture until the sugar dissolves completely.",
-      "syn": "Fade (फीका पड़ना)",
-      "ant": "Appear (सामने आना)",
+      "hi": "घोलना / भंग करना",
+      "meaning": "To mix into liquid or formally end",
+      "sentence": "Sugar dissolves quickly in warm water.",
+      "syn": "Melt (पिघलाना), Disperse (बिखेरना), Terminate (समाप्त करना)",
+      "ant": "Solidify (जमाना), Form (बनाना)",
       "cats": [
-        "C2_Any-&-Syn"
+        "C2_Any-&-Syn",
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Dissolved (Verb)",
+      "hi": "घुल गया / भंग हुआ",
+      "meaning": "Melted into liquid or formally ended",
+      "sentence": "The Parliament was dissolved.",
+      "syn": "Melted (पिघल गया), Disbanded (भंग किया), Terminated (समाप्त किया)",
+      "ant": "Solidified (जम गया), Formed (बना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Dissonant (Adj.)",
+      "hi": "बेसुरा / असंगत",
+      "meaning": "Lacking harmony; clashing or inconsistent",
+      "sentence": "The dissonant notes made the music unpleasant.",
+      "syn": "Discordant (बेसुरा), Inharmonious (असंगत), Conflicting (विरोधी)",
+      "ant": "Harmonious (सुरीला), Consistent (संगत)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -6501,6 +7427,17 @@
       ]
     },
     {
+      "en": "Distillation (Noun)",
+      "hi": "आसवन / सार",
+      "meaning": "Extraction of the essence; purification",
+      "sentence": "The article is a distillation of years of research.",
+      "syn": "Essence (सार), Extract (निचोड़), Purification (शुद्धिकरण)",
+      "ant": "Dilution (पतला करना), Expansion (विस्तार)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Distinct (Adj.)",
       "hi": "भिन्न; स्पष्ट [#R-1 (2)]",
       "meaning": "Recognizably different; clearly defined or noticeable",
@@ -6512,6 +7449,28 @@
       ]
     },
     {
+      "en": "Distinctively (Adv.)",
+      "hi": "विशिष्ट रूप से",
+      "meaning": "In a way that clearly stands out",
+      "sentence": "She dresses distinctively.",
+      "syn": "Uniquely (अनोखे ढंग से), Characteristically (विशेष रूप से), Particularly (विशेषतः)",
+      "ant": "Ordinarily (सामान्यतः), Commonly (आम तौर पर)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Distraction (Noun)",
+      "hi": "ध्यान भंग / व्याकुलता",
+      "meaning": "Something that prevents full attention",
+      "sentence": "Mobile phones are a major distraction for students.",
+      "syn": "Diversion (ध्यान बँटाना), Interruption (बाधा), Disturbance (विघ्न)",
+      "ant": "Focus (एकाग्रता), Concentration (ध्यान)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Diverse (Adj.)",
       "hi": "भिन्न [#R-2 (5)]",
       "meaning": "Showing a great deal of variety; very different",
@@ -6520,6 +7479,17 @@
       "ant": "Identical (समान), Similar (समान), Uniform (एकरूप)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Divide (Verb)",
+      "hi": "बाँटना",
+      "meaning": "To separate into parts",
+      "sentence": "The teacher divided the class into groups.",
+      "syn": "Split (विभाजित करना), Separate (अलग करना), Partition (बँटवारा करना)",
+      "ant": "Unite (जोड़ना), Combine (मिलाना)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -6568,13 +7538,14 @@
     },
     {
       "en": "Dogmatic (Adj.)",
-      "hi": "कट्टर [#R-4 (1)]",
-      "meaning": "Asserting beliefs as absolutely true without openness to discussion",
-      "sentence": "He is too dogmatic to consider anyone else's point of view.",
-      "syn": "Rigid (कठोर)",
-      "ant": "Liberal (उदार), Flexible (लचीला), Amenable (सहमत होने वाला)",
+      "hi": "हठधर्मी",
+      "meaning": "Insisting that one's beliefs are the only truth",
+      "sentence": "He is dogmatic in his opinions.",
+      "syn": "Rigid (कठोर), Opinionated (अड़ियल), Doctrinaire (सिद्धांतवादी)",
+      "ant": "Open-minded (खुले विचारों का), Flexible (लचीला)",
       "cats": [
-        "C2_Any-&-Syn"
+        "C2_Any-&-Syn",
+        "Cloze_Test_26"
       ]
     },
     {
@@ -6586,6 +7557,17 @@
       "ant": "Cheerful (खुश), Joyous (खुशी से भरा)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Domesticated (Adj./Verb)",
+      "hi": "पालतू बनाया हुआ",
+      "meaning": "Tamed and kept for human use",
+      "sentence": "Dogs were among the first domesticated animals.",
+      "syn": "Tamed (पालतू), Trained (प्रशिक्षित), Cultivated (संवर्धित)",
+      "ant": "Wild (जंगली), Feral (बर्बर)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -6619,6 +7601,39 @@
       "ant": "Decisive (निर्णायक), Confident (आत्मविश्वासी)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Dramatized (Verb)",
+      "hi": "नाटकीय बनाया",
+      "meaning": "Presented in an exaggerated dramatic way",
+      "sentence": "The film dramatized the freedom struggle.",
+      "syn": "Exaggerated (बढ़ा-चढ़ाकर), Staged (मंचित), Enacted (अभिनीत)",
+      "ant": "Understated (कम करके आँका), Toned down (हल्का किया)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Dramaturgy (Noun)",
+      "hi": "नाट्यकला",
+      "meaning": "The art of dramatic composition and staging",
+      "sentence": "The director's dramaturgy gave the play a new depth.",
+      "syn": "Stagecraft (मंच-कला), Theatre art (नाट्यकला)",
+      "ant": "Realism (यथार्थवाद)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Draw a balance (Phrase)",
+      "hi": "संतुलन खींचना (गलत प्रयोग)",
+      "meaning": "Not a standard idiom; the correct idiom is \"strike a balance\"",
+      "sentence": "The phrase \"draw a balance\" is incorrect in this context.",
+      "syn": "Mistake (गलती)",
+      "ant": "Strike a balance (संतुलन बनाना)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -6746,6 +7761,17 @@
       ]
     },
     {
+      "en": "Echoes (Noun/Verb)",
+      "hi": "प्रतिध्वनि",
+      "meaning": "Repetitions of sound or ideas",
+      "sentence": "The poem carries echoes of Tagore.",
+      "syn": "Reverberations (गूँज), Resemblances (समानताएँ), Repeats (दोहराव)",
+      "ant": "Originality (मौलिकता), Silence (मौन)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Eclectic (Adj.)",
       "hi": "विभिन्न स्रोतों से चुना हुआ [#R-1 (1)]",
       "meaning": "Drawing ideas or style from many different sources",
@@ -6834,6 +7860,17 @@
       ]
     },
     {
+      "en": "Elaboration (Noun)",
+      "hi": "विस्तार / व्याख्या",
+      "meaning": "Adding detail or explanation",
+      "sentence": "The idea needs elaboration.",
+      "syn": "Expansion (विस्तार), Explanation (व्याख्या), Development (विकास)",
+      "ant": "Summary (सारांश), Abridgement (संक्षेप)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Elated (Adj.)",
       "hi": "प्रफुल्लित [#R-5 (5)]",
       "meaning": "Extremely happy and excited",
@@ -6856,14 +7893,26 @@
       ]
     },
     {
-      "en": "Eliminate (V.)",
-      "hi": "हटाना [#R-3 (1)]",
-      "meaning": "To completely remove or get rid of something",
-      "sentence": "We need to eliminate all unnecessary expenses from the budget.",
-      "syn": "Exclude (बाहर करना), Remove (निकालना)",
-      "ant": "Add (जोड़ना)",
+      "en": "Elided (Verb)",
+      "hi": "छोड़ देना / लोप करना",
+      "meaning": "Omitted or slurred over a sound or detail",
+      "sentence": "The speaker elided the painful details of the incident.",
+      "syn": "Omit (छोड़ना), Skip (लाँघना), Suppress (दबाना)",
+      "ant": "Include (शामिल करना), Insert (जोड़ना)",
       "cats": [
-        "C2_Any-&-Syn"
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Eliminate (V.)",
+      "hi": "समाप्त करना",
+      "meaning": "To remove or get rid of completely",
+      "sentence": "The goal is to eliminate poverty.",
+      "syn": "Eradicate (उन्मूलन करना), Remove (हटाना), Abolish (समाप्त करना)",
+      "ant": "Include (शामिल करना), Retain (बनाए रखना)",
+      "cats": [
+        "C2_Any-&-Syn",
+        "Cloze_Test_26"
       ]
     },
     {
@@ -6967,6 +8016,17 @@
       ]
     },
     {
+      "en": "Embellish (Verb)",
+      "hi": "सजाना / बढ़ा-चढ़ाकर कहना",
+      "meaning": "To decorate or add false details",
+      "sentence": "He embellished the story to impress them.",
+      "syn": "Adorn (सजाना), Exaggerate (बढ़ा-चढ़ाकर कहना), Decorate (सजाना)",
+      "ant": "Simplify (सरल बनाना), Understate (कम आँकना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Embezzle (V.)",
       "hi": "गबन करना [#R-1 (3)]",
       "meaning": "To steal money that one is trusted to manage",
@@ -7000,6 +8060,17 @@
       ]
     },
     {
+      "en": "Emerged (Verb)",
+      "hi": "उभर आया",
+      "meaning": "Came out or became known",
+      "sentence": "A new leader emerged from the crisis.",
+      "syn": "Appeared (प्रकट हुआ), Surfaced (सामने आया), Arose (उत्पन्न हुआ)",
+      "ant": "Vanished (गायब हुआ), Disappeared (लुप्त हुआ)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Eminent (Adj.)",
       "hi": "प्रसिद्ध [#R-6 (3)]",
       "meaning": "Famous and highly respected in a field or profession",
@@ -7012,13 +8083,25 @@
     },
     {
       "en": "Empathy (N.)",
-      "hi": "सहानुभूति [#R-3 (2)]",
-      "meaning": "The ability to understand and share the feelings of another",
-      "sentence": "A good counselor must have a great deal of empathy.",
-      "syn": "Affinity (संबंध)",
-      "ant": "Apathy (उदासीनता), Mercilessness (निर्दयता), Disdain (तिरस्कार)",
+      "hi": "सहानुभूति / समानुभूति",
+      "meaning": "Ability to share another's feelings",
+      "sentence": "A good doctor shows empathy to patients.",
+      "syn": "Compassion (करुणा), Sympathy (सहानुभूति), Understanding (समझ)",
+      "ant": "Apathy (उदासीनता), Indifference (बेरुखी)",
       "cats": [
-        "C2_Any-&-Syn"
+        "C2_Any-&-Syn",
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Empirical (Adj.)",
+      "hi": "अनुभवजन्य",
+      "meaning": "Based on observation or experiment",
+      "sentence": "The theory lacks empirical evidence.",
+      "syn": "Experimental (प्रायोगिक), Observed (देखा हुआ), Practical (व्यावहारिक)",
+      "ant": "Theoretical (सैद्धांतिक), Hypothetical (काल्पनिक)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -7140,6 +8223,17 @@
       "ant": "Lethargic (सुस्त)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Energizes (Verb)",
+      "hi": "ऊर्जा देता है",
+      "meaning": "Gives energy or vitality",
+      "sentence": "A morning walk energizes me.",
+      "syn": "Invigorates (स्फूर्ति देना), Animates (जीवंत करना), Stimulates (उत्तेजित करना)",
+      "ant": "Drains (निचोड़ना), Exhausts (थका देना)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -7321,6 +8415,17 @@
       ]
     },
     {
+      "en": "Enthusiastically (Adv.)",
+      "hi": "उत्साहपूर्वक",
+      "meaning": "With eager, lively interest",
+      "sentence": "The fans cheered enthusiastically.",
+      "syn": "Eagerly (उत्सुकता से), Zealously (जोश से), Passionately (जुनून से)",
+      "ant": "Apathetically (उदासीनता से), Reluctantly (अनिच्छा से)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Entice (V.)",
       "hi": "लुभाना [#R-6 (1)]",
       "meaning": "To attract or tempt by offering pleasure or advantage",
@@ -7340,6 +8445,28 @@
       "ant": "Partial (आंशिक), Incomplete (अपूर्ण)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Entitlement (Noun)",
+      "hi": "हक़ / अधिकार",
+      "meaning": "The right to have or do something",
+      "sentence": "Workers have an entitlement to paid leave.",
+      "syn": "Right (अधिकार), Claim (दावा), Privilege (विशेषाधिकार)",
+      "ant": "Obligation (दायित्व), Duty (कर्तव्य)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Entrenchment (Noun)",
+      "hi": "जड़ें जमाना",
+      "meaning": "Establishing firmly so as to resist change",
+      "sentence": "The entrenchment of corruption is a challenge.",
+      "syn": "Establishment (स्थापना), Fixation (जमाव), Embedding (गहराई तक बैठना)",
+      "ant": "Removal (हटाना), Eradication (उन्मूलन)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -7557,13 +8684,14 @@
     },
     {
       "en": "Estimate (N.)",
-      "hi": "अनुमान [#R-4 (2)]",
-      "meaning": "A rough judgment or calculation of amount or value",
-      "sentence": "Can you give me a rough estimate of the repair cost?",
-      "syn": "Assessment (मूल्यांकन), Evaluation (आकलन)",
-      "ant": "Actuality (वास्तविकता)",
+      "hi": "अनुमान लगाना",
+      "meaning": "To roughly calculate a value or amount",
+      "sentence": "Engineers estimate the cost at five crore rupees.",
+      "syn": "Approximate (अनुमानित करना), Guess (अंदाज़ा लगाना), Assess (आँकना)",
+      "ant": "Measure exactly (ठीक नापना)",
       "cats": [
-        "C2_Any-&-Syn"
+        "C2_Any-&-Syn",
+        "Cloze_Test_26"
       ]
     },
     {
@@ -7768,13 +8896,14 @@
     },
     {
       "en": "Excessive (Adj.)",
-      "hi": "अत्यधिक [#R-3 (3)]",
-      "meaning": "More than normal or desirable",
-      "sentence": "Excessive consumption of sugar is harmful to health.",
-      "syn": "Exorbitant (बहुत ज्यादा), Inordinate (असामान्य)",
-      "ant": "Moderate (सीमित)",
+      "hi": "अत्यधिक",
+      "meaning": "More than necessary",
+      "sentence": "Excessive use of mobiles harms eyes.",
+      "syn": "Extreme (अत्यधिक), Immoderate (असंयमित), Surplus (अतिरिक्त)",
+      "ant": "Moderate (संतुलित), Inadequate (अपर्याप्त)",
       "cats": [
-        "C2_Any-&-Syn"
+        "C2_Any-&-Syn",
+        "Cloze_Test_26"
       ]
     },
     {
@@ -7910,6 +9039,17 @@
       ]
     },
     {
+      "en": "Exile (Noun/Verb)",
+      "hi": "निर्वासन",
+      "meaning": "Banishment from one's homeland",
+      "sentence": "The king lived in exile for ten years.",
+      "syn": "Banishment (देश-निकाला), Expulsion (निष्कासन), Deportation (निर्वासन)",
+      "ant": "Return (वापसी), Welcome (स्वागत)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Exodus (N.)",
       "hi": "पलायन [#R-2 (5)]",
       "meaning": "A mass departure of people, especially emigrants",
@@ -7966,6 +9106,17 @@
       ]
     },
     {
+      "en": "Experimental (Adj.)",
+      "hi": "प्रायोगिक",
+      "meaning": "Based on trial and testing",
+      "sentence": "The drug is still at an experimental stage.",
+      "syn": "Trial (परीक्षण), Pioneering (अग्रणी), Tentative (अस्थायी)",
+      "ant": "Established (स्थापित), Proven (सिद्ध)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Explicit (Adj.)",
       "hi": "स्पष्ट [#R-6 (4)]",
       "meaning": "Stated clearly and in detail",
@@ -7974,6 +9125,17 @@
       "ant": "Ambiguous (अस्पष्ट), Implicit (अप्रत्यक्ष), Hidden (छिपा हुआ)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Expunged (Verb)",
+      "hi": "मिटा दिया",
+      "meaning": "Erased or removed completely",
+      "sentence": "The offensive remarks were expunged from the record.",
+      "syn": "Erase (मिटाना), Delete (हटाना), Eradicate (उन्मूलन करना)",
+      "ant": "Retain (बनाए रखना), Insert (जोड़ना)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -8032,14 +9194,26 @@
       ]
     },
     {
-      "en": "Extravagance (N.)",
-      "hi": "फिजूलखर्ची [#R-2]",
-      "meaning": "The lack of restraint in spending money or use of resources",
-      "sentence": "His extravagance soon left him deeply in debt.",
-      "syn": "Self-Indulgence (मनमर्जी खर्च)",
-      "ant": "Parsimony (कंजूसी)",
+      "en": "Extractivist (Adj.)",
+      "hi": "संसाधन-दोहक",
+      "meaning": "Based on extracting natural resources for profit",
+      "sentence": "Extractivist policies have damaged many forests.",
+      "syn": "Exploitative (शोषक), Resource-draining (संसाधन-शोषक)",
+      "ant": "Sustainable (टिकाऊ), Conservationist (संरक्षणवादी)",
       "cats": [
-        "C2_Any-&-Syn"
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Extravagance (N.)",
+      "hi": "फ़िज़ूलखर्ची",
+      "meaning": "Excessive spending",
+      "sentence": "His extravagance led him to bankruptcy.",
+      "syn": "Wastefulness (बर्बादी), Lavishness (शानो-शौकत), Excess (अधिकता)",
+      "ant": "Thrift (किफ़ायत), Frugality (मितव्ययिता)",
+      "cats": [
+        "C2_Any-&-Syn",
+        "Cloze_Test_26"
       ]
     },
     {
@@ -8107,6 +9281,28 @@
       "ant": "Break (तोड़ना), Destroy (नष्ट करना), Demolish (ध्वस्त करना), Dismantle (विघटित करना)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Fabricated (Verb)",
+      "hi": "गढ़ा हुआ / निर्मित",
+      "meaning": "Invented falsely or manufactured",
+      "sentence": "The witness fabricated a story.",
+      "syn": "Invented (आविष्कृत), Forged (जाली बनाया), Concocted (मनगढ़ंत)",
+      "ant": "Genuine (असली), Authentic (प्रामाणिक)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Fabricates (Verb)",
+      "hi": "गढ़ता है / बनाता है",
+      "meaning": "Invents falsely or manufactures",
+      "sentence": "He fabricates excuses every day.",
+      "syn": "Invents (गढ़ता है), Forges (जाली बनाता है), Manufactures (निर्मित करता है)",
+      "ant": "Reveals (उजागर करता है), Tells the truth (सच बोलता है)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -8273,6 +9469,17 @@
       "cats": [
         "C1_top-100",
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Fathom (Verb)",
+      "hi": "समझना / थाह लेना",
+      "meaning": "To understand after much thought",
+      "sentence": "I cannot fathom why he left so suddenly.",
+      "syn": "Comprehend (समझना), Grasp (ग्रहण करना), Understand (बूझना)",
+      "ant": "Misunderstand (गलत समझना)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -8461,6 +9668,17 @@
       "ant": "Treachery (विश्वासघात)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Fiduciary (Adj.)",
+      "hi": "न्यासीय / विश्वास-आधारित",
+      "meaning": "Involving trust, especially in managing another's assets",
+      "sentence": "A trustee has a fiduciary duty to the beneficiaries.",
+      "syn": "Trustee-like (न्यासी), Trust-based (विश्वास-आधारित)",
+      "ant": "Dishonest (बेईमान)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -8662,6 +9880,17 @@
       ]
     },
     {
+      "en": "For instance (Phrase)",
+      "hi": "उदाहरण के लिए",
+      "meaning": "As an example",
+      "sentence": "Many fruits, for instance mango, are healthy.",
+      "syn": "For example (उदाहरणार्थ), Such as (जैसे), Namely (अर्थात्)",
+      "ant": "In general (सामान्यतः)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Forbid (V.)",
       "hi": "मना करना [#R-6 (6)]",
       "meaning": "To refuse to allow something",
@@ -8670,6 +9899,28 @@
       "ant": "Allow (अनुमति देना), Permit (अनुमति देना), Admit (स्वीकार करना)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Forensic (Adj.)",
+      "hi": "न्यायालयिक / विधि-विज्ञान",
+      "meaning": "Related to scientific methods used in crime investigation",
+      "sentence": "Forensic experts examined the scene.",
+      "syn": "Legal (कानूनी), Scientific (वैज्ञानिक), Investigative (अन्वेषणात्मक)",
+      "ant": "Casual (सरसरी)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Forgetting (Noun/Verb)",
+      "hi": "भूलना",
+      "meaning": "Failing to remember",
+      "sentence": "Forgetting your password is quite common.",
+      "syn": "Overlooking (अनदेखा करना), Neglecting (उपेक्षा करना), Disregarding (अवहेलना)",
+      "ant": "Remembering (याद रखना), Recalling (स्मरण करना)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -8750,6 +10001,17 @@
       ]
     },
     {
+      "en": "Fossilize (Verb)",
+      "hi": "जीवाश्म बनना / जड़ हो जाना",
+      "meaning": "To turn into a fossil or become outdated and rigid",
+      "sentence": "Old habits fossilize if never challenged.",
+      "syn": "Petrify (पत्थर बनाना), Harden (कठोर करना), Stagnate (ठहर जाना)",
+      "ant": "Evolve (विकसित होना), Modernise (आधुनिक बनाना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Fragile (Adj.)",
       "hi": "नाजुक [#R-12 (4)]",
       "meaning": "Easily broken or damaged",
@@ -8759,6 +10021,17 @@
       "cats": [
         "C1_top-100",
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Fragility (Noun)",
+      "hi": "नाज़ुकता",
+      "meaning": "The quality of being easily broken",
+      "sentence": "The fragility of glass needs careful handling.",
+      "syn": "Delicacy (कोमलता), Weakness (कमज़ोरी), Frailty (दुर्बलता)",
+      "ant": "Strength (मज़बूती), Sturdiness (मज़बूती)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -8784,6 +10057,17 @@
       ]
     },
     {
+      "en": "Frameworks (Noun)",
+      "hi": "रूपरेखा",
+      "meaning": "A basic structure underlying a system or idea",
+      "sentence": "The committee prepared legal frameworks for the new policy.",
+      "syn": "Structure (संरचना), Outline (रूपरेखा), Skeleton (ढाँचा)",
+      "ant": "Chaos (अराजकता)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Fraudulent (Adj.)",
       "hi": "कपटपूर्ण [#R-2 (1)]",
       "meaning": "Obtained or done by deception or criminal fraud",
@@ -8796,13 +10080,14 @@
     },
     {
       "en": "Freedom (N.)",
-      "hi": "स्वतंत्रता [#R-3 (1)]",
-      "meaning": "The power to act, speak, or think without restraint",
-      "sentence": "Freedom of speech is a fundamental right.",
-      "syn": "Liberty (आजादी)",
-      "ant": "Captivity (कैद), Bondage (गुलामी)",
+      "hi": "स्वतंत्रता",
+      "meaning": "The power to act freely",
+      "sentence": "Freedom of speech is a basic right.",
+      "syn": "Liberty (आज़ादी), Independence (स्वाधीनता), Autonomy (स्वायत्तता)",
+      "ant": "Slavery (गुलामी), Captivity (बंदी)",
       "cats": [
-        "C2_Any-&-Syn"
+        "C2_Any-&-Syn",
+        "Cloze_Test_26"
       ]
     },
     {
@@ -8825,6 +10110,17 @@
       "ant": "Rare (दुर्लभ), Intermittent (रुक रुक कर होने वाला), Seldom (कभी कभार), Irregular (अनियमित)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Frequently (Adv.)",
+      "hi": "अक्सर",
+      "meaning": "Often; many times",
+      "sentence": "He frequently visits his village.",
+      "syn": "Often (प्रायः), Regularly (नियमित रूप से), Repeatedly (बार-बार)",
+      "ant": "Rarely (कभी-कभार), Seldom (शायद ही)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -8917,6 +10213,17 @@
       ]
     },
     {
+      "en": "Fungible (Adj.)",
+      "hi": "परस्पर बदलने योग्य",
+      "meaning": "Replaceable by another identical item",
+      "sentence": "Money is a fungible asset.",
+      "syn": "Interchangeable (अदल-बदल योग्य), Replaceable (बदलने योग्य)",
+      "ant": "Unique (अद्वितीय), Irreplaceable (अपूरणीय)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Furious (Adj.)",
       "hi": "क्रोधित [#R-1 (3)]",
       "meaning": "Extremely angry",
@@ -8973,6 +10280,17 @@
       ]
     },
     {
+      "en": "Galvanized (Verb)",
+      "hi": "उत्प्रेरित किया",
+      "meaning": "Shocked or stirred into action",
+      "sentence": "The speech galvanized the youth.",
+      "syn": "Spurred (प्रेरित किया), Stimulated (उत्तेजित किया), Energised (ऊर्जा दी)",
+      "ant": "Discouraged (हतोत्साहित किया), Dampened (मंद किया)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Gap (N.)",
       "hi": "अंतर [#R-1 (1)]",
       "meaning": "A noticeable difference or disparity; an opening or space",
@@ -8993,6 +10311,17 @@
       "cats": [
         "C1_top-100",
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Gatekeeper (Noun)",
+      "hi": "द्वारपाल / नियंत्रक",
+      "meaning": "A person who controls access to something",
+      "sentence": "Editors act as gatekeepers of what the public reads.",
+      "syn": "Guard (रक्षक), Controller (नियंत्रक), Doorkeeper (द्वारपाल)",
+      "ant": "Intruder (घुसपैठिया)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -9205,6 +10534,17 @@
       "cats": [
         "C1_top-100",
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Glorified (Verb)",
+      "hi": "महिमामंडित किया",
+      "meaning": "Praised highly or made to seem better",
+      "sentence": "The film glorified the war hero.",
+      "syn": "Exalted (ऊँचा उठाया), Praised (सराहा), Idealised (आदर्श बनाया)",
+      "ant": "Vilified (बदनाम किया), Condemned (निंदा की)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -9583,6 +10923,17 @@
       ]
     },
     {
+      "en": "Guidance (Noun)",
+      "hi": "मार्गदर्शन",
+      "meaning": "Advice or direction",
+      "sentence": "Students need guidance from teachers.",
+      "syn": "Direction (दिशा), Counsel (परामर्श), Advice (सलाह)",
+      "ant": "Misdirection (भटकाव), Neglect (उपेक्षा)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Guile (N.)",
       "hi": "चालाकी [#R-6 (3)]",
       "meaning": "Sly or cunning intelligence",
@@ -9936,6 +11287,39 @@
       ]
     },
     {
+      "en": "Heightens (Verb)",
+      "hi": "बढ़ाता है",
+      "meaning": "Makes stronger or more intense",
+      "sentence": "The music heightens the suspense.",
+      "syn": "Intensifies (तीव्र करता है), Raises (उठाता है), Amplifies (बढ़ाता है)",
+      "ant": "Lowers (घटाता है), Reduces (कम करता है)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Heretical (Adj.)",
+      "hi": "धर्मविरोधी / पाखंडी",
+      "meaning": "Opposed to accepted beliefs or doctrine",
+      "sentence": "His heretical views shocked the community.",
+      "syn": "Unorthodox (अपरंपरागत), Dissenting (असहमत), Blasphemous (ईशनिंदक)",
+      "ant": "Orthodox (रूढ़िवादी), Conventional (परंपरागत)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Hermeneutic (Adj.)",
+      "hi": "व्याख्यापरक",
+      "meaning": "Relating to interpretation, especially of texts",
+      "sentence": "The scholar used a hermeneutic method to study the scripture.",
+      "syn": "Interpretive (व्याख्यात्मक), Explanatory (व्याख्यात्मक)",
+      "ant": "Literal (शाब्दिक)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Hesitant (Adj.)",
       "hi": "हिचकिचाने वाला [#R-1 (2)]",
       "meaning": "Tentative, unsure, or slow in acting or speaking",
@@ -9955,6 +11339,17 @@
       "ant": "Advance (आगे बढ़ना), Resolve (संकल्प करना)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Hesitation (Noun)",
+      "hi": "हिचकिचाहट",
+      "meaning": "Pause due to uncertainty",
+      "sentence": "He agreed without hesitation.",
+      "syn": "Reluctance (अनिच्छा), Doubt (संदेह), Wavering (डगमगाना)",
+      "ant": "Determination (दृढ़ता), Confidence (आत्मविश्वास)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -9988,6 +11383,17 @@
       "ant": "Aid (सहायता करना), Help (मदद करना), Facilitate (सुविधा देना), Assist (सहायता देना)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Hindered (Verb)",
+      "hi": "बाधित किया",
+      "meaning": "Made difficult or delayed",
+      "sentence": "Heavy rain hindered the rescue work.",
+      "syn": "Obstructed (रोका), Impeded (बाधा डाली), Hampered (अड़चन डाली)",
+      "ant": "Helped (मदद की), Facilitated (सुगम बनाया)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -10032,6 +11438,28 @@
       "ant": "Partial (आंशिक)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Homogenized (Verb)",
+      "hi": "एकरूप किया हुआ",
+      "meaning": "Made uniform in composition",
+      "sentence": "Milk is homogenized before packaging.",
+      "syn": "Blended (मिश्रित), Standardised (मानकीकृत), Uniform (एकसमान)",
+      "ant": "Diversified (विविध बनाया), Differentiated (अलग किया)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Homogenous (Adj.)",
+      "hi": "समरूप / एकजातीय",
+      "meaning": "Of the same kind or uniform",
+      "sentence": "India is not a homogenous society.",
+      "syn": "Uniform (एकसमान), Alike (समान), Consistent (संगत)",
+      "ant": "Heterogeneous (विषमजातीय), Diverse (विविध)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -10102,6 +11530,17 @@
       ]
     },
     {
+      "en": "However (Adv.)",
+      "hi": "तथापि / फिर भी",
+      "meaning": "But; in spite of that",
+      "sentence": "He tried; however, he failed.",
+      "syn": "Nevertheless (फिर भी), Still (तब भी), Yet (फिर भी)",
+      "ant": "Therefore (इसलिए), Moreover (इसके अलावा)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Huge (Adj.)",
       "hi": "विशाल [#R-2 (3)]",
       "meaning": "Extremely large in size; enormous",
@@ -10121,6 +11560,17 @@
       "ant": "Cruel (क्रूर), Unkind (निर्दयी)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Humanization (Noun)",
+      "hi": "मानवीकरण",
+      "meaning": "Making something humane or human-like",
+      "sentence": "The humanization of AI raises ethical questions.",
+      "syn": "Personification (मानवीकरण), Civilising (सभ्य बनाना), Softening (नरम बनाना)",
+      "ant": "Dehumanisation (अमानवीकरण)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -10380,6 +11830,17 @@
       ]
     },
     {
+      "en": "Immersion (Noun)",
+      "hi": "तल्लीनता",
+      "meaning": "Deep involvement in something",
+      "sentence": "Language immersion helps learners improve quickly.",
+      "syn": "Absorption (तल्लीनता), Engrossment (तन्मयता), Involvement (संलग्नता)",
+      "ant": "Detachment (अलगाव), Distance (दूरी)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Imminent (Adj.)",
       "hi": "शीघ्र घटित होने वाला [#R-6 (2)]",
       "meaning": "About to happen very soon",
@@ -10403,13 +11864,14 @@
     },
     {
       "en": "Immune (Adj.)",
-      "hi": "सुरक्षित [#R-5 (1)]",
-      "meaning": "Resistant to a particular infection or toxin; not affected by something",
-      "sentence": "Vaccination helps make people immune to certain diseases.",
-      "syn": "Resistant (प्रतिरोधी)",
-      "ant": "Vulnerable (असुरक्षित), Susceptible (प्रभावित होने योग्य)",
+      "hi": "रोगप्रतिरक्षित",
+      "meaning": "Resistant to infection or influence",
+      "sentence": "Vaccinated children are immune to measles.",
+      "syn": "Resistant (प्रतिरोधी), Exempt (मुक्त), Protected (सुरक्षित)",
+      "ant": "Susceptible (संवेदनशील), Vulnerable (असुरक्षित)",
       "cats": [
-        "C2_Any-&-Syn"
+        "C2_Any-&-Syn",
+        "Cloze_Test_26"
       ]
     },
     {
@@ -10469,6 +11931,17 @@
       ]
     },
     {
+      "en": "Imperative (Adj.)",
+      "hi": "अनिवार्य / आवश्यक",
+      "meaning": "Absolutely necessary",
+      "sentence": "It is imperative to act now.",
+      "syn": "Vital (अत्यावश्यक), Essential (आवश्यक), Pressing (तात्कालिक)",
+      "ant": "Optional (वैकल्पिक), Unnecessary (अनावश्यक)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Imperious (Adj.)",
       "hi": "हुक्म चलाने वाला [#R-2 (3)]",
       "meaning": "Arrogant and domineering; acting with unjustified authority",
@@ -10521,6 +11994,17 @@
       "ant": "Reverent (श्रद्धालु)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Implacable (Adj.)",
+      "hi": "अडिग / कठोर",
+      "meaning": "Unable to be appeased or changed",
+      "sentence": "He was an implacable enemy of corruption.",
+      "syn": "Relentless (निर्मम), Unforgiving (क्षमा न करने वाला), Merciless (बेरहम)",
+      "ant": "Lenient (उदार), Forgiving (क्षमाशील)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -10613,13 +12097,14 @@
     },
     {
       "en": "Impulsive (Adj.)",
-      "hi": "आवेगी [#R-2 (2)]",
-      "meaning": "Acting or done without forethought",
-      "sentence": "Buying a car on an impulsive whim is rarely a good idea.",
-      "syn": "Hasty (जल्दबाजी)",
-      "ant": "Cautious (सावधान)",
+      "hi": "आवेगशील",
+      "meaning": "Acting without thinking",
+      "sentence": "His impulsive purchase cost him dearly.",
+      "syn": "Rash (उतावला), Hasty (जल्दबाज़), Spontaneous (स्वतःस्फूर्त)",
+      "ant": "Cautious (सतर्क), Deliberate (सोचा-समझा)",
       "cats": [
-        "C2_Any-&-Syn"
+        "C2_Any-&-Syn",
+        "Cloze_Test_26"
       ]
     },
     {
@@ -10631,6 +12116,61 @@
       "ant": "Defend (बचाव करना), Support (समर्थन करना)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "In accordance with (Phrase)",
+      "hi": "के अनुसार",
+      "meaning": "In agreement with rules or wishes",
+      "sentence": "Act in accordance with the law.",
+      "syn": "According to (के अनुसार), In line with (अनुरूप), Consistent with (संगत)",
+      "ant": "Contrary to (के विपरीत), Against (के खिलाफ़)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "In addition to (Phrase)",
+      "hi": "के अतिरिक्त",
+      "meaning": "As well as",
+      "sentence": "In addition to English, she speaks French.",
+      "syn": "Besides (इसके अलावा), Along with (के साथ), As well as (के साथ-साथ)",
+      "ant": "Excluding (को छोड़कर), Except (सिवाय)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "In contrast (Phrase)",
+      "hi": "इसके विपरीत",
+      "meaning": "Showing a clear difference",
+      "sentence": "In contrast, his sister is shy.",
+      "syn": "Conversely (विपरीतत:), On the other hand (दूसरी ओर), Unlike (के विपरीत)",
+      "ant": "Similarly (समान रूप से), Likewise (उसी प्रकार)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "In contrast to (Phrase)",
+      "hi": "के विपरीत",
+      "meaning": "Differing from",
+      "sentence": "In contrast to his brother, he is calm.",
+      "syn": "Unlike (के विपरीत), As opposed to (के उलट), Contrary to (उलट)",
+      "ant": "Similar to (के समान), Like (की तरह)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "In deep water (Idiom)",
+      "hi": "मुसीबत में",
+      "meaning": "In serious trouble",
+      "sentence": "He is in deep water after the audit.",
+      "syn": "In trouble (संकट में), In a mess (उलझन में), In difficulty (कठिनाई में)",
+      "ant": "Safe (सुरक्षित), At ease (निश्चिंत)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -10656,6 +12196,61 @@
       ]
     },
     {
+      "en": "In other words (Phrase)",
+      "hi": "दूसरे शब्दों में",
+      "meaning": "Said in a different, simpler way",
+      "sentence": "He is frugal; in other words, he hates waste.",
+      "syn": "That is to say (अर्थात्), Namely (अर्थात्), To put it differently (दूसरे ढंग से)",
+      "ant": "Contrarily (विपरीततः)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "In pursuit of (Phrase)",
+      "hi": "की खोज में",
+      "meaning": "Trying to achieve or find something",
+      "sentence": "He moved abroad in pursuit of a better career.",
+      "syn": "Seeking (तलाश में), Chasing (पीछा करते हुए), Hunting for (खोजते हुए)",
+      "ant": "Abandoning (त्यागते हुए)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "In relation to (Phrase)",
+      "hi": "के संबंध में",
+      "meaning": "Concerning; with regard to",
+      "sentence": "There are many rules in relation to safety.",
+      "syn": "Regarding (के बारे में), Concerning (से संबंधित), With respect to (के संदर्भ में)",
+      "ant": "Unrelated to (असंबंधित)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "In spite of (Phrase)",
+      "hi": "के बावजूद",
+      "meaning": "Without being affected by",
+      "sentence": "In spite of his illness, he attended work.",
+      "syn": "Despite (के बावजूद), Notwithstanding (बावजूद), Regardless of (परवाह किए बिना)",
+      "ant": "Because of (के कारण), Owing to (की वजह से)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "In tandem (Idiom)",
+      "hi": "साथ-साथ / मिलकर",
+      "meaning": "Together or one behind another",
+      "sentence": "The two teams worked in tandem.",
+      "syn": "Together (साथ), Jointly (संयुक्त रूप से), In unison (एक साथ)",
+      "ant": "Separately (अलग-अलग), Independently (स्वतंत्र रूप से)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Inadvertent (Adj.)",
       "hi": "अनजाना [#R-4 (4)]",
       "meaning": "Done without intention; accidental",
@@ -10664,6 +12259,17 @@
       "ant": "Deliberate (सोचा-समझा), Purposeful (उद्देश्यपूर्ण)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Inarticulable (Adj.)",
+      "hi": "अवर्णनीय",
+      "meaning": "Impossible to express in words",
+      "sentence": "She felt an inarticulable sadness after the news.",
+      "syn": "Inexpressible (अवर्णनीय), Indescribable (अकथनीय), Ineffable (वर्णनातीत)",
+      "ant": "Expressible (व्यक्त करने योग्य), Describable (वर्णन योग्य)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -10766,6 +12372,28 @@
       ]
     },
     {
+      "en": "Incur (Verb)",
+      "hi": "उठाना / झेलना",
+      "meaning": "To become subject to something unpleasant",
+      "sentence": "The firm will incur heavy losses.",
+      "syn": "Suffer (झेलना), Sustain (सहना), Bring upon (आमंत्रित करना)",
+      "ant": "Avoid (बचना), Evade (टालना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Indeed (Adv.)",
+      "hi": "वास्तव में",
+      "meaning": "In fact; truly",
+      "sentence": "It was indeed a great victory.",
+      "syn": "Truly (सचमुच), Really (वाकई), Certainly (निस्संदेह)",
+      "ant": "Doubtfully (संदेहपूर्वक)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Indefatigable (Adj.)",
       "hi": "अथक / न थकने वाला",
       "meaning": "Persisting tirelessly",
@@ -10799,6 +12427,28 @@
       ]
     },
     {
+      "en": "Independently (Adv.)",
+      "hi": "स्वतंत्र रूप से",
+      "meaning": "Without outside control",
+      "sentence": "She works independently.",
+      "syn": "Autonomously (स्वायत्त रूप से), Freely (स्वतंत्रतापूर्वक), Alone (अकेले)",
+      "ant": "Dependently (निर्भर होकर), Jointly (संयुक्त रूप से)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Indexed (Verb)",
+      "hi": "सूचीबद्ध किया",
+      "meaning": "Listed or arranged in an index",
+      "sentence": "All the records were indexed alphabetically.",
+      "syn": "Catalogued (सूचीबद्ध), Listed (सूची में डाला), Recorded (दर्ज किया)",
+      "ant": "Unlisted (सूची से बाहर)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Indict (V.)",
       "hi": "आरोप लगाना [#R-4]",
       "meaning": "To formally accuse of or charge with a crime",
@@ -10811,13 +12461,14 @@
     },
     {
       "en": "Indifferent (Adj.)",
-      "hi": "उदासीन [#R-1 (6)]",
-      "meaning": "Having no particular interest or sympathy",
-      "sentence": "He seemed completely indifferent to the outcome of the election.",
-      "syn": "Unconcerned (उदासीन), Uncaring (बेपरवाह), Apathetic (भावहीन)",
-      "ant": "Attentive (सचेत), Curious (जिज्ञासु), Compassionate (दयालु)",
+      "hi": "उदासीन",
+      "meaning": "Having no interest or concern",
+      "sentence": "He is indifferent to criticism.",
+      "syn": "Apathetic (उदासीन), Unconcerned (बेपरवाह), Detached (निर्लिप्त)",
+      "ant": "Concerned (चिंतित), Enthusiastic (उत्साही)",
       "cats": [
-        "C2_Any-&-Syn"
+        "C2_Any-&-Syn",
+        "Cloze_Test_26"
       ]
     },
     {
@@ -10855,13 +12506,14 @@
     },
     {
       "en": "Indispensable (Adj.)",
-      "hi": "अनिवार्य [#R-6 (3)]",
-      "meaning": "Absolutely necessary",
-      "sentence": "A reliable internet connection has become indispensable for study.",
-      "syn": "Essential (आवश्यक)",
-      "ant": "Superfluous (अनावश्यक), Inessential (गैर-जरूरी)",
+      "hi": "अनिवार्य",
+      "meaning": "Absolutely necessary; cannot be done without",
+      "sentence": "Water is indispensable for life.",
+      "syn": "Essential (आवश्यक), Vital (ज़रूरी), Crucial (निर्णायक)",
+      "ant": "Dispensable (गैर-ज़रूरी), Unnecessary (अनावश्यक)",
       "cats": [
-        "C2_Any-&-Syn"
+        "C2_Any-&-Syn",
+        "Cloze_Test_26"
       ]
     },
     {
@@ -10884,6 +12536,17 @@
       "ant": "Submissive (जो आसानी से झुक जाए)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Inducted (Verb)",
+      "hi": "औपचारिक रूप से शामिल किया",
+      "meaning": "Formally admitted into a position",
+      "sentence": "He was inducted into the Hall of Fame.",
+      "syn": "Admitted (दाख़िल किया), Installed (पदस्थ किया), Enrolled (नामांकित किया)",
+      "ant": "Expelled (निष्कासित किया), Dismissed (बर्खास्त किया)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -10987,6 +12650,17 @@
       ]
     },
     {
+      "en": "Inextricably (Adv.)",
+      "hi": "अटूट रूप से",
+      "meaning": "In a way that cannot be separated",
+      "sentence": "Language is inextricably linked to culture.",
+      "syn": "Inseparably (अविभाज्य रूप से), Intimately (घनिष्ठता से), Closely (निकटता से)",
+      "ant": "Separably (अलग किए जाने योग्य)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Infamous (Adj.)",
       "hi": "बदनाम [#R-1 (1)]",
       "meaning": "Well-known for bad reasons",
@@ -11042,6 +12716,17 @@
       ]
     },
     {
+      "en": "Informed (Adj.)",
+      "hi": "जानकार / सुविचारित",
+      "meaning": "Having knowledge or relevant information",
+      "sentence": "She made an informed decision.",
+      "syn": "Knowledgeable (जानकार), Aware (अवगत), Educated (शिक्षित)",
+      "ant": "Ignorant (अनजान), Uninformed (अनभिज्ञ)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Ingenious (Adj.)",
       "hi": "निष्कपट [#R-2 (5)]",
       "meaning": "Innocent and unsuspecting",
@@ -11061,6 +12746,17 @@
       "ant": "Extraneous (बाहरी)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Inherited (Verb)",
+      "hi": "विरासत में पाया",
+      "meaning": "Received from a predecessor",
+      "sentence": "She inherited her father's estate.",
+      "syn": "Succeeded (उत्तराधिकारी बना), Bequeathed (विरासत में दिया)",
+      "ant": "Earned (अर्जित किया), Acquired (प्राप्त किया)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -11175,6 +12871,17 @@
       ]
     },
     {
+      "en": "Insignificantly (Adv.)",
+      "hi": "नगण्य रूप से",
+      "meaning": "In a way too small to matter",
+      "sentence": "The profit rose only insignificantly.",
+      "syn": "Trivially (तुच्छ रूप से), Negligibly (नगण्य रूप से), Slightly (थोड़ा सा)",
+      "ant": "Significantly (महत्त्वपूर्ण रूप से), Considerably (काफ़ी हद तक)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Insipid (Adj.)",
       "hi": "फीका [#R-9 (1)]",
       "meaning": "Lacking taste, flavour, or interest",
@@ -11232,6 +12939,17 @@
       ]
     },
     {
+      "en": "Instead (Adv.)",
+      "hi": "इसके बजाय",
+      "meaning": "As a substitute",
+      "sentence": "He chose tea instead of coffee.",
+      "syn": "Alternatively (इसके स्थान पर), Rather (बल्कि), In place (की जगह)",
+      "ant": "Additionally (इसके साथ)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Insular (Adj.)",
       "hi": "संकीर्ण सोच वाला [#R-1 (2)]",
       "meaning": "Ignorant of or uninterested in cultures, ideas, or peoples outside one's own experience",
@@ -11266,13 +12984,14 @@
     },
     {
       "en": "Integrate (V.)",
-      "hi": "एकीकृत करना [#R-3 (1)]",
-      "meaning": "To combine separate parts into a whole",
-      "sentence": "The software integrates notes, tasks, and revision schedules.",
-      "syn": "Unite (एकजुट करना), Assimilate (अपनाना)",
-      "ant": "Surmountable (जीतने योग्य)",
+      "hi": "एकीकृत करना",
+      "meaning": "To combine parts into a whole",
+      "sentence": "Schools should integrate technology into teaching.",
+      "syn": "Merge (विलय करना), Unify (एक करना), Incorporate (शामिल करना)",
+      "ant": "Separate (अलग करना), Segregate (पृथक करना)",
       "cats": [
-        "C2_Any-&-Syn"
+        "C2_Any-&-Syn",
+        "Cloze_Test_26"
       ]
     },
     {
@@ -11284,6 +13003,17 @@
       "ant": "Extra (अतिरिक्त)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Intelligence (Noun)",
+      "hi": "बुद्धिमत्ता",
+      "meaning": "Ability to learn and understand",
+      "sentence": "The child showed remarkable intelligence.",
+      "syn": "Intellect (बुद्धि), Brilliance (प्रतिभा), Wisdom (विवेक)",
+      "ant": "Stupidity (मूर्खता), Ignorance (अज्ञान)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -11306,6 +13036,17 @@
       "ant": "Fragmentation (विखंडन)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Intensify (Verb)",
+      "hi": "तीव्र करना",
+      "meaning": "To become or make stronger",
+      "sentence": "The storm is expected to intensify overnight.",
+      "syn": "Escalate (बढ़ाना), Strengthen (मज़बूत करना), Heighten (बढ़ाना)",
+      "ant": "Weaken (कमज़ोर करना), Lessen (घटाना)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -11454,6 +13195,17 @@
       ]
     },
     {
+      "en": "Inversions (Noun)",
+      "hi": "उलटाव",
+      "meaning": "Reversals of order or position",
+      "sentence": "Poetry often uses inversions of word order.",
+      "syn": "Reversal (उलटाव), Overturning (पलटना)",
+      "ant": "Normal order (सामान्य क्रम), Alignment (संरेखण)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Inveterate (Adj.)",
       "hi": "पक्का / आदतन",
       "meaning": "Having a particular habit, activity, or interest that is long-established and unlikely to change",
@@ -11498,6 +13250,39 @@
       ]
     },
     {
+      "en": "Inviolate (Adj.)",
+      "hi": "अखंडित / अलंघ्य",
+      "meaning": "Not broken, violated or harmed",
+      "sentence": "The sanctity of the temple remained inviolate.",
+      "syn": "Intact (अक्षुण्ण), Sacred (पवित्र), Unbroken (अटूट)",
+      "ant": "Violated (भंग किया हुआ), Desecrated (अपवित्र)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Invisible (Adj.)",
+      "hi": "अदृश्य",
+      "meaning": "Impossible to see",
+      "sentence": "Air is invisible but essential for life.",
+      "syn": "Unseen (अनदेखा), Hidden (छिपा हुआ), Imperceptible (अगोचर)",
+      "ant": "Visible (दृश्य), Apparent (स्पष्ट)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Invoke (Verb)",
+      "hi": "आह्वान करना / का सहारा लेना",
+      "meaning": "To call upon or cite as authority",
+      "sentence": "The lawyer invoked an old law to defend his client.",
+      "syn": "Summon (बुलाना), Appeal to (गुहार लगाना), Cite (उद्धृत करना)",
+      "ant": "Dismiss (खारिज करना), Ignore (अनदेखा करना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Irascible (Adj.)",
       "hi": "चिड़चिड़ा [#R-2]",
       "meaning": "Having or showing a tendency to be easily angered",
@@ -11506,6 +13291,28 @@
       "ant": "Dull (नीरस), Exhausting (थकाने वाला)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Ironically (Adv.)",
+      "hi": "विडंबना से",
+      "meaning": "In a way that is opposite to what was expected",
+      "sentence": "Ironically, the fire station caught fire.",
+      "syn": "Paradoxically (विरोधाभासी रूप से), Oddly (अजीब तरह से), Sarcastically (व्यंग्य से)",
+      "ant": "Literally (शाब्दिक रूप से), Expectedly (अपेक्षानुसार)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Irrelevant (Adj.)",
+      "hi": "अप्रासंगिक",
+      "meaning": "Not connected to the matter",
+      "sentence": "Your comment is irrelevant to the topic.",
+      "syn": "Unrelated (असंबंधित), Immaterial (अमहत्त्वपूर्ण), Inapplicable (अनुपयुक्त)",
+      "ant": "Relevant (प्रासंगिक), Pertinent (उपयुक्त)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -11543,13 +13350,25 @@
     },
     {
       "en": "Isolate (V.)",
-      "hi": "अलग करना [#R-4]",
-      "meaning": "To cause a person or place to be or remain alone or apart from others",
-      "sentence": "Heavy landslides isolated the mountain village for days.",
-      "syn": "Detach (अलग करना), Seclude (अलग करना), Separate (अलग करना)",
-      "ant": "Decisive (निर्णायक)",
+      "hi": "अलग करना",
+      "meaning": "To separate from others",
+      "sentence": "Patients with infection must be isolated.",
+      "syn": "Separate (पृथक करना), Quarantine (संगरोध करना), Segregate (अलग रखना)",
+      "ant": "Integrate (एकीकृत करना), Mingle (मिलना-जुलना)",
       "cats": [
-        "C2_Any-&-Syn"
+        "C2_Any-&-Syn",
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Iteration (Noun)",
+      "hi": "पुनरावृत्ति",
+      "meaning": "Repetition of a process",
+      "sentence": "Each iteration improved the design.",
+      "syn": "Repetition (दोहराव), Cycle (चक्र), Version (संस्करण)",
+      "ant": "Single attempt (एक प्रयास)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -11676,6 +13495,17 @@
       ]
     },
     {
+      "en": "Justice (Noun)",
+      "hi": "न्याय",
+      "meaning": "Fairness in the treatment of people",
+      "sentence": "The court ensured justice for the victim.",
+      "syn": "Fairness (निष्पक्षता), Equity (समानता), Impartiality (निष्पक्षता)",
+      "ant": "Injustice (अन्याय), Bias (पक्षपात)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Juvenile (Adj./N.)",
       "hi": "नाबालिग; किशोर व्यक्ति [#R-5 (3)]",
       "meaning": "Relating to young people (Adj.); A young person (N.)",
@@ -11783,6 +13613,17 @@
       "ant": "Ignorance (अज्ञान)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Labyrinthine (Adj.)",
+      "hi": "भूलभुलैया जैसा / जटिल",
+      "meaning": "Complicated and maze-like",
+      "sentence": "The labyrinthine rules confused the applicants.",
+      "syn": "Intricate (जटिल), Convoluted (उलझा हुआ), Tortuous (टेढ़ा-मेढ़ा)",
+      "ant": "Simple (सरल), Straightforward (सीधा)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -11954,6 +13795,28 @@
       ]
     },
     {
+      "en": "Legacies (Noun)",
+      "hi": "विरासतें",
+      "meaning": "Things handed down from the past",
+      "sentence": "Colonial legacies still shape the economy.",
+      "syn": "Heritage (विरासत), Inheritance (उत्तराधिकार), Tradition (परंपरा)",
+      "ant": "Novelty (नवीनता)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Legible (Adj.)",
+      "hi": "पठनीय",
+      "meaning": "Clear enough to read",
+      "sentence": "His handwriting is barely legible.",
+      "syn": "Readable (पठनीय), Clear (स्पष्ट), Decipherable (बूझने योग्य)",
+      "ant": "Illegible (अपठनीय), Unreadable (न पढ़ने योग्य)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Leisure (N.)",
       "hi": "फुर्सत, इत्मीनान [#R-6 (1)]",
       "meaning": "Free time; Unhurried pace or manner",
@@ -11973,6 +13836,17 @@
       "ant": "Strict (सख्त), Harsh (कठोर)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Lest (Conj.)",
+      "hi": "कहीं ऐसा न हो कि",
+      "meaning": "For fear that; to avoid the possibility that",
+      "sentence": "Study hard lest you should fail.",
+      "syn": "For fear that (इस डर से कि), In case (यदि कहीं)",
+      "ant": "So that (ताकि)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -12075,6 +13949,17 @@
       ]
     },
     {
+      "en": "Likewise (Adv.)",
+      "hi": "उसी प्रकार",
+      "meaning": "In the same way",
+      "sentence": "She helped the poor, and he did likewise.",
+      "syn": "Similarly (इसी प्रकार), Also (भी), Equally (समान रूप से)",
+      "ant": "Differently (अलग तरह से), Unlike (विपरीत)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Lineage (N.)",
       "hi": "वंश / पीढ़ी",
       "meaning": "Lineal descent from an ancestor; ancestry or pedigree",
@@ -12138,6 +14023,39 @@
       "ant": "Crowded (भीड़भाड़)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Longitudinal (Adj.)",
+      "hi": "दीर्घकालिक / लंबवत",
+      "meaning": "Running lengthwise; done over a long period",
+      "sentence": "A longitudinal study tracked children for twenty years.",
+      "syn": "Lengthwise (लंबाई में), Long-term (दीर्घकालिक)",
+      "ant": "Transverse (आड़ा), Cross-sectional (अनुप्रस्थ)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Look after (Phrasal V.)",
+      "hi": "देखभाल करना",
+      "meaning": "To take care of",
+      "sentence": "She looks after her old parents.",
+      "syn": "Care for (देखभाल करना), Tend (सँभालना), Mind (ध्यान रखना)",
+      "ant": "Neglect (उपेक्षा करना), Abandon (छोड़ देना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Look over (Phrasal V.)",
+      "hi": "जाँचना",
+      "meaning": "To examine quickly",
+      "sentence": "Please look over my essay.",
+      "syn": "Review (समीक्षा करना), Inspect (निरीक्षण करना), Check (जाँचना)",
+      "ant": "Ignore (अनदेखा करना), Neglect (उपेक्षा करना)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -12498,6 +14416,17 @@
       ]
     },
     {
+      "en": "Manageable (Adj.)",
+      "hi": "प्रबंधनीय",
+      "meaning": "Able to be handled or controlled",
+      "sentence": "The workload is manageable.",
+      "syn": "Controllable (नियंत्रण योग्य), Doable (करने योग्य), Tractable (आज्ञाकारी)",
+      "ant": "Unmanageable (अप्रबंधनीय), Overwhelming (भारी)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Mandatory (Adj.)",
       "hi": "अनिवार्य [#R-5 (2)]",
       "meaning": "Required by law or rules; compulsory",
@@ -12550,6 +14479,17 @@
       "ant": "Terrible (भयानक), Awful (भयानक)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Masks (Verb/Noun)",
+      "hi": "छिपाता है / मुखौटा",
+      "meaning": "Hides or disguises something",
+      "sentence": "Humour often masks his sadness.",
+      "syn": "Conceals (छिपाता है), Disguises (भेष बदलता है), Veils (ढकता है)",
+      "ant": "Reveals (उजागर करता है), Exposes (प्रकट करता है)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -12606,6 +14546,39 @@
       "ant": "Noble (महान), Generous (उदार)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Meanwhile (Adv.)",
+      "hi": "इस बीच",
+      "meaning": "At the same time",
+      "sentence": "Cook the rice; meanwhile, chop the vegetables.",
+      "syn": "Simultaneously (एक साथ), Concurrently (समकालिक रूप से), In the interim (इस दौरान)",
+      "ant": "Later (बाद में), Afterwards (उसके बाद)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Measure (Verb)",
+      "hi": "नापना",
+      "meaning": "To determine the size or amount of something",
+      "sentence": "Please measure the length of the room.",
+      "syn": "Gauge (नापना), Quantify (मात्रा तय करना), Calculate (गणना करना)",
+      "ant": "Guess (अंदाज़ा लगाना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Mechanically (Adv.)",
+      "hi": "यांत्रिक रूप से",
+      "meaning": "In a routine, unthinking way",
+      "sentence": "He answered mechanically.",
+      "syn": "Automatically (स्वचालित रूप से), Robotically (रोबोट की तरह), Routinely (नियमित रूप से)",
+      "ant": "Thoughtfully (सोच-समझकर), Spontaneously (स्वतःस्फूर्त)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -12673,6 +14646,17 @@
       "ant": "Hard (कठोर), Harsh (सख्त)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Memorializes (Verb)",
+      "hi": "स्मारक बनाकर याद करता है",
+      "meaning": "Honours the memory of someone",
+      "sentence": "The statue memorializes the martyrs.",
+      "syn": "Commemorates (स्मरण करता है), Honours (सम्मान देता है), Remembers (याद रखता है)",
+      "ant": "Forgets (भूल जाता है), Ignores (अनदेखा करता है)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -12754,6 +14738,17 @@
       ]
     },
     {
+      "en": "Methodical (Adj.)",
+      "hi": "व्यवस्थित",
+      "meaning": "Done in an orderly, systematic way",
+      "sentence": "He took a methodical approach to solve the problem.",
+      "syn": "Systematic (क्रमबद्ध), Orderly (सुव्यवस्थित), Organised (संगठित)",
+      "ant": "Disorganised (अव्यवस्थित), Haphazard (बेतरतीब)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Meticulous (Adj.)",
       "hi": "अति सावधान / सूक्ष्मदर्शी",
       "meaning": "Showing great attention to detail; very careful and precise",
@@ -12811,6 +14806,17 @@
       ]
     },
     {
+      "en": "Mimic (Verb)",
+      "hi": "नकल करना",
+      "meaning": "To imitate someone or something",
+      "sentence": "The parrot can mimic human speech.",
+      "syn": "Imitate (नकल करना), Copy (अनुकरण करना), Ape (नकल उतारना)",
+      "ant": "Originate (आरंभ करना), Create (रचना करना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Miniature (Adj.)",
       "hi": "लघु [#R-3 (2)]",
       "meaning": "Very small",
@@ -12819,6 +14825,28 @@
       "ant": "Rough (कठोर)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Minimal (Adj.)",
+      "hi": "न्यूनतम",
+      "meaning": "Very small in degree",
+      "sentence": "The damage was minimal.",
+      "syn": "Least (सबसे कम), Slight (हल्का), Negligible (नगण्य)",
+      "ant": "Maximal (अधिकतम), Substantial (पर्याप्त)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Minimalism (Noun)",
+      "hi": "न्यूनतमवाद",
+      "meaning": "A style using minimum elements",
+      "sentence": "Her home is designed in modern minimalism.",
+      "syn": "Simplicity (सादगी), Austerity (कठोर सादगी), Plainness (सरलता)",
+      "ant": "Extravagance (फ़िज़ूलखर्ची), Excess (अधिकता)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -12841,6 +14869,17 @@
       "ant": "Enormous (अत्यधिक बड़ा)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Mirror (Noun/Verb)",
+      "hi": "दर्पण / प्रतिबिंबित करना",
+      "meaning": "A reflecting surface; to reflect or copy",
+      "sentence": "Literature is a mirror of society.",
+      "syn": "Reflect (प्रतिबिंबित करना), Echo (प्रतिध्वनित करना), Copy (नकल करना)",
+      "ant": "Distort (विकृत करना)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -12934,6 +14973,17 @@
       ]
     },
     {
+      "en": "Mnemonic (Adj./Noun)",
+      "hi": "स्मरण-सहायक",
+      "meaning": "Helping to remember something",
+      "sentence": "She used a mnemonic to recall the planets.",
+      "syn": "Memory aid (स्मृति-सहायक), Reminder (स्मरण-संकेत)",
+      "ant": "Forgetful (भुलक्कड़)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Modern (Adj.)",
       "hi": "आधुनिक [#R-4 (1)]",
       "meaning": "Relating to the present or recent times",
@@ -12979,6 +15029,17 @@
       ]
     },
     {
+      "en": "Momentum (Noun)",
+      "hi": "गति / वेग",
+      "meaning": "The force or speed of a developing movement",
+      "sentence": "The campaign gained momentum after the speech.",
+      "syn": "Impetus (प्रेरक बल), Drive (प्रेरणा), Thrust (वेग)",
+      "ant": "Inertia (जड़ता), Stagnation (ठहराव)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Monotonous (Adj.)",
       "hi": "नीरस, एकसमान [#R-9 (7)]",
       "meaning": "Dull and boring due to lack of variety",
@@ -12999,6 +15060,17 @@
       "ant": "Interesting (दिलचस्प), Engrossing (रोचक), Varied (विविध), Exciting (रोमांचक)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Moreover (Adv.)",
+      "hi": "इसके अतिरिक्त",
+      "meaning": "In addition; further",
+      "sentence": "He is clever; moreover, he is hardworking.",
+      "syn": "Furthermore (इसके अलावा), Besides (इसके सिवा), Also (भी)",
+      "ant": "However (तथापि), Contrarily (विपरीततः)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -13250,6 +15322,17 @@
       ]
     },
     {
+      "en": "Nevertheless (Adv.)",
+      "hi": "फिर भी",
+      "meaning": "In spite of that",
+      "sentence": "It was raining; nevertheless, we went out.",
+      "syn": "However (तथापि), Still (फिर भी), Nonetheless (तब भी)",
+      "ant": "Therefore (इसलिए), Consequently (परिणामस्वरूप)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Nimble",
       "hi": "फुर्तीला [#R-1 (7)]",
       "meaning": "Quick and light in movement or action; agile",
@@ -13327,6 +15410,17 @@
       ]
     },
     {
+      "en": "Notwithstanding (Prep./Adv.)",
+      "hi": "इसके बावजूद",
+      "meaning": "In spite of; despite",
+      "sentence": "Notwithstanding the rain, the match continued.",
+      "syn": "Despite (के बावजूद), Nevertheless (फिर भी), Regardless (परवाह किए बिना)",
+      "ant": "Because of (के कारण), Owing to (की वजह से)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Nourish",
       "hi": "पालन पोषण करना [#R-1 (3)]",
       "meaning": "To provide food for growth and health",
@@ -13346,6 +15440,17 @@
       "ant": "Traditional (पारंपरिक), Old (पुराना), Banal (घिसा-पिटा)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Novelty (Noun)",
+      "hi": "नवीनता",
+      "meaning": "The quality of being new or unusual",
+      "sentence": "The novelty of the toy soon wore off.",
+      "syn": "Newness (नयापन), Innovation (नवाचार), Freshness (ताज़गी)",
+      "ant": "Familiarity (परिचितता), Tradition (परंपरा)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -13492,6 +15597,17 @@
       ]
     },
     {
+      "en": "Obliterating (Verb)",
+      "hi": "मिटा देना",
+      "meaning": "Destroying completely",
+      "sentence": "The storm was obliterating entire villages.",
+      "syn": "Erasing (मिटाना), Annihilating (सर्वनाश करना), Wiping out (समाप्त करना)",
+      "ant": "Preserving (संरक्षित करना), Building (निर्माण करना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Oblivious",
       "hi": "अनजान [#R-3 (2)]",
       "meaning": "Not aware of what is happening around",
@@ -13534,6 +15650,17 @@
       "cats": [
         "C1_top-100",
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Obscurity (Noun)",
+      "hi": "अस्पष्टता / गुमनामी",
+      "meaning": "The state of being unknown or unclear",
+      "sentence": "The singer rose from obscurity to fame.",
+      "syn": "Anonymity (गुमनामी), Vagueness (अस्पष्टता), Ambiguity (दुविधा)",
+      "ant": "Fame (प्रसिद्धि), Clarity (स्पष्टता)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -13706,6 +15833,17 @@
       ]
     },
     {
+      "en": "Omission (Noun)",
+      "hi": "चूक / छोड़ देना",
+      "meaning": "Something left out or not done",
+      "sentence": "The omission of his name from the list caused anger.",
+      "syn": "Exclusion (बहिष्करण), Oversight (चूक), Neglect (उपेक्षा)",
+      "ant": "Inclusion (समावेश), Addition (जोड़)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Omnipotent (Adj.)",
       "hi": "सर्वशक्तिमान",
       "meaning": "Almighty; having unlimited power",
@@ -13714,6 +15852,17 @@
       "ant": "Powerless (शक्तिहीन), Impotent (असमर्थ), Weak (कमज़ोर)",
       "cats": [
         "2026_cgl"
+      ]
+    },
+    {
+      "en": "On behalf of (Phrase)",
+      "hi": "की ओर से",
+      "meaning": "As a representative of",
+      "sentence": "I thank you on behalf of the school.",
+      "syn": "Representing (प्रतिनिधित्व करते हुए), In place of (के स्थान पर), For (के लिए)",
+      "ant": "On one's own (अपनी ओर से)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -13795,6 +15944,28 @@
       ]
     },
     {
+      "en": "Optimization (Noun)",
+      "hi": "अनुकूलन",
+      "meaning": "Making the best use of something",
+      "sentence": "Website optimization improves speed.",
+      "syn": "Improvement (सुधार), Maximisation (अधिकतमीकरण), Refinement (परिष्कार)",
+      "ant": "Deterioration (गिरावट), Waste (बर्बादी)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Optional (Adj.)",
+      "hi": "वैकल्पिक",
+      "meaning": "Not compulsory",
+      "sentence": "Attendance is optional.",
+      "syn": "Voluntary (स्वैच्छिक), Elective (वैकल्पिक), Discretionary (विवेकाधीन)",
+      "ant": "Compulsory (अनिवार्य), Mandatory (अनिवार्य)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Opulence",
       "hi": "समृद्धि [#R-2 (2)]",
       "meaning": "Great wealth or luxury",
@@ -13861,6 +16032,17 @@
       ]
     },
     {
+      "en": "Ossification (Noun)",
+      "hi": "कठोरीकरण / जड़ता",
+      "meaning": "Becoming rigid and unable to change",
+      "sentence": "The ossification of rules slowed down reforms.",
+      "syn": "Rigidity (कठोरता), Hardening (कड़ा होना), Stagnation (ठहराव)",
+      "ant": "Flexibility (लचीलापन), Fluidity (तरलता)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Ostensible (Adj.)",
       "hi": "दिखावटी / ظاهरी",
       "meaning": "Stated or appearing to be true, but not necessarily so",
@@ -13902,6 +16084,28 @@
       "ant": "Welcome (स्वागत करना), Embrace (गले लगाना)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Otherwise (Adv.)",
+      "hi": "अन्यथा",
+      "meaning": "If not; in a different way",
+      "sentence": "Work hard; otherwise, you will fail.",
+      "syn": "Or else (नहीं तो), If not (यदि नहीं), Alternatively (वैकल्पिक रूप से)",
+      "ant": "Accordingly (तदनुसार)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Out of hand (Idiom)",
+      "hi": "काबू से बाहर",
+      "meaning": "Out of control",
+      "sentence": "The party got out of hand.",
+      "syn": "Uncontrolled (बेकाबू), Unruly (उद्दंड), Chaotic (अराजक)",
+      "ant": "Under control (नियंत्रण में), Orderly (व्यवस्थित)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -13949,6 +16153,17 @@
       ]
     },
     {
+      "en": "Overwhelming (Adj.)",
+      "hi": "भारी / अभिभूत करने वाला",
+      "meaning": "Very great in amount or effect",
+      "sentence": "The team won by an overwhelming margin.",
+      "syn": "Crushing (कुचलने वाला), Immense (विशाल), Staggering (हैरान करने वाला)",
+      "ant": "Insignificant (नगण्य), Slight (हल्का)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Pacify",
       "hi": "शांत करना [#R-7 (4)]",
       "meaning": "To make someone calm or less angry",
@@ -13993,6 +16208,17 @@
       ]
     },
     {
+      "en": "Palimpsest (Noun)",
+      "hi": "पुनर्लिखित पांडुलिपि",
+      "meaning": "A manuscript reused after earlier writing was erased; layered record",
+      "sentence": "The old city is a palimpsest of many cultures.",
+      "syn": "Layered record (परतदार अभिलेख), Overwritten text (पुनर्लिखित पाठ)",
+      "ant": "Original (मूल), Blank slate (कोरा पन्ना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Palliate",
       "hi": "शांत करना; बहाना बनाना [#R-2 (2)]",
       "meaning": "To reduce pain or severity without curing; to make an offence seem less serious",
@@ -14001,6 +16227,17 @@
       "ant": "Worsen (बिगाड़ना), Reprehend (निंदा करना)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Palliative (Adj./Noun)",
+      "hi": "उपशामक",
+      "meaning": "Relieving symptoms without curing",
+      "sentence": "The doctor prescribed palliative care for the patient.",
+      "syn": "Soothing (आरामदायक), Calming (शांत करने वाला), Alleviating (कम करने वाला)",
+      "ant": "Curative (रोगनाशक), Aggravating (बढ़ाने वाला)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -14045,6 +16282,17 @@
       "ant": "Certainty (निश्चितता), Truth (सत्य)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Parallel (Adj.)",
+      "hi": "समानांतर",
+      "meaning": "Side by side and equidistant; similar",
+      "sentence": "The two roads run parallel to each other.",
+      "syn": "Similar (समान), Corresponding (अनुरूप), Analogous (तुल्य)",
+      "ant": "Divergent (भिन्न), Perpendicular (लंबवत)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -14304,14 +16552,15 @@
     },
     {
       "en": "Perfunctory",
-      "hi": "औपचारिक / लापरवाही भरा",
-      "meaning": "Carried out with a minimum of effort or reflection",
-      "sentence": "The prime minister gave a perfunctory nod to the reporters.",
-      "syn": "Casual (लापरवाह), Cursory (सरसरी), Mechanical (यांत्रिक)",
-      "ant": "Thorough (पूर्ण/गहन), Diligent (परिश्रमी), Careful (सावधान)",
+      "hi": "ऊपरी / बेमन से किया गया",
+      "meaning": "Done with minimal effort or interest",
+      "sentence": "He gave a perfunctory glance at the report.",
+      "syn": "Cursory (सरसरी), Superficial (सतही), Careless (लापरवाह)",
+      "ant": "Thorough (गहन), Careful (सावधान)",
       "cats": [
         "C2_Any-&-Syn",
-        "2026_cgl"
+        "2026_cgl",
+        "Cloze_Test_26"
       ]
     },
     {
@@ -14357,6 +16606,17 @@
       "ant": "Sedentary (स्थिर/बैठे रहने वाला), Stationary (अचल), Settled (स्थायी)",
       "cats": [
         "2026_cgl"
+      ]
+    },
+    {
+      "en": "Peripheral (Adj.)",
+      "hi": "गौण / परिधीय",
+      "meaning": "Of minor importance; on the edge",
+      "sentence": "The issue is peripheral to the main debate.",
+      "syn": "Marginal (सीमांत), Secondary (गौण), Minor (छोटा)",
+      "ant": "Central (केंद्रीय), Core (मुख्य)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -14837,6 +17097,17 @@
       ]
     },
     {
+      "en": "Pool (Verb/Noun)",
+      "hi": "एकत्र करना",
+      "meaning": "To combine resources",
+      "sentence": "They pooled their savings to buy a house.",
+      "syn": "Combine (मिलाना), Merge (विलय करना), Share (साझा करना)",
+      "ant": "Divide (बाँटना), Scatter (बिखेरना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Porous",
       "hi": "छिद्रदार [#R-2]",
       "meaning": "Having small holes that let air or liquid pass",
@@ -14845,6 +17116,17 @@
       "ant": "Impermeable (अभेद्य)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Postpone (Verb)",
+      "hi": "स्थगित करना",
+      "meaning": "To delay to a later time",
+      "sentence": "They postponed the wedding.",
+      "syn": "Delay (विलंब करना), Defer (टालना), Adjourn (स्थगित करना)",
+      "ant": "Advance (आगे बढ़ाना), Expedite (तेज़ करना)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -14905,13 +17187,14 @@
     {
       "en": "Pragmatic",
       "hi": "व्यावहारिक",
-      "meaning": "Dealing with things sensibly and realistically in a way based on practical considerations",
-      "sentence": "She took a pragmatic approach to solving the problem.",
+      "meaning": "Dealing with things practically, not theoretically",
+      "sentence": "He took a pragmatic approach to the crisis.",
       "syn": "Practical (व्यावहारिक), Realistic (यथार्थवादी), Sensible (समझदार)",
-      "ant": "Idealistic (आदर्शवादी), Theoretical (सैद्धांतिक), Quixotic (अव्यावहारिक)",
+      "ant": "Idealistic (आदर्शवादी), Impractical (अव्यावहारिक)",
       "cats": [
         "C2_Any-&-Syn",
-        "2026_cgl"
+        "2026_cgl",
+        "Cloze_Test_26"
       ]
     },
     {
@@ -15027,13 +17310,14 @@
     },
     {
       "en": "Preserve",
-      "hi": "संरक्षण करना [#R-2 (1)]",
-      "meaning": "To maintain (something) in its original or existing state",
-      "sentence": "We must preserve historical monuments for future generations.",
-      "syn": "Maintain (बनाए रखना)",
-      "ant": "Neglect (ध्यान न देना)",
+      "hi": "संरक्षित करना",
+      "meaning": "To keep safe or unchanged",
+      "sentence": "We must preserve our heritage.",
+      "syn": "Conserve (संरक्षित करना), Protect (रक्षा करना), Maintain (बनाए रखना)",
+      "ant": "Destroy (नष्ट करना), Spoil (बिगाड़ना)",
       "cats": [
-        "C2_Any-&-Syn"
+        "C2_Any-&-Syn",
+        "Cloze_Test_26"
       ]
     },
     {
@@ -15045,6 +17329,17 @@
       "ant": "Leisurely (इत्मीनान से), Unhurried (बेफिक्र)",
       "cats": [
         "2026_cgl"
+      ]
+    },
+    {
+      "en": "Pretext (Noun)",
+      "hi": "बहाना",
+      "meaning": "A false reason given to hide the real one",
+      "sentence": "He left early on the pretext of illness.",
+      "syn": "Excuse (बहाना), Pretence (दिखावा), Guise (आड़)",
+      "ant": "Truth (सच), Reality (वास्तविकता)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -15060,13 +17355,14 @@
     },
     {
       "en": "Primary",
-      "hi": "प्राथमिक [#R-2 (1)]",
-      "meaning": "Most important or earliest",
-      "sentence": "Accuracy should be your primary focus before trying to increase speed.",
-      "syn": "",
-      "ant": "Dominant (प्रमुख), Secondary (द्वितीयक)",
+      "hi": "प्राथमिक / मुख्य",
+      "meaning": "Of chief importance; first",
+      "sentence": "Education is the primary right of every child.",
+      "syn": "Chief (प्रधान), Main (मुख्य), Principal (प्रमुख)",
+      "ant": "Secondary (गौण), Minor (छोटा)",
       "cats": [
-        "C2_Any-&-Syn"
+        "C2_Any-&-Syn",
+        "Cloze_Test_26"
       ]
     },
     {
@@ -15224,6 +17520,17 @@
       ]
     },
     {
+      "en": "Productivity (Noun)",
+      "hi": "उत्पादकता",
+      "meaning": "The rate at which output is produced",
+      "sentence": "New machines increased factory productivity.",
+      "syn": "Output (उत्पादन), Yield (उपज), Efficiency (कार्यकुशलता)",
+      "ant": "Unproductiveness (अनुत्पादकता), Inefficiency (अकुशलता)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Profane (Adj.)",
       "hi": "अपवित्र [#R-2 (5)]",
       "meaning": "Not sacred; vulgar or disrespectful",
@@ -15291,13 +17598,14 @@
     },
     {
       "en": "Progress (N./V.)",
-      "hi": "प्रगति; प्रगति करना [#R-7 (2)]",
-      "meaning": "Movement or change toward improvement (N.); To advance (V.)",
-      "sentence": "",
-      "syn": "Development (विकास), Betterment (सुधार), Breakthrough (महत्वपूर्ण प्रगति)",
-      "ant": "Decline (पतन), Retreat (पीछे हटना)",
+      "hi": "प्रगति",
+      "meaning": "Forward movement or development",
+      "sentence": "The country made rapid progress in science.",
+      "syn": "Advancement (उन्नति), Development (विकास), Improvement (सुधार)",
+      "ant": "Regress (पीछे हटना), Decline (पतन)",
       "cats": [
-        "C2_Any-&-Syn"
+        "C2_Any-&-Syn",
+        "Cloze_Test_26"
       ]
     },
     {
@@ -15309,6 +17617,17 @@
       "ant": "Permit (अनुमति देना)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Proliferate (Verb)",
+      "hi": "तेज़ी से बढ़ना",
+      "meaning": "To increase rapidly in number",
+      "sentence": "Fake news can proliferate on social media.",
+      "syn": "Multiply (गुणा होना), Spread (फैलना), Expand (विस्तार पाना)",
+      "ant": "Dwindle (घटना), Decline (गिरना)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -15367,6 +17686,17 @@
       ]
     },
     {
+      "en": "Prophylactic (Adj./Noun)",
+      "hi": "निवारक",
+      "meaning": "Intended to prevent disease",
+      "sentence": "Vaccines are a prophylactic measure.",
+      "syn": "Preventive (निवारक), Protective (सुरक्षात्मक), Precautionary (एहतियाती)",
+      "ant": "Curative (उपचारात्मक), Harmful (हानिकारक)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Propitiate (V.)",
       "hi": "शांत करना [#R-3 (1)]",
       "meaning": "To win back favor by pleasing actions",
@@ -15400,6 +17730,17 @@
       ]
     },
     {
+      "en": "Prosaic (Adj.)",
+      "hi": "नीरस / साधारण",
+      "meaning": "Dull and lacking imagination",
+      "sentence": "His prosaic speech bored the audience.",
+      "syn": "Mundane (साधारण), Dull (नीरस), Ordinary (सामान्य)",
+      "ant": "Poetic (काव्यात्मक), Imaginative (कल्पनाशील)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Proscribe (V.)",
       "hi": "प्रतिबंध लगाना [#R-2 (3)]",
       "meaning": "To forbid, especially by law",
@@ -15419,6 +17760,17 @@
       "ant": "Adversity (विपत्ति), Failure (असफलता), Poorness (गरीबी)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Prosthetic (Adj./Noun)",
+      "hi": "कृत्रिम अंग संबंधी",
+      "meaning": "Artificial body part or something that substitutes",
+      "sentence": "He walks with a prosthetic leg.",
+      "syn": "Artificial (कृत्रिम), Synthetic (संश्लेषित), Substitute (विकल्प)",
+      "ant": "Natural (प्राकृतिक), Real (असली)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -15452,6 +17804,17 @@
       "ant": "Support (समर्थन)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Protocol (Noun)",
+      "hi": "प्रोटोकॉल / शिष्टाचार",
+      "meaning": "An official set of rules or procedure",
+      "sentence": "Safety protocols must be followed.",
+      "syn": "Procedure (प्रक्रिया), Etiquette (शिष्टाचार), Code (नियमावली)",
+      "ant": "Disorder (अव्यवस्था), Informality (अनौपचारिकता)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -15557,6 +17920,28 @@
       ]
     },
     {
+      "en": "Punctuated (Verb)",
+      "hi": "बीच-बीच में रोकना",
+      "meaning": "Interrupted at intervals; emphasised",
+      "sentence": "His speech was punctuated by loud applause.",
+      "syn": "Interrupt (बाधित करना), Interject (बीच में बोलना), Stress (बल देना)",
+      "ant": "Continue (जारी रखना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Purification (Noun)",
+      "hi": "शुद्धिकरण",
+      "meaning": "The act of making something pure",
+      "sentence": "Water purification is vital for public health.",
+      "syn": "Cleansing (सफाई), Refinement (परिष्कार), Sanitisation (शुद्धिकरण)",
+      "ant": "Contamination (दूषण), Pollution (प्रदूषण)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Pusillanimous (Adj.)",
       "hi": "कायर [#R-1 (1)]",
       "meaning": "Showing a lack of courage or determination; timid",
@@ -15576,6 +17961,28 @@
       "ant": "Despair (निराश होना), Lament (विलाप करना)",
       "cats": [
         "2026_cgl"
+      ]
+    },
+    {
+      "en": "Put aside (Phrasal V.)",
+      "hi": "अलग रखना",
+      "meaning": "To save or set apart",
+      "sentence": "She put aside some money every month.",
+      "syn": "Save (बचाना), Reserve (आरक्षित करना), Lay by (अलग रखना)",
+      "ant": "Spend (खर्च करना), Use (इस्तेमाल करना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Put off (Phrasal V.)",
+      "hi": "टालना / हतोत्साहित करना",
+      "meaning": "To postpone or discourage",
+      "sentence": "Don't put off today's work till tomorrow.",
+      "syn": "Postpone (टालना), Delay (देर करना), Defer (स्थगित करना)",
+      "ant": "Advance (आगे करना), Proceed (आगे बढ़ना)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -15675,6 +18082,17 @@
       "ant": "Uncomplaining (जो शिकायत न करे), Cheerful (प्रसन्न), Content (संतुष्ट)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Questioning (Noun/Verb)",
+      "hi": "प्रश्न करना",
+      "meaning": "Asking or expressing doubt",
+      "sentence": "His constant questioning irritated the teacher.",
+      "syn": "Doubting (संदेह करना), Interrogating (पूछताछ करना), Inquiring (पूछना)",
+      "ant": "Accepting (स्वीकार करना), Answering (उत्तर देना)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -15867,6 +18285,28 @@
       ]
     },
     {
+      "en": "Reactionary (Adj.)",
+      "hi": "प्रतिक्रियावादी",
+      "meaning": "Opposing progress or change",
+      "sentence": "The reactionary government blocked reforms.",
+      "syn": "Conservative (रूढ़िवादी), Regressive (पिछड़ा), Diehard (कट्टर)",
+      "ant": "Progressive (प्रगतिशील), Liberal (उदारवादी)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Reactive (Adj.)",
+      "hi": "प्रतिक्रियात्मक",
+      "meaning": "Acting in response rather than planning ahead",
+      "sentence": "A reactive policy only solves problems after they occur.",
+      "syn": "Responsive (प्रतिक्रियाशील), Defensive (रक्षात्मक)",
+      "ant": "Proactive (पहल करने वाला), Preventive (निवारक)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Read between the lines (Idiom)",
       "hi": "छिपा या अनकहा अर्थ समझना",
       "meaning": "To infer a hidden or implied meaning beyond literal words",
@@ -15945,6 +18385,17 @@
       ]
     },
     {
+      "en": "Reciprocity (Noun)",
+      "hi": "पारस्परिकता",
+      "meaning": "A mutual exchange of benefits or privileges",
+      "sentence": "Trade between the nations is based on reciprocity.",
+      "syn": "Mutuality (पारस्परिकता), Exchange (आदान-प्रदान), Give-and-take (लेन-देन)",
+      "ant": "One-sidedness (एकतरफ़ापन)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Reckless (Adj.)",
       "hi": "लापरवाह [#R-8 (1)]",
       "meaning": "Acting without thinking about consequences",
@@ -15953,6 +18404,17 @@
       "ant": "Cautious (सावधान), Careful (सतर्क)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Reclaims (Verb)",
+      "hi": "वापस पाता है",
+      "meaning": "Takes back or recovers",
+      "sentence": "The village reclaims its old fields.",
+      "syn": "Recovers (वापस पाना), Retrieves (फिर से पाना), Regains (पुनः प्राप्त करना)",
+      "ant": "Surrenders (छोड़ना), Loses (खोना)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -15967,6 +18429,17 @@
       ]
     },
     {
+      "en": "Reconcile (Verb)",
+      "hi": "सुलह कराना",
+      "meaning": "To restore friendly relations",
+      "sentence": "The two friends reconciled after the quarrel.",
+      "syn": "Reunite (फिर से जोड़ना), Appease (शांत करना), Harmonise (सामंजस्य बैठाना)",
+      "ant": "Estrange (अलग करना), Alienate (दूर करना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Recondite (Adj.)",
       "hi": "जटिल [#R-3 (2)]",
       "meaning": "Difficult to understand or known by very few people",
@@ -15975,6 +18448,17 @@
       "ant": "Straightforward (सरल), Simple (साधारण), Clear (स्पष्ट)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Reconstitution (Noun)",
+      "hi": "पुनर्गठन",
+      "meaning": "Rebuilding or restoring to an earlier form",
+      "sentence": "The reconstitution of the committee took a month.",
+      "syn": "Restoration (पुनर्स्थापना), Rebuilding (पुनर्निर्माण), Reorganisation (पुनर्गठन)",
+      "ant": "Destruction (विनाश), Dismantling (विघटन)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -16057,13 +18541,14 @@
     },
     {
       "en": "Redundant (Adj.)",
-      "hi": "अनावश्यक [#R-5 (2)]",
-      "meaning": "More than needed",
-      "sentence": "",
-      "syn": "Superfluous (अनावश्यक), Unnecessary (फालतू)",
-      "ant": "Concise (संक्षिप्त), Essential (आवश्यक), Required (आवश्यक)",
+      "hi": "अनावश्यक / फालतू",
+      "meaning": "No longer needed; superfluous",
+      "sentence": "Delete the redundant words from your essay.",
+      "syn": "Superfluous (फालतू), Unnecessary (अनावश्यक), Surplus (अतिरिक्त)",
+      "ant": "Essential (आवश्यक), Necessary (ज़रूरी)",
       "cats": [
-        "C2_Any-&-Syn"
+        "C2_Any-&-Syn",
+        "Cloze_Test_26"
       ]
     },
     {
@@ -16097,6 +18582,17 @@
       "ant": "Abnormal (असामान्य)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Regulates (Verb)",
+      "hi": "नियंत्रित करता है",
+      "meaning": "Controls by rules",
+      "sentence": "The RBI regulates banks in India.",
+      "syn": "Controls (नियंत्रित करता है), Governs (शासन करता है), Manages (प्रबंध करता है)",
+      "ant": "Neglects (उपेक्षा करता है), Disorders (अव्यवस्थित करता है)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -16141,6 +18637,17 @@
       "ant": "Ruin (बर्बाद करना)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Relativism (Noun)",
+      "hi": "सापेक्षतावाद",
+      "meaning": "The belief that truth depends on perspective",
+      "sentence": "Moral relativism denies any universal standard of right and wrong.",
+      "syn": "Subjectivism (आत्मनिष्ठता)",
+      "ant": "Absolutism (निरपेक्षवाद), Objectivity (वस्तुनिष्ठता)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -16200,14 +18707,15 @@
     },
     {
       "en": "Reluctant (Adj.)",
-      "hi": "अनिच्छुक [#R-11 (7)]",
-      "meaning": "Not willing or eager; hesitant to act",
-      "sentence": "She was reluctant to leave her hometown.",
-      "syn": "Hesitant (हिचकिचाता हुआ), Unwilling (अनिच्छुक), Averse (विरुद्ध), Disinclined (अनिच्छुक)",
-      "ant": "Eager (उत्सुक), Willing (इच्छुक), Enthusiastic (उत्साही), Inclined (इच्छुक)",
+      "hi": "अनिच्छुक",
+      "meaning": "Unwilling and hesitant",
+      "sentence": "He was reluctant to speak.",
+      "syn": "Unwilling (अनिच्छुक), Hesitant (झिझकने वाला), Loath (अनमना)",
+      "ant": "Eager (उत्सुक), Willing (इच्छुक)",
       "cats": [
         "C1_top-100",
-        "C2_Any-&-Syn"
+        "C2_Any-&-Syn",
+        "Cloze_Test_26"
       ]
     },
     {
@@ -16329,6 +18837,17 @@
       "ant": "Attract (आकर्षित करना)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Repetition (Noun)",
+      "hi": "दोहराव",
+      "meaning": "Doing or saying again",
+      "sentence": "Repetition helps in memorising lessons.",
+      "syn": "Recurrence (पुनरावृत्ति), Duplication (दोहराव), Reiteration (पुनः कथन)",
+      "ant": "Novelty (नवीनता), Variety (विविधता)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -16454,24 +18973,26 @@
     },
     {
       "en": "Resilience (N.)",
-      "hi": "लचीलापन [#R-1 (7)]",
-      "meaning": "The capacity to recover quickly from difficulties",
-      "sentence": "",
-      "syn": "Tenacity (सहनशक्ति), Strength (मजबूती)",
-      "ant": "Rigidity (कठोरता), Vulnerability (कमजोरी), Fragility (नाजुकपन)",
+      "hi": "लचीलापन / सहनशक्ति",
+      "meaning": "Ability to recover quickly",
+      "sentence": "The villagers showed great resilience after the flood.",
+      "syn": "Toughness (कठोरता), Flexibility (लचीलापन), Endurance (सहनशक्ति)",
+      "ant": "Fragility (नाज़ुकता), Weakness (कमज़ोरी)",
       "cats": [
-        "C2_Any-&-Syn"
+        "C2_Any-&-Syn",
+        "Cloze_Test_26"
       ]
     },
     {
       "en": "Resilient (Adj.)",
-      "hi": "सहनशील [#R-4 (5)]",
-      "meaning": "Able to recover quickly from stress, damage, or difficulties",
-      "sentence": "",
-      "syn": "Supple (नरम), Strong (मजबूत), Flexible (लचीला), Tough (कठोर)",
-      "ant": "Fragile (नाजुक), Weak (कमजोर), Stiff (सख्त)",
+      "hi": "लचीला / सहनशील",
+      "meaning": "Able to recover quickly",
+      "sentence": "Children are often resilient after setbacks.",
+      "syn": "Tough (मज़बूत), Flexible (लचीला), Hardy (सहनशील)",
+      "ant": "Fragile (नाज़ुक), Vulnerable (असुरक्षित)",
       "cats": [
-        "C2_Any-&-Syn"
+        "C2_Any-&-Syn",
+        "Cloze_Test_26"
       ]
     },
     {
@@ -16519,6 +19040,17 @@
       ]
     },
     {
+      "en": "Resort to (Phrasal V.)",
+      "hi": "का सहारा लेना",
+      "meaning": "To turn to something as a last option",
+      "sentence": "He resorted to lies to save himself.",
+      "syn": "Turn to (सहारा लेना), Fall back on (का आसरा लेना), Employ (प्रयोग करना)",
+      "ant": "Avoid (बचना), Refrain (परहेज़ करना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Respectful (Adj.)",
       "hi": "आदरपूर्ण [#R-1 (1)]",
       "meaning": "Feeling or showing deference and respect",
@@ -16530,6 +19062,28 @@
       ]
     },
     {
+      "en": "Responsive (Adj.)",
+      "hi": "संवेदनशील / प्रतिक्रियाशील",
+      "meaning": "Reacting quickly and positively",
+      "sentence": "The government should be responsive to people's needs.",
+      "syn": "Receptive (ग्रहणशील), Reactive (प्रतिक्रियाशील), Attentive (चौकस)",
+      "ant": "Unresponsive (उदासीन), Indifferent (बेपरवाह)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Restitutive (Adj.)",
+      "hi": "क्षतिपूर्ति संबंधी",
+      "meaning": "Aimed at restoring or compensating",
+      "sentence": "The court ordered restitutive payment to the victims.",
+      "syn": "Compensatory (क्षतिपूर्ति-कारक), Restorative (पुनर्स्थापक), Reparative (उपचारात्मक)",
+      "ant": "Punitive (दंडात्मक), Destructive (विनाशकारी)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Restive (Adj.)",
       "hi": "बेचैन [#R-1 (4)]",
       "meaning": "Showing impatience, uneasiness, or resistance to control",
@@ -16538,6 +19092,28 @@
       "ant": "Cooperative (सहयोगी)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Restraint (Noun)",
+      "hi": "संयम",
+      "meaning": "Self-control; a limit on action",
+      "sentence": "The police showed restraint against protesters.",
+      "syn": "Self-control (आत्म-संयम), Moderation (संयम), Control (नियंत्रण)",
+      "ant": "Indulgence (आसक्ति), Recklessness (लापरवाही)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Restrictive (Adj.)",
+      "hi": "प्रतिबंधात्मक",
+      "meaning": "Limiting or controlling",
+      "sentence": "The law imposes restrictive conditions.",
+      "syn": "Limiting (सीमित करने वाला), Confining (बाँधने वाला), Controlling (नियंत्रक)",
+      "ant": "Liberal (उदार), Permissive (उदारवादी)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -16615,6 +19191,17 @@
       "ant": "Advance (आगे बढ़ना)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Retreated (Verb)",
+      "hi": "पीछे हटा",
+      "meaning": "Moved back or withdrew",
+      "sentence": "The army retreated at night.",
+      "syn": "Withdrew (हट गया), Fled (भाग गया), Backed off (पीछे हटा)",
+      "ant": "Advanced (आगे बढ़ा), Attacked (आक्रमण किया)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -16737,6 +19324,17 @@
       "ant": "Proclaim (घोषित करना), Implement (लागू करना)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Rhetoric (Noun)",
+      "hi": "वाक्पटुता / बयानबाज़ी",
+      "meaning": "Persuasive but often empty speech",
+      "sentence": "The leader's rhetoric inspired the crowd.",
+      "syn": "Oratory (वक्तृत्व), Eloquence (वाक्पटुता), Bombast (आडंबर)",
+      "ant": "Plain speech (सीधी बात), Silence (मौन)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -16906,13 +19504,14 @@
     },
     {
       "en": "Rudimentary (Adj.)",
-      "hi": "बुनियादी [#R-2 (1)]",
-      "meaning": "Basic or elementary",
-      "sentence": "",
-      "syn": "Primitive (प्राथमिक), Elementary (मूलभूत)",
-      "ant": "Advanced (उच्च स्तर का)",
+      "hi": "प्रारंभिक / अविकसित",
+      "meaning": "Basic, undeveloped",
+      "sentence": "They had only rudimentary tools.",
+      "syn": "Basic (मूल), Primitive (आदिम), Elementary (प्राथमिक)",
+      "ant": "Advanced (उन्नत), Sophisticated (परिष्कृत)",
       "cats": [
-        "C2_Any-&-Syn"
+        "C2_Any-&-Syn",
+        "Cloze_Test_26"
       ]
     },
     {
@@ -16924,6 +19523,28 @@
       "ant": "Mend (मरम्मत करना), Repair (ठीक करना)",
       "cats": [
         "C2_Any-&-Syn"
+      ]
+    },
+    {
+      "en": "Run into (Phrasal V.)",
+      "hi": "अचानक मिलना / टकराना",
+      "meaning": "To meet by chance or collide",
+      "sentence": "I ran into an old friend yesterday.",
+      "syn": "Encounter (सामना होना), Bump into (टकराना), Meet (मिलना)",
+      "ant": "Avoid (बचना), Miss (चूकना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Ruptures (Noun/Verb)",
+      "hi": "दरार / टूटना",
+      "meaning": "Breaks or sudden bursts",
+      "sentence": "The ruptures in the alliance became public.",
+      "syn": "Breach (दरार), Split (विभाजन), Fracture (टूटना)",
+      "ant": "Union (मिलन), Unity (एकता)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -17015,6 +19636,17 @@
       ]
     },
     {
+      "en": "Sanctified (Adj./Verb)",
+      "hi": "पवित्र किया हुआ",
+      "meaning": "Made holy or set apart as sacred",
+      "sentence": "The river is sanctified by millions of devotees.",
+      "syn": "Hallowed (पावन), Consecrated (प्रतिष्ठित), Blessed (आशीर्वादित)",
+      "ant": "Desecrated (अपवित्र), Profaned (अपमानित)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Sane (Adj.)",
       "hi": "समझदार [#R-5]",
       "meaning": "Of sound mind; not mad or mentally ill",
@@ -17103,6 +19735,17 @@
       ]
     },
     {
+      "en": "Scaffolds (Noun)",
+      "hi": "ढाँचा / सहारा",
+      "meaning": "A temporary supporting structure or framework",
+      "sentence": "The scaffolds around the old temple were removed after repairs.",
+      "syn": "Framework (ढाँचा), Support (सहारा), Platform (मंच)",
+      "ant": "Chaos (अव्यवस्था)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Scanty (Adj.)",
       "hi": "अल्प [#R-6 (5)]",
       "meaning": "Small or insufficient in quantity or amount",
@@ -17148,13 +19791,14 @@
     },
     {
       "en": "Scatter (V.)",
-      "hi": "बिखेरना [#R-4]",
-      "meaning": "To throw in various random directions",
-      "sentence": "",
-      "syn": "Disperse (फैलाना)",
-      "ant": "Gather (इकट्ठा करना), Brave (साहसी)",
+      "hi": "बिखेरना",
+      "meaning": "To throw in different directions",
+      "sentence": "The crowd began to scatter after the rain.",
+      "syn": "Disperse (तितर-बितर करना), Spread (फैलाना), Strew (बिखेरना)",
+      "ant": "Gather (इकट्ठा करना), Collect (एकत्र करना)",
       "cats": [
-        "C2_Any-&-Syn"
+        "C2_Any-&-Syn",
+        "Cloze_Test_26"
       ]
     },
     {
@@ -17336,6 +19980,39 @@
       ]
     },
     {
+      "en": "Set aside (Phrasal V.)",
+      "hi": "अलग रखना / रद्द करना",
+      "meaning": "To reserve or disregard",
+      "sentence": "The court set aside the earlier verdict.",
+      "syn": "Reserve (आरक्षित करना), Annul (निरस्त करना), Discard (त्यागना)",
+      "ant": "Retain (बनाए रखना), Enforce (लागू करना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Set off (Phrasal V.)",
+      "hi": "रवाना होना / भड़काना",
+      "meaning": "To begin a journey or trigger something",
+      "sentence": "They set off at dawn.",
+      "syn": "Depart (प्रस्थान करना), Trigger (ट्रिगर करना), Start out (शुरू करना)",
+      "ant": "Arrive (पहुँचना), Stay (ठहरना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Set up (Phrasal V.)",
+      "hi": "स्थापित करना",
+      "meaning": "To establish or arrange",
+      "sentence": "They set up a new company.",
+      "syn": "Establish (स्थापित करना), Found (नींव रखना), Arrange (व्यवस्था करना)",
+      "ant": "Dismantle (तोड़ना), Close (बंद करना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Sever (V.)",
       "hi": "अलग करना [#R-2 (2)]",
       "meaning": "To divide by cutting or slicing, especially suddenly and forcibly",
@@ -17380,6 +20057,61 @@
       ]
     },
     {
+      "en": "Silently (Adv.)",
+      "hi": "चुपचाप",
+      "meaning": "Without making any sound",
+      "sentence": "She left the room silently.",
+      "syn": "Quietly (चुपके से), Noiselessly (बिना आवाज़), Mutely (मौन होकर)",
+      "ant": "Loudly (ज़ोर से), Noisily (शोर के साथ)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Similarly (Adv.)",
+      "hi": "इसी प्रकार",
+      "meaning": "In a like manner",
+      "sentence": "Ravi worked hard; similarly, his sister studied day and night.",
+      "syn": "Likewise (उसी तरह), Equally (समान रूप से), Correspondingly (तदनुसार)",
+      "ant": "Differently (अलग तरह से), Conversely (इसके विपरीत)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Simplify (Verb)",
+      "hi": "सरल बनाना",
+      "meaning": "To make easier to understand",
+      "sentence": "The app simplifies online payments.",
+      "syn": "Streamline (सुव्यवस्थित करना), Clarify (स्पष्ट करना), Ease (आसान करना)",
+      "ant": "Complicate (जटिल बनाना), Confuse (भ्रमित करना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Simplistic (Adj.)",
+      "hi": "अति-सरलीकृत",
+      "meaning": "Treating complex matters too simply",
+      "sentence": "It is simplistic to blame one factor.",
+      "syn": "Naive (भोला), Oversimplified (अति-सरल), Superficial (सतही)",
+      "ant": "Complex (जटिल), Nuanced (सूक्ष्म)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Since (Conj.)",
+      "hi": "चूँकि / से",
+      "meaning": "Because; from a past time",
+      "sentence": "Since it was late, we left.",
+      "syn": "Because (क्योंकि), As (चूँकि), Inasmuch as (इस कारण से)",
+      "ant": "Although (यद्यपि), Despite (बावजूद)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Skeleton in the closet (Idiom)",
       "hi": "छिपा हुआ राज़ या कलंक",
       "meaning": "A shameful secret or scandal kept hidden",
@@ -17413,6 +20145,17 @@
       ]
     },
     {
+      "en": "Softened (Verb)",
+      "hi": "नरम किया",
+      "meaning": "Made less harsh or severe",
+      "sentence": "The judge softened the punishment.",
+      "syn": "Mitigated (कम किया), Eased (आसान किया), Mellowed (मुलायम बनाया)",
+      "ant": "Hardened (कठोर किया), Intensified (तीव्र किया)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Somniferous (Adj.)",
       "hi": "नींद लाने वाला",
       "meaning": "Tending to induce drowsiness or sleep",
@@ -17432,6 +20175,28 @@
       "ant": "Simple (सरल), Naive (भोला), Crude (कच्चा)",
       "cats": [
         "2026_cgl"
+      ]
+    },
+    {
+      "en": "Spectrum (Noun)",
+      "hi": "स्पेक्ट्रम / विस्तार",
+      "meaning": "A range of different positions or qualities",
+      "sentence": "The party appeals to a wide spectrum of voters.",
+      "syn": "Range (दायरा), Scope (विस्तार), Gamut (क्रम-सीमा)",
+      "ant": "Point (बिंदु)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Spontaneity (Noun)",
+      "hi": "सहजता / स्वाभाविकता",
+      "meaning": "Acting naturally without planning",
+      "sentence": "The spontaneity of the child delighted all.",
+      "syn": "Naturalness (स्वाभाविकता), Impulsiveness (आवेग), Freedom (स्वच्छंदता)",
+      "ant": "Premeditation (पूर्व-योजना), Deliberation (सुविचार)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -17468,6 +20233,28 @@
       ]
     },
     {
+      "en": "Stimulated (Verb)",
+      "hi": "उत्तेजित किया",
+      "meaning": "Encouraged or aroused activity",
+      "sentence": "The subsidy stimulated growth.",
+      "syn": "Encouraged (प्रोत्साहित किया), Aroused (जगाया), Spurred (प्रेरित किया)",
+      "ant": "Discouraged (हतोत्साहित किया), Hindered (बाधित किया)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Strike a balance (Idiom)",
+      "hi": "संतुलन बनाना",
+      "meaning": "To find a fair middle position between two things",
+      "sentence": "Students must strike a balance between study and play.",
+      "syn": "Balance (संतुलित करना), Compromise (समझौता करना), Equalise (बराबर करना)",
+      "ant": "Imbalance (असंतुलन)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Stringent (Adj.)",
       "hi": "कठोर / सख्त",
       "meaning": "Strict, precise, and exacting",
@@ -17479,6 +20266,61 @@
       ]
     },
     {
+      "en": "Subaltern (Adj.)",
+      "hi": "अधीनस्थ / दबा-कुचला",
+      "meaning": "Of lower rank; belonging to a marginalised group",
+      "sentence": "Subaltern voices are often missing from official history.",
+      "syn": "Inferior (निम्न), Subordinate (अधीनस्थ), Junior (कनिष्ठ)",
+      "ant": "Superior (श्रेष्ठ), Dominant (प्रभावशाली)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Submission (Noun)",
+      "hi": "समर्पण / अधीनता",
+      "meaning": "Yielding to authority or another's will",
+      "sentence": "The rebels finally accepted submission.",
+      "syn": "Surrender (आत्मसमर्पण), Compliance (अनुपालन), Obedience (आज्ञाकारिता)",
+      "ant": "Defiance (अवज्ञा), Resistance (प्रतिरोध)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Subsequently (Adv.)",
+      "hi": "इसके बाद",
+      "meaning": "Afterwards; later",
+      "sentence": "He was subsequently promoted.",
+      "syn": "Afterwards (बाद में), Later (आगे चलकर), Thereafter (उसके पश्चात)",
+      "ant": "Previously (पहले), Formerly (पूर्व में)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Subside (Verb)",
+      "hi": "शांत होना / घटना",
+      "meaning": "To become less intense",
+      "sentence": "The flood waters began to subside.",
+      "syn": "Abate (कम होना), Ebb (उतरना), Decrease (घटना)",
+      "ant": "Rise (बढ़ना), Intensify (तीव्र होना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Subversion (Noun)",
+      "hi": "तोड़फोड़ / विध्वंस",
+      "meaning": "Undermining of authority or an established system",
+      "sentence": "He was arrested for acts of subversion against the state.",
+      "syn": "Sabotage (तोड़फोड़), Undermining (कमज़ोर करना), Insurrection (विद्रोह)",
+      "ant": "Loyalty (निष्ठा), Support (समर्थन)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Succinct (Adj.)",
       "hi": "संक्षिप्त / सारगर्भित",
       "meaning": "Briefly and clearly expressed",
@@ -17487,6 +20329,61 @@
       "ant": "Verbose (शब्द-बहुल), Prolix (अतिविस्तृत), Rambling (असंगत/लंबा)",
       "cats": [
         "2026_cgl"
+      ]
+    },
+    {
+      "en": "Succumb to (Phrasal V.)",
+      "hi": "के आगे झुक जाना",
+      "meaning": "To give in to pressure or illness",
+      "sentence": "He refused to succumb to temptation.",
+      "syn": "Yield to (झुकना), Surrender to (समर्पण करना), Give in (हार मानना)",
+      "ant": "Resist (प्रतिरोध करना), Withstand (डटे रहना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Superficial (Adj.)",
+      "hi": "सतही",
+      "meaning": "Existing only on the surface; shallow",
+      "sentence": "He had only a superficial knowledge of law.",
+      "syn": "Shallow (उथला), Cursory (सरसरी), Surface (ऊपरी)",
+      "ant": "Profound (गहरा), Thorough (पूर्ण)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Superficially (Adv.)",
+      "hi": "सतही तौर पर",
+      "meaning": "On the surface only",
+      "sentence": "He read the report superficially.",
+      "syn": "Shallowly (उथले ढंग से), Cursorily (सरसरी तौर पर), Outwardly (बाहरी रूप से)",
+      "ant": "Deeply (गहराई से), Thoroughly (पूरी तरह)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Suppress (Verb)",
+      "hi": "दबाना",
+      "meaning": "To forcibly put an end to or hide",
+      "sentence": "The government tried to suppress the rebellion.",
+      "syn": "Quell (दबाना), Restrain (रोकना), Stifle (दम घोंटना)",
+      "ant": "Encourage (प्रोत्साहित करना), Express (व्यक्त करना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Surpass (Verb)",
+      "hi": "आगे निकल जाना",
+      "meaning": "To exceed or do better than",
+      "sentence": "She surpassed all expectations in the exam.",
+      "syn": "Exceed (बढ़ जाना), Outdo (मात देना), Beat (हराना)",
+      "ant": "Fall short (कम पड़ना), Lag (पिछड़ना)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -17531,6 +20428,28 @@
       "ant": "Talkative (बातूनी), Loquacious (अत्यधिक बोलने वाला), Garrulous (बातूनी)",
       "cats": [
         "C1_top-100"
+      ]
+    },
+    {
+      "en": "Take after (Phrasal V.)",
+      "hi": "जैसा दिखना / स्वभाव मिलना",
+      "meaning": "To resemble a family member",
+      "sentence": "She takes after her mother.",
+      "syn": "Resemble (मिलना-जुलना), Look like (जैसा दिखना), Favour (मुख़ातिब)",
+      "ant": "Differ from (से भिन्न होना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Take over (Phrasal V.)",
+      "hi": "कार्यभार सँभालना",
+      "meaning": "To assume control of something",
+      "sentence": "He took over the company last year.",
+      "syn": "Assume control (कमान सँभालना), Seize (कब्ज़ा करना), Succeed (उत्तराधिकारी बनना)",
+      "ant": "Hand over (सौंपना), Relinquish (त्यागना)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -17589,14 +20508,70 @@
       ]
     },
     {
+      "en": "Templates (Noun)",
+      "hi": "नमूना / साँचा",
+      "meaning": "A pattern or model used as a guide",
+      "sentence": "She used templates to design the invitation cards.",
+      "syn": "Pattern (नमूना), Model (आदर्श), Blueprint (खाका)",
+      "ant": "Original (मौलिक)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Temporarily (Adv.)",
+      "hi": "अस्थायी रूप से",
+      "meaning": "For a short time only",
+      "sentence": "The road is temporarily closed.",
+      "syn": "Briefly (संक्षेप में), Momentarily (क्षणभर के लिए), Provisionally (अस्थायी रूप से)",
+      "ant": "Permanently (स्थायी रूप से), Forever (हमेशा के लिए)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Temporary (Adj.)",
+      "hi": "अस्थायी",
+      "meaning": "Lasting for a short time",
+      "sentence": "He took a temporary job.",
+      "syn": "Transient (क्षणभंगुर), Provisional (अस्थायी), Short-lived (अल्पकालिक)",
+      "ant": "Permanent (स्थायी), Lasting (चिरस्थायी)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Tenacious (Adj.)",
       "hi": "दृढ़ / अडिग",
-      "meaning": "Holding fast; persistent and determined",
-      "sentence": "Her tenacious grip on the goal helped her finish the marathon.",
-      "syn": "Persistent (दृढ़), Resolute (संकल्पित), Dogmatic (कट्टर)",
-      "ant": "Hesitant (हिचकिचाने वाला), Yielding (झुकने वाला), Irresolute (अनिर्णायक)",
+      "meaning": "Holding firmly; persistent",
+      "sentence": "The tenacious lawyer never gave up the case.",
+      "syn": "Persistent (अटल), Determined (दृढ़निश्चयी), Stubborn (ज़िद्दी)",
+      "ant": "Weak (कमज़ोर), Yielding (झुकने वाला)",
       "cats": [
-        "2026_cgl"
+        "2026_cgl",
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Terrestrial (Adj.)",
+      "hi": "पार्थिव / भूमि संबंधी",
+      "meaning": "Relating to the Earth or land",
+      "sentence": "Lions are terrestrial animals.",
+      "syn": "Earthly (सांसारिक), Land-based (स्थलीय), Worldly (लौकिक)",
+      "ant": "Celestial (खगोलीय), Aquatic (जलीय)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Therefore (Adv.)",
+      "hi": "इसलिए",
+      "meaning": "For that reason",
+      "sentence": "It rained heavily; therefore, the match was cancelled.",
+      "syn": "Hence (अतः), Thus (इस प्रकार), Consequently (फलस्वरूप)",
+      "ant": "However (लेकिन), Nevertheless (फिर भी)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -17655,6 +20630,17 @@
       ]
     },
     {
+      "en": "Transformation (Noun)",
+      "hi": "रूपांतरण",
+      "meaning": "A complete change in form",
+      "sentence": "The city saw a dramatic transformation.",
+      "syn": "Change (परिवर्तन), Metamorphosis (कायापलट), Conversion (बदलाव)",
+      "ant": "Stagnation (ठहराव), Continuity (निरंतरता)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Transient (Adj.)",
       "hi": "क्षणिक 12(7)",
       "meaning": "Lasting a short time",
@@ -17674,6 +20660,17 @@
       "ant": "Opaque (अपारदर्शी)",
       "cats": [
         "C1_top-100"
+      ]
+    },
+    {
+      "en": "Transposition (Noun)",
+      "hi": "स्थानांतरण / क्रम-परिवर्तन",
+      "meaning": "Act of changing the order or position of things",
+      "sentence": "A transposition of two digits caused the error.",
+      "syn": "Transfer (स्थानांतरण), Reversal (उलटफेर), Switch (अदला-बदली)",
+      "ant": "Fixation (स्थिरता)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -17700,14 +20697,15 @@
     },
     {
       "en": "Trivial (Adj.)",
-      "hi": "तुच्छ / मामूली",
-      "meaning": "Of little value or importance",
-      "sentence": "Don't waste energy arguing over trivial details.",
-      "syn": "Petty (मामूली), Insignificant (महत्त्वहीन), Paltry (तुच्छ)",
-      "ant": "Vital (अत्यंत महत्वपूर्ण), Crucial (निर्णायक), Momentous (महत्वपूर्ण)",
+      "hi": "तुच्छ",
+      "meaning": "Of little importance",
+      "sentence": "Don't argue over trivial matters.",
+      "syn": "Petty (छोटा), Insignificant (नगण्य), Minor (गौण)",
+      "ant": "Significant (महत्त्वपूर्ण), Important (ज़रूरी)",
       "cats": [
         "C1_top-100",
-        "2026_cgl"
+        "2026_cgl",
+        "Cloze_Test_26"
       ]
     },
     {
@@ -17733,6 +20731,94 @@
       ]
     },
     {
+      "en": "Underestimated (Verb)",
+      "hi": "कम आँका",
+      "meaning": "Judged to be less than reality",
+      "sentence": "They underestimated the enemy.",
+      "syn": "Undervalued (कम मूल्य आँका), Belittled (तुच्छ समझा), Misjudged (गलत आँका)",
+      "ant": "Overestimated (ज़्यादा आँका), Exaggerated (बढ़ा-चढ़ाया)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Undermine (Verb)",
+      "hi": "कमज़ोर करना",
+      "meaning": "To weaken gradually or secretly",
+      "sentence": "Constant criticism can undermine a child's confidence.",
+      "syn": "Weaken (कमज़ोर करना), Sabotage (तोड़फोड़ करना), Erode (क्षीण करना)",
+      "ant": "Strengthen (मज़बूत करना), Support (समर्थन करना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Unflinching (Adj.)",
+      "hi": "अडिग / निडर",
+      "meaning": "Not showing fear or hesitation",
+      "sentence": "He gave an unflinching account of the war.",
+      "syn": "Steadfast (अडिग), Fearless (निडर), Resolute (दृढ़)",
+      "ant": "Hesitant (झिझकने वाला), Fearful (डरपोक)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Unlearned (Verb/Adj.)",
+      "hi": "भुलाया हुआ / अनपढ़",
+      "meaning": "Forgotten or not educated",
+      "sentence": "It is hard to get unlearned bad habits.",
+      "syn": "Forgotten (भूला हुआ), Uneducated (अशिक्षित), Ignorant (अनजान)",
+      "ant": "Learned (विद्वान), Educated (शिक्षित)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Unless (Conj.)",
+      "hi": "जब तक नहीं",
+      "meaning": "If not",
+      "sentence": "You will fail unless you work hard.",
+      "syn": "If not (अगर नहीं), Except if (सिवाय अगर), Barring (को छोड़कर)",
+      "ant": "If (यदि), Provided (बशर्ते)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Unmatched (Adj.)",
+      "hi": "अद्वितीय / बेजोड़",
+      "meaning": "Having no equal",
+      "sentence": "Her talent is unmatched in the country.",
+      "syn": "Unrivalled (बेजोड़), Peerless (अनुपम), Supreme (सर्वोच्च)",
+      "ant": "Ordinary (साधारण), Mediocre (औसत)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Urgency (Noun)",
+      "hi": "तात्कालिकता",
+      "meaning": "The need for immediate action",
+      "sentence": "The doctor stressed the urgency of surgery.",
+      "syn": "Pressure (दबाव), Immediacy (तत्काल), Importance (महत्त्व)",
+      "ant": "Leisure (फ़ुरसत), Indifference (उदासीनता)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Validated (Verb)",
+      "hi": "मान्य किया",
+      "meaning": "Confirmed as true or acceptable",
+      "sentence": "The study validated the earlier findings.",
+      "syn": "Confirmed (पुष्टि की), Verified (सत्यापित), Endorsed (समर्थन किया)",
+      "ant": "Invalidated (अमान्य किया), Refuted (खंडन किया)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Verity (N.)",
       "hi": "सत्यता",
       "meaning": "A true principle or belief; conformity to truth",
@@ -17741,6 +20827,28 @@
       "ant": "Mendacity (झूठ), Falsity (असत्यता), Deception (छल)",
       "cats": [
         "2026_cgl"
+      ]
+    },
+    {
+      "en": "Vessels (Noun)",
+      "hi": "पात्र / बर्तन",
+      "meaning": "Containers or carriers of something",
+      "sentence": "Ancient vessels were found during the excavation.",
+      "syn": "Container (पात्र), Receptacle (आधार-पात्र), Carrier (वाहक)",
+      "ant": "Content (सामग्री)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Vestigial (Adj.)",
+      "hi": "अवशिष्ट / निष्क्रिय अवशेष",
+      "meaning": "Remaining as a small trace of something once functional",
+      "sentence": "The appendix is a vestigial organ in humans.",
+      "syn": "Rudimentary (अविकसित), Residual (बचा हुआ), Leftover (शेष)",
+      "ant": "Functional (क्रियाशील), Developed (विकसित)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
@@ -17766,6 +20874,17 @@
       ]
     },
     {
+      "en": "Volatile (Adj.)",
+      "hi": "अस्थिर / अस्थायी",
+      "meaning": "Likely to change suddenly",
+      "sentence": "The stock market is volatile.",
+      "syn": "Unstable (अस्थिर), Erratic (अनियमित), Unpredictable (अप्रत्याशित)",
+      "ant": "Stable (स्थिर), Steady (स्थिर)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
       "en": "Voluble (Adj.)",
       "hi": "बातूनी / धाराप्रवाह बोलने वाला",
       "meaning": "Speaking fluently, readily, or incessantly",
@@ -17774,6 +20893,116 @@
       "ant": "Reticent (अल्पभाषी), Taciturn (मितभाषी), Reserved (संकोची)",
       "cats": [
         "2026_cgl"
+      ]
+    },
+    {
+      "en": "Voluntarily (Adv.)",
+      "hi": "स्वेच्छा से",
+      "meaning": "Of one's own free will",
+      "sentence": "He voluntarily donated blood.",
+      "syn": "Willingly (खुशी से), Freely (स्वतंत्र रूप से), Spontaneously (स्वतःस्फूर्त)",
+      "ant": "Reluctantly (अनिच्छा से), Forcibly (ज़बरदस्ती)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Vulnerable (Adj.)",
+      "hi": "असुरक्षित",
+      "meaning": "Exposed to harm",
+      "sentence": "Old people are vulnerable to cold.",
+      "syn": "Exposed (उजागर), Defenceless (असहाय), Susceptible (संवेदनशील)",
+      "ant": "Secure (सुरक्षित), Invulnerable (अजेय)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Weigh (Verb)",
+      "hi": "तौलना / विचार करना",
+      "meaning": "To consider carefully or measure weight",
+      "sentence": "You should weigh the pros and cons before deciding.",
+      "syn": "Consider (विचार करना), Evaluate (मूल्यांकन करना), Ponder (मनन करना)",
+      "ant": "Ignore (अनदेखा करना), Neglect (उपेक्षा करना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Whereas (Conj.)",
+      "hi": "जबकि",
+      "meaning": "In contrast to the fact that",
+      "sentence": "Ravi loves cricket, whereas his brother prefers chess.",
+      "syn": "While (जबकि), Although (हालाँकि), Conversely (इसके विपरीत)",
+      "ant": "Likewise (उसी प्रकार)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Whereby (Adv.)",
+      "hi": "जिसके द्वारा",
+      "meaning": "By which; through which",
+      "sentence": "They made an agreement whereby both sides would share profits.",
+      "syn": "By which (जिसके द्वारा), Through which (जिसके माध्यम से)",
+      "ant": "Whereas (जबकि)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "While (Conj.)",
+      "hi": "जबकि / के दौरान",
+      "meaning": "During the time that; whereas",
+      "sentence": "While I cooked, she cleaned.",
+      "syn": "Whereas (जबकि), As (जैसे), Though (हालाँकि)",
+      "ant": "Therefore (इसलिए)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Withdraw (Verb)",
+      "hi": "वापस लेना / निकालना",
+      "meaning": "To take back or remove",
+      "sentence": "She withdrew her complaint.",
+      "syn": "Retract (वापस लेना), Remove (हटाना), Retreat (पीछे हटना)",
+      "ant": "Deposit (जमा करना), Advance (आगे बढ़ना)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Without doubt (Phrase)",
+      "hi": "निस्संदेह",
+      "meaning": "Certainly",
+      "sentence": "He is without doubt the best player.",
+      "syn": "Undoubtedly (निस्संदेह), Certainly (निश्चित रूप से), Surely (अवश्य)",
+      "ant": "Doubtfully (संदेह के साथ), Uncertainly (अनिश्चित रूप से)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Yet (Conj./Adv.)",
+      "hi": "फिर भी / अब तक",
+      "meaning": "Nevertheless; up to now",
+      "sentence": "He is poor, yet he is happy.",
+      "syn": "Nevertheless (फिर भी), Still (फिर भी), However (तथापि)",
+      "ant": "Therefore (इसलिए)",
+      "cats": [
+        "Cloze_Test_26"
+      ]
+    },
+    {
+      "en": "Yield (Verb/Noun)",
+      "hi": "उपज देना / झुकना",
+      "meaning": "To produce or give way",
+      "sentence": "The farm yields good wheat.",
+      "syn": "Produce (उत्पन्न करना), Surrender (समर्पण करना), Submit (झुकना)",
+      "ant": "Resist (विरोध करना), Withhold (रोकना)",
+      "cats": [
+        "Cloze_Test_26"
       ]
     },
     {
